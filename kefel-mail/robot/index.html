@@ -416,7 +416,7 @@ body.duo .q .pic { height: min(18vh, 170px) }
     if(sd&&MD[q.get('m')])return new Date(sd.getFullYear(),sd.getMonth(),sd.getDate()+(8-MD[q.get('m')]));
     return null; })();
   var OFFER_CLOSED = !!(OFFER_END && new Date() >= OFFER_END);
-  var CTA = '../kefel-mail/' + location.search;
+  var CTA = '../' + location.search;
   // מהירות הרובוט: זמן בסיס ללוח הכפל (רמה רגילה 6 שניות) x מקדם לילד חדש, וכל תרגיל מהיר ב-6%.
   // הרובוט חטף? התרגיל הבא קצת יותר רגוע (ככה זה נשאר כיף). ניצחת? הסיבוב הבא מתחיל מהר יותר. הכל בזיכרון בלבד, בלי שמירה
   var BASE_MS = 6000, R0 = 1.3, STEP = .94, MIN_MS = 2600, FLOW_MIN = .8, FLOW_MAX = 1.5;
