@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>אמילי במשחק החטיפות - אבירם היכל</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@700;800&family=Assistant:wght@400;600;700&display=swap">
+<style>
+:root{--navy:#10233f;--gold:#e3b23c;--mist:#f2f5f9;--ink:#1b2738;--muted:#55637a;--line:#d8dfe9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:Assistant,Arial,sans-serif;font-size:20px;line-height:1.55}
+.top{background:var(--navy);color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--gold)}
+.top b{font-family:Rubik,Arial,sans-serif;font-size:18px}
+.back{background:#fff;color:var(--navy);border:0;border-radius:999px;padding:8px 16px;font:700 17px Assistant,Arial,sans-serif;cursor:pointer;text-decoration:none}
+main{max-width:860px;margin:0 auto;padding:22px 16px 40px;text-align:center}
+h1{font-family:Rubik,Arial,sans-serif;font-weight:800;color:var(--navy);font-size:34px;line-height:1.2;margin:6px 0 6px}
+.sub{color:var(--muted);margin:0 0 16px}
+video{width:100%;border-radius:14px;background:#000;box-shadow:0 6px 24px rgba(16,35,63,.18);display:block}
+.card{background:#fff;border:2px solid var(--line);border-radius:14px;padding:18px 18px 20px;margin-top:20px}
+.card p{margin:6px 0}
+.res{font-weight:700;color:var(--navy);font-size:22px}
+.btn{display:block;margin:14px auto 0;max-width:460px;padding:16px 18px;border-radius:14px;text-decoration:none;font:800 21px Rubik,Arial,sans-serif}
+.gold{background:var(--gold);color:var(--navy)}
+.navy{background:var(--navy);color:#fff}
+small{display:block;font:600 15px Assistant,Arial,sans-serif;margin-top:4px;opacity:.85}
+</style>
+</head>
+<body>
+<div class="top"><b>אבירם היכל 💙</b><a class="back" id="back" href="../">→ חזרה</a></div>
+<main>
+  <h1>"אבא, עוד פעם!" 🎬</h1>
+  <p class="sub">אמילי, הבת שלי, במשחק החטיפות של לוח הכפל. דקה וחצי.</p>
+  <video controls playsinline preload="metadata" poster="poster.jpg" src="emily.mp4"></video>
+
+  <div class="card">
+    <p>מניחים על השולחן כרטיסים עם תשובות.<br>אומרים תרגיל.<br>מי שחוטף ראשון את התשובה הנכונה, זוכה.</p>
+    <p class="res">ילד שמבקש לתרגל לוח הכפל.<br>בלי ויכוח ובלי מאבק.</p>
+    <a class="btn gold" id="robot" href="../robot/">🎮 לשחק סיבוב מול הרובוט<small>2 דקות, בלי הרשמה</small></a>
+    <a class="btn navy" id="club" href="../">👈 לכל מה שמחכה לכם במועדון</a>
+  </div>
+</main>
+<script>
+(function(){
+  var q=location.search;
+  document.getElementById('robot').href='../robot/'+q;
+  document.getElementById('club').href='../'+q;
+  var b=document.getElementById('back');
+  b.href='../'+q;
+  b.onclick=function(e){if(history.length>1&&document.referrer.indexOf(location.host)>-1){e.preventDefault();history.back();}};
+})();
+</script>
+</body>
+</html>
