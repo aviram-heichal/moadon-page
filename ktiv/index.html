@@ -1154,6 +1154,20 @@ h1{font-size:clamp(42px,12.5vw,80px);font-weight:900;color:var(--gold);line-heig
 .nbpain .grade{font-family:var(--head);font-weight:900;font-size:34px;left:12px;top:50%;bottom:auto;margin-top:-37px}
 @media (min-width:760px){.agline{max-width:540px;grid-template-columns:1fr;gap:20px}.agline li:not(:last-child)::after{content:"⬇";top:auto;bottom:-19px;left:50%;transform:translateX(-50%)}}
 @media (max-width:560px){.nbpain{padding:18px 18px 14px 18px;margin-top:26px}.nbpain p{font-size:24px}.nbpain .grade{top:-26px;left:-6px;margin-top:0;width:60px;height:60px;font-size:27px}}
+/* v33 research-based agitation */
+.agstats{display:grid;gap:12px;max-width:540px;margin:0 auto 22px}
+.agstats div{background:#fff;color:#10233f;border-radius:18px;padding:14px 16px;text-align:center;border-bottom:5px solid #ff7043}
+.agstats b{display:block;font-family:var(--head);font-weight:900;font-size:clamp(30px,8.4vw,40px);color:#e64a19;line-height:1.1;margin-bottom:6px}
+.agstats span{font-size:clamp(18px,4.9vw,20px);line-height:1.4}
+.goodnews{max-width:540px;margin:0 auto 22px;background:#e8f6ee;color:#10233f;border:3px solid #43a047;border-radius:22px;padding:18px 16px;text-align:center}
+.goodnews .gn0{margin:0;font-family:var(--head);font-weight:800;font-size:clamp(20px,5.4vw,24px);color:#2e7d32}
+.goodnews h3{margin:6px 0 12px;font-family:var(--head);font-weight:900;font-size:clamp(28px,7.6vw,36px);line-height:1.2;color:#1b5e20}
+.goodnews p{margin:0 0 10px;font-size:clamp(19px,5.2vw,22px);line-height:1.45}
+.goodnews p b{color:#1b5e20}
+.goodnews .gnr{margin:0;background:#fff;border-radius:14px;padding:12px;font-size:clamp(17px,4.6vw,19px)}
+.srcs{max-width:540px;margin:18px auto 0;color:#cfd6e4;font-size:14px;text-align:center}
+.srcs summary{cursor:pointer;font-size:16px;color:#ffcc80}
+.srcs p{margin:8px 0 0;line-height:1.6;direction:rtl}
 .kform{display:flex;flex-direction:column;gap:12px;max-width:460px;margin:14px auto 0;text-align:right}
 .kform label{display:flex;flex-direction:column;gap:6px;font:700 18px Rubik,Assistant,sans-serif;color:inherit}
 .kform input{font:500 19px Assistant,Arial,sans-serif;padding:13px 14px;border-radius:12px;border:2px solid #c9a227;background:#fff;color:#13294b;width:100%;box-sizing:border-box}
@@ -1226,18 +1240,30 @@ h1{font-size:clamp(42px,12.5vw,80px);font-weight:900;color:var(--gold);line-heig
 <!-- v32 AGITATION: what happens if you don't treat it (Aviram: "תהרוס את ההורה קצת") -->
 <section class="band agitband">
   <div class="wrap">
-    <p class="ag0">ומה קורה אם לא מטפלים?</p>
-    <h2>שגיאות כתיב<br>לא נעלמות לבד</h2>
-    <p class="ag1">הן גדלות יחד עם הילד 👇</p>
+    <p class="ag0">"זה יעבור לו לבד"?</p>
+    <h2>אצל חלק מהילדים,<br>זה לא עובר</h2>
+    <p class="ag1">נכון, אצל רוב הילדים חלק מהשגיאות<br>נעלם עם השנים, אבל לא אצל כולם 👇</p>
+    <div class="agstats">
+      <div><b>1 מכל 11</b><span>ילדים בכיתות ג'-ד'<br>מתקשה באופן ממשי בכתיב</span></div>
+      <div><b>עד כיתה ו'</b><span>אותיות שנשמעות אותו דבר<br>(ט/ת, כ/ח, א/ע) הן עדיין<br>המקור הגדול לשגיאות בעברית</span></div>
+      <div><b>מגיל 14 עד 44</b><span>מחקר שעקב 30 שנה מצא:<br>מי שהתקשה בכתיב בנעוריו,<br>התקשה גם כמבוגר</span></div>
+    </div>
+    <p class="ag1">ומה קורה כשזה לא מטופל?</p>
     <ol class="agline">
       <li><span class="agt">🧒 היום, בבית הספר היסודי</span><p>מחברת אדומה, ציון נמוך בהכתבה,<br>ובושה מול החברים</p></li>
       <li><span class="agt">👦 בחטיבה ובתיכון</span><p>גם במבחן בתנ"ך, בהיסטוריה ובחיבור:<br>תשובה מלאה בשגיאות נראית חלשה,<br><b>גם כשהידע שם</b></p><p class="agsm">אז הוא מתחיל לכתוב תשובות קצרות,<br>רק כדי לא לטעות</p></li>
-      <li><span class="agt">🧑‍💼 וכשהוא יהיה מבוגר</span><p>קורות חיים, מייל לבוס, הודעה ללקוח,<br><b>שגיאת כתיב אחת,</b><br>ואנשים חושבים שהוא פחות חכם</p><p class="agsm">הרבה מבוגרים מתביישים לכתוב עד היום,<br>ושולחים רק הודעות קוליות 🎤</p></li>
+      <li><span class="agt">🧑‍💼 וכשהוא יהיה מבוגר</span><p>קורות חיים, מייל לבוס, הודעה ללקוח:<br><b>77% ממנהלי הגיוס</b> בסקר גדול אמרו<br>ששגיאת כתיב או דקדוק מספיקה<br>כדי לפסול קורות חיים</p><p class="agsm">ובמחקר על 536 מגייסים, קורות חיים<br>עם שגיאות כתיב נפסלו הכי הרבה</p></li>
     </ol>
     <div class="hurt">
       <p class="h1x">💔 והכי כואב:<br>מה שזה עושה לו בפנים</p>
       <p>ילד שטועה שוב ושוב מתחיל להאמין<br><b>"אני לא טוב בזה"</b></p>
       <p>והמשפט הזה הולך איתו לכל מקום:<br>לכיתה, לחברים, ובסוף גם לעבודה</p>
+    </div>
+    <div class="goodnews">
+      <p class="gn0">✨ והחדשות הטובות:</p>
+      <h3>את רוב השגיאות<br>אפשר לתקן בקלות!</h3>
+      <p>רוב השגיאות באות מכמה תבניות בודדות:<br><b>לומדים תבנית אחת, ועשרות מילים מסתדרות</b></p>
+      <p class="gnr">📚 סקירה של 53 מחקרים, עם יותר מ-6,000 תלמידים, מצאה:<br>כשמלמדים כתיב בצורה ישירה ומסודרת,<br><b>הילדים משתפרים, השיפור נשאר לאורך זמן,<br>ועובר גם לכתיבה החופשית</b>, בכל גיל ובכל רמה</p>
     </div>
     <div class="aha">
       <p class="a1">אבל זה לא חייב<br>להיות ככה!</p>
@@ -1245,6 +1271,7 @@ h1{font-size:clamp(42px,12.5vw,80px);font-weight:900;color:var(--gold);line-heig
       <p class="a3">ילד שכותב נכון מרים את הראש:<br>מרים יד, כותב בביטחון,<br>ומאמין בעצמו 💪</p>
       <a class="cta" href="#join">אני רוצה את השיטה! 🚀<small>97 ש"ח במקום 197 ש"ח · מחיר השקה</small></a>
     </div>
+    <details class="srcs"><summary>📚 המקורות</summary><p>Ravid, 2001, Reading and Writing (שגיאות כתיב בעברית, כיתות א'-ו') · Moll et al., 2014, PLOS ONE (1,633 ילדים בכיתות ג'-ד', גרמניה) · Maughan et al., 2009, J. Child Psychology and Psychiatry (מעקב מגיל 14 עד 44) · CareerBuilder, סקר מנהלי גיוס · Martin-Lacroux &amp; Lacroux, 2017 (536 מגייסים) · Graham &amp; Santangelo, 2014, Reading and Writing (53 מחקרים)</p></details>
   </div>
 </section>
 
