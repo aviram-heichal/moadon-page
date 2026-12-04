@@ -11,6 +11,13 @@
   gtag('js', new Date());
 </script>
 <!-- End Google Tag Manager -->
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','695330871670549');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=695330871670549&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Amatic+SC:wght@700&family=Gveret+Levin&family=Assistant:wght@400;600;700&display=swap">
 <style>
 html,body{margin:0;padding:0}body{background:#fff}img{max-width:100%}[hidden]{display:none!important}
@@ -1450,6 +1457,7 @@ function go(f){var ok=false;f.onsubmit=function(e){e.preventDefault();if(ok)retu
  if(p.replace(/\D/g,'').length<9){er.textContent='כתבו מספר טלפון מלא';f.phone.focus();return}
  er.textContent='';ok=true;b.disabled=true;b.textContent='רגע, עוברים לתשלום...';
  try{(window.dataLayer=window.dataLayer||[]).push({event:'ktiv_lead'})}catch(x){}
+ try{window.fbq&&fbq('track','Lead',{content_name:'ktiv'})}catch(x){}
  var done=false,fin=function(u){if(done)return;done=true;location.href=u||PAY};
  setTimeout(function(){fin(PAY)},8000);
  fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({a:'ktivLead',name:n,email:m,phone:p,src:location.search.slice(1)})})
