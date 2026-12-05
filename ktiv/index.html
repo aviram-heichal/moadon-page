@@ -1226,6 +1226,9 @@ h1{font-size:clamp(42px,12.5vw,80px);font-weight:900;color:var(--gold);line-heig
 .ktrust .tmc i{display:block;width:20px;height:20px;border-radius:50%;background:#eb001b}
 .ktrust .tmc i+i{background:#f79e1b;margin-left:-8px;mix-blend-mode:multiply}
 .ktrust .tbit{background:#00b2a9;border-color:#00b2a9;color:#fff;font-size:17px;font-weight:900;text-transform:lowercase}
+.ktrust .tgpay{color:#5f6368;font-size:16px;font-weight:700}
+.ktrust .tgpay b{font-weight:900;background:conic-gradient(from -45deg,#ea4335 0 25%,#fbbc05 0 50%,#34a853 0 75%,#4285f4 0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ktrust .tisra{background:#0055a5;border-color:#0055a5;color:#fff;font-size:15px;font-weight:900;letter-spacing:.3px}
 .kform{display:flex;flex-direction:column;gap:12px;max-width:460px;margin:14px auto 0;text-align:right}
 .kform label{display:flex;flex-direction:column;gap:6px;font:700 18px Rubik,Assistant,sans-serif;color:inherit}
 .kform input{font:500 19px Assistant,Arial,sans-serif;padding:13px 14px;border-radius:12px;border:2px solid #c9a227;background:#fff;color:#13294b;width:100%;box-sizing:border-box}
@@ -1611,7 +1614,7 @@ h1{font-size:clamp(42px,12.5vw,80px);font-weight:900;color:var(--gold);line-heig
       <a class="cta big" href="#form">כן, אני רוצה להתחיל! 🚀</a><p class="scar">⏳ אם בדף התשלום מופיע 197 ש"ח ולא 97 ש"ח,<br>סימן שמכסת ההשקה כבר נגמרה</p>
       <p class="step" id="form"><span>שלב 1 מתוך 2</span>✍️ ממלאים פרטים, ואז תשלום</p>
       <!--FORM: Ravmesser form -> CardCom EA5 page (97, with Bit) -->
-      <form class="kform" id="kForm" novalidate><label>שם מלא<input name="name" autocomplete="name" required placeholder="השם שלכם"></label><label>מייל<input name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" required placeholder="name@gmail.com"></label><label>טלפון נייד<input name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required placeholder="050-1234567"></label><p class="kerr" id="kErr" role="alert"></p><button type="submit" class="cta big" id="kGo">להמשך לתשלום ←</button><p class="scar">⏳ אם בדף התשלום מופיע 197 ש"ח ולא 97 ש"ח,<br>סימן שמכסת ההשקה כבר נגמרה</p><p class="ksafe">🔒 התשלום מאובטח בקארדקום · אשראי או ביט</p><div class="ktrust" dir="ltr"><span class="tb tlock">🔒 SSL</span><span class="tb tpci">✔ PCI DSS</span><span class="tb tvisa">VISA</span><span class="tb tmc"><i></i><i></i></span><span class="tb tbit">bit</span></div></form>
+      <form class="kform" id="kForm" novalidate><label>שם מלא<input name="name" autocomplete="name" required placeholder="השם שלכם"></label><label>מייל<input name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" required placeholder="name@gmail.com"></label><label>טלפון נייד<input name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required placeholder="050-1234567"></label><p class="kerr" id="kErr" role="alert"></p><button type="submit" class="cta big" id="kGo">להמשך לתשלום ←</button><p class="scar">⏳ אם בדף התשלום מופיע 197 ש"ח ולא 97 ש"ח,<br>סימן שמכסת ההשקה כבר נגמרה</p><p class="ksafe">🔒 התשלום מאובטח בקארדקום · אשראי או ביט</p><div class="ktrust" dir="ltr"><span class="tb tlock">🔒 SSL</span><span class="tb tpci">✔ PCI DSS</span><span class="tb tvisa">VISA</span><span class="tb tmc"><i></i><i></i></span><span class="tb tbit">bit</span><span class="tb tgpay"><b>G</b>&nbsp;Pay</span><span class="tb tisra">isracard</span></div></form>
     </div>
   </div>
 </section>
