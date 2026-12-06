@@ -2,201 +2,51 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>רשימת קניות - לזניה 🍝</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@500;700;900&display=swap" rel="stylesheet">
+<title>רשימת קניות</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg1:#fff4e6; --bg2:#ffe3e3;
-    --card:#ffffff; --ink:#2b2140; --muted:#7a6f8a;
-    --accent:#ff6b4a; --green:#22b573; --green-soft:#e3f8ee;
-  }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html,body{margin:0}
-  body{
-    font-family:"Noto Sans Hebrew",system-ui,sans-serif;
-    background:linear-gradient(160deg,var(--bg1),var(--bg2));
-    color:var(--ink); min-height:100vh;
-    padding:18px 14px 40px;
+  body{margin:0;padding:20px 16px 50px;font-family:"Noto Sans Hebrew",Arial,sans-serif;background:#fff;color:#111}
+  .wrap{max-width:640px;margin:0 auto}
+  h1{font-size:40px;font-weight:700;line-height:1.7;margin:0 0 6px;text-align:center}
+  p.hint{font-size:22px;line-height:1.7;color:#555;text-align:center;margin:0 0 18px}
+  ul{list-style:none;margin:0;padding:0}
+  li{
+    font-size:36px;font-weight:500;line-height:1.8;
+    padding:14px 8px;border-bottom:2px solid #ddd;cursor:pointer;user-select:none;
   }
-  .wrap{max-width:520px;margin:0 auto}
-  header{text-align:center;margin-bottom:14px}
-  .chef{font-size:64px;line-height:1;display:inline-block;animation:bob 2.4s ease-in-out infinite}
-  @keyframes bob{50%{transform:translateY(-6px) rotate(-4deg)}}
-  h1{font-size:34px;font-weight:900;margin:6px 0 2px}
-  .sub{font-size:18px;color:var(--muted);margin:0}
-  .progress{
-    background:var(--card);border-radius:22px;padding:14px 16px;margin:16px 0;
-    box-shadow:0 6px 18px rgba(80,40,60,.10);
-  }
-  .ptext{display:flex;justify-content:space-between;align-items:center;font-size:20px;font-weight:700;margin-bottom:10px}
-  .ptext b{color:var(--accent);font-size:26px}
-  .bar{height:20px;background:#f1e9f3;border-radius:999px;overflow:hidden}
-  .fill{height:100%;width:0;background:linear-gradient(90deg,#ffb347,var(--accent));border-radius:999px;transition:width .45s cubic-bezier(.3,1.4,.5,1)}
-  ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-  li button{
-    width:100%;display:flex;align-items:center;gap:14px;text-align:right;
-    background:var(--card);border:3px solid transparent;border-radius:22px;
-    padding:14px 14px;font:inherit;color:inherit;cursor:pointer;
-    box-shadow:0 5px 14px rgba(80,40,60,.09);
-    transition:transform .12s, background .25s, border-color .25s;
-  }
-  li button:active{transform:scale(.97)}
-  .emoji{font-size:42px;width:56px;text-align:center;flex:none}
-  .txt{flex:1;min-width:0}
-  .name{font-size:23px;font-weight:700;line-height:1.5;display:block}
-  .tip{font-size:16px;color:var(--muted);display:block;margin-top:2px;line-height:1.5}
-  .box{
-    flex:none;width:46px;height:46px;border-radius:14px;border:3px solid #d9cfe0;
-    display:grid;place-items:center;font-size:28px;color:#fff;background:#fff;
-    transition:all .25s;
-  }
-  li.done button{background:var(--green-soft);border-color:var(--green)}
-  li.done .name{text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--green);color:#4b6b5c}
-  li.done .box{background:var(--green);border-color:var(--green);animation:pop .35s}
-  @keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
-  .reset{
-    display:block;margin:22px auto 0;background:#fff;border:2px solid #e3d6e8;color:var(--muted);
-    font:inherit;font-size:18px;font-weight:700;padding:10px 20px;border-radius:999px;cursor:pointer;
-  }
-  .confirm{display:none;text-align:center;margin-top:12px;font-size:18px}
-  .confirm.show{display:block}
-  .confirm button{font:inherit;font-size:18px;font-weight:700;border:none;border-radius:999px;padding:10px 20px;margin:6px;cursor:pointer}
-  .yes{background:var(--accent);color:#fff}
-  .no{background:#eee;color:var(--ink)}
-  /* הודעת עידוד - למטה, קטנה */
-  .cheer{
-    position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(120px);
-    background:var(--ink);color:#fff;font-size:19px;font-weight:700;padding:10px 20px;border-radius:999px;
-    box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform .3s;z-index:5;white-space:nowrap
-  }
-  .cheer.show{transform:translateX(-50%) translateY(0)}
-  /* מסך סיום */
-  .win{position:fixed;inset:0;background:rgba(43,33,64,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:10}
-  .win.show{display:flex}
-  .wincard{background:#fff;border-radius:28px;padding:28px 22px;text-align:center;max-width:400px;width:100%;animation:pop .45s}
-  .wincard .big{font-size:76px}
-  .wincard h2{font-size:30px;margin:8px 0}
-  .wincard p{font-size:20px;color:var(--muted);margin:0 0 18px;line-height:1.5}
-  .back{font:inherit;font-size:20px;font-weight:700;background:var(--accent);color:#fff;border:none;border-radius:999px;padding:12px 26px;cursor:pointer}
-  canvas{position:fixed;inset:0;pointer-events:none;z-index:11}
+  li small{display:block;font-size:26px;color:#555;line-height:1.7}
+  li.done{color:#999;text-decoration:line-through;text-decoration-thickness:4px;text-decoration-color:#d22}
+  li.done small{text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:#d22}
+  li.done::before{content:"✓ ";color:#1a9c55}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <div class="chef">👩‍🍳</div>
-    <h1>רְשִׁימַת קְנִיּוֹת</h1>
-    <p class="sub">לַזַנְיָה לְשִׁעוּר הַבִּשּׁוּל 🍝 · לוֹחֲצִים עַל מָה שֶׁקְּנִינוּ</p>
-  </header>
-
-  <div class="progress">
-    <div class="ptext"><span>קָנִינוּ כְּבָר</span><span><b id="count">0</b> מִתּוֹךְ <span id="total">8</span></span></div>
-    <div class="bar"><div class="fill" id="fill"></div></div>
-  </div>
-
-  <ul id="list"></ul>
-
-  <button class="reset" id="resetBtn">↺ לְהַתְחִיל מֵחָדָשׁ</button>
-  <div class="confirm" id="confirm">
-    לְמַחֹק אֶת כָּל הַסִּמּוּנִים?<br>
-    <button class="yes" id="yes">כֵּן, לְמַחֹק</button>
-    <button class="no" id="no">→ חֲזָרָה</button>
-  </div>
+  <h1>רְשִׁימַת קְנִיּוֹת</h1>
+  <p class="hint">לוֹחֲצִים עַל מָה שֶׁקְּנִינוּ, וְהוּא נִמְחָק בְּקַו</p>
+  <ul id="list">
+    <li>חֲצִי ק"ג בָּשָׂר</li>
+    <li>שְׁפוֹפֶרֶת רֶסֶק עַגְבָנִיּוֹת</li>
+    <li>בַּקְבּוּק עַגְבָנִיּוֹת מְרֻסָּקוֹת<small>(יֵשׁ בְּצֶ'קֶרְס בַּקְבּוּק עַגְבָנִיּוֹת אִיטַלְקִי)</small></li>
+    <li>דַּפֵּי לָזַנְיָה</li>
+    <li>גְּבִינַת מוֹצָרֶלָה<small>(גּוּשׁ / פְּרוּסוֹת)</small></li>
+    <li>מֶלַח</li>
+    <li>בָּצָל</li>
+    <li>שׁוּם</li>
+  </ul>
 </div>
-
-<div class="cheer" id="cheer"></div>
-
-<div class="win" id="win">
-  <div class="wincard">
-    <div class="big">🏆</div>
-    <h2>מְשִׂימָה הֻשְׁלְמָה!</h2>
-    <p>קְנִיתֶם אֶת כָּל הַמִּצְרָכִים 🎉<br>נִפָּגֵשׁ בְּשִׁעוּר הַבִּשּׁוּל!</p>
-    <button class="back" id="closeWin">→ חֲזָרָה לָרְשִׁימָה</button>
-  </div>
-</div>
-<canvas id="confetti"></canvas>
-
 <script>
-const ITEMS = [
-  {e:"🥩", n:"חֲצִי ק\"ג בָּשָׂר"},
-  {e:"🍅", n:"שְׁפוֹפֶרֶת רֶסֶק עַגְבָנִיּוֹת"},
-  {e:"🫙", n:"בַּקְבּוּק עַגְבָנִיּוֹת מְרֻסָּקוֹת", t:"יֵשׁ בְּצֶ'קֶרְס בַּקְבּוּק עַגְבָנִיּוֹת אִיטַלְקִי"},
-  {e:"🍝", n:"דַּפֵּי לָזַנְיָה"},
-  {e:"🧀", n:"גְּבִינַת מוֹצָרֶלָה", t:"גּוּשׁ אוֹ פְּרוּסוֹת"},
-  {e:"🧂", n:"מֶלַח"},
-  {e:"🧅", n:"בָּצָל"},
-  {e:"🧄", n:"שׁוּם"}
-];
-const KEY = "bishul-lasagna-v1";
-const CHEERS = ["יוֹפִי! 👏","כׇּל הַכָּבוֹד! ⭐","מְעֻלֶּה! 💪","עוֹד אֶחָד! 🛒","אַלּוּפִים! 🌟"];
-let done = [];
-try { done = JSON.parse(localStorage.getItem(KEY)) || []; } catch(e) { done = []; }
-
-const list = document.getElementById("list");
-document.getElementById("total").textContent = ITEMS.length;
-
-function render(){
-  list.innerHTML = "";
-  ITEMS.forEach((it,i)=>{
-    const li = document.createElement("li");
-    if (done.includes(i)) li.className = "done";
-    li.innerHTML = `<button aria-pressed="${done.includes(i)}">
-      <span class="emoji">${it.e}</span>
-      <span class="txt"><span class="name">${it.n}</span>${it.t?`<span class="tip">💡 ${it.t}</span>`:""}</span>
-      <span class="box">${done.includes(i)?"✓":""}</span></button>`;
-    li.querySelector("button").onclick = ()=>toggle(i);
-    list.appendChild(li);
-  });
-  document.getElementById("count").textContent = done.length;
-  document.getElementById("fill").style.width = (done.length/ITEMS.length*100)+"%";
-}
-
-let cheerTimer;
-function cheer(msg){
-  const c = document.getElementById("cheer");
-  c.textContent = msg; c.classList.add("show");
-  clearTimeout(cheerTimer); cheerTimer = setTimeout(()=>c.classList.remove("show"),1300);
-}
-
-function toggle(i){
-  if (done.includes(i)) done = done.filter(x=>x!==i);
-  else {
-    done.push(i);
-    if (done.length < ITEMS.length) cheer(CHEERS[Math.floor(Math.random()*CHEERS.length)]);
-    if (navigator.vibrate) navigator.vibrate(30);
-  }
-  localStorage.setItem(KEY, JSON.stringify(done));
-  render();
-  if (done.length === ITEMS.length) setTimeout(win, 350);
-}
-
-function win(){ document.getElementById("win").classList.add("show"); confetti(); }
-document.getElementById("closeWin").onclick = ()=>document.getElementById("win").classList.remove("show");
-document.addEventListener("keydown", e=>{ if(e.key==="Escape") document.getElementById("win").classList.remove("show"); });
-
-const confirmBox = document.getElementById("confirm");
-document.getElementById("resetBtn").onclick = ()=>confirmBox.classList.add("show");
-document.getElementById("no").onclick = ()=>confirmBox.classList.remove("show");
-document.getElementById("yes").onclick = ()=>{ done=[]; localStorage.setItem(KEY,"[]"); confirmBox.classList.remove("show"); render(); };
-
-function confetti(){
-  const cv = document.getElementById("confetti"), ctx = cv.getContext("2d");
-  cv.width = innerWidth; cv.height = innerHeight;
-  const colors = ["#ff6b4a","#ffb347","#22b573","#4aa8ff","#c77dff","#ffd93d"];
-  const P = Array.from({length:140},()=>({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*.5,
-    r:5+Math.random()*7,c:colors[Math.floor(Math.random()*colors.length)],vy:2+Math.random()*4,vx:-2+Math.random()*4,a:Math.random()*6}));
-  let t=0;
-  (function frame(){
-    ctx.clearRect(0,0,cv.width,cv.height);
-    P.forEach(p=>{p.y+=p.vy;p.x+=p.vx;p.a+=.1;ctx.fillStyle=p.c;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a);ctx.fillRect(-p.r/2,-p.r/2,p.r,p.r*1.6);ctx.restore();});
-    if(++t<200) requestAnimationFrame(frame); else ctx.clearRect(0,0,cv.width,cv.height);
-  })();
-}
-render();
+const KEY="bishul-simple-v1", items=[...document.querySelectorAll("#list li")];
+let done=[]; try{done=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+items.forEach((li,i)=>{
+  if(done.includes(i)) li.classList.add("done");
+  li.onclick=()=>{li.classList.toggle("done");
+    done=items.map((x,j)=>x.classList.contains("done")?j:-1).filter(j=>j>=0);
+    localStorage.setItem(KEY,JSON.stringify(done));};
+});
 </script>
 </body>
 </html>
