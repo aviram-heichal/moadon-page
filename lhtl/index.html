@@ -246,6 +246,57 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
 
 
 .tcard.wideph{grid-template-columns:1fr}.tcard.wideph .ph{min-height:0;aspect-ratio:635/325;background-position:center 30%}
+
+/* ===== v3: readability + conversion ===== */
+body{font-size:20px}
+.band{padding:84px 0}
+.band+.band{border-top:0}
+h2{position:relative;padding-bottom:22px;margin-bottom:26px}
+h2::after{content:"";position:absolute;bottom:0;right:50%;transform:translateX(50%);width:90px;height:6px;border-radius:6px;background:linear-gradient(90deg,#ffca28,#bf8c14)}
+.guar h2::after{right:0;transform:none}
+p{max-width:720px;margin-left:auto;margin-right:auto}
+.lead{font-weight:600}
+.hl{background:linear-gradient(transparent 52%,#ffe082 52%);padding:0 4px;font-weight:800}
+.red{color:#c62828}
+.mark{color:#c62828;font-weight:900}
+/* hero */
+.hero h1{text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.hero .learn{border:4px solid #ffca28;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hero .learn p{line-height:1.55}
+/* testimonial quote mark */
+.tcard .tx{position:relative}
+.tcard .tx::before{content:"\201D";position:absolute;top:-6px;left:18px;font-family:Georgia,serif;font-size:110px;line-height:1;color:#ffe082}
+.tcard .quote p{font-size:19.5px;line-height:1.65}
+/* pain story timeline */
+.tl{position:relative;max-width:720px;margin:10px auto 0;padding-right:58px}
+.tl::before{content:"";position:absolute;right:21px;top:10px;bottom:10px;width:4px;border-radius:4px;background:linear-gradient(#ffca28,#ff7043)}
+.tl .st{position:relative;margin:0 0 30px;text-align:right}
+.tl .st .ic{position:absolute;right:-58px;top:-4px;width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:24px;box-shadow:0 0 0 4px rgba(255,202,40,.45)}
+.tl .st .beat{margin:0 0 6px;text-align:right;font-size:clamp(23px,3.8vw,29px)}
+.tl .st p{text-align:right;margin:0 0 8px;font-size:19.5px}
+.dark .bigquote{background:rgba(255,255,255,.06);border:3px dashed #ffca28;border-radius:20px;padding:18px 20px}
+/* discoveries: big numerals */
+.disc .tag{font-size:22px;padding:8px 30px;box-shadow:0 6px 14px rgba(198,40,40,.35)}
+.disc h3{font-size:clamp(24px,4vw,30px)}
+.disc p{text-align:center}
+/* solution */
+.col.bad li,.col.good li{line-height:1.5}
+.col.bad p b{color:#c62828;font-size:21px}
+/* offer value + price emphasis */
+.offer h3{font-size:clamp(26px,4.4vw,34px);color:#c62828}
+.offer .pricebig,.join .pricebig{background:#e8f5e9;border-radius:16px;padding:14px 10px;border:3px solid #81c784}
+/* guarantee */
+.guar img{filter:drop-shadow(0 10px 18px rgba(21,101,192,.35))}
+/* who */
+.person ul li::marker{color:#bf8c14}
+/* sticky CTA (mobile) */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(16,35,63,.97);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 -6px 20px rgba(0,0,0,.3);transform:translateY(110%);transition:transform .3s}
+.sticky.on{transform:none}
+.sticky .pr{color:#fff;font-family:Rubik,sans-serif;font-weight:800;font-size:17px;line-height:1.2}
+.sticky .pr s{color:#9fb0c8;font-weight:600;font-size:14px;display:block}
+.sticky .pr b{color:#ffca28;font-size:22px}
+.sticky a{flex:0 0 auto;background:linear-gradient(180deg,#34d06a,#178a42);color:#fff;text-decoration:none;font-family:Rubik,sans-serif;font-weight:900;font-size:18px;padding:12px 18px;border-radius:14px;border:2px solid #fff}
+@media(max-width:760px){.sticky{display:flex}body{padding-bottom:76px}.band{padding:60px 0}.tl{padding-right:50px}.tl .st .ic{right:-50px;width:40px;height:40px;font-size:20px}.tl::before{right:18px}}
 </style>
 </head>
 <body>
@@ -276,7 +327,7 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
 <section class="band mist">
   <div class="wrap">
     <h2>השיטה שאיתה כל הורה יכול להפוך את הלמידה עם הילד לחוויה נעימה.</h2>
-    <p class="lead center" style="margin-bottom:30px">בלי ויכוחים ותסכולים ובלי להרגיש כמו "המורה" שלו <b class="hl">והכול תוך 14 יום!</b></p>
+    <p class="lead center" style="margin-bottom:30px"><b>בלי ויכוחים ותסכולים</b> ובלי להרגיש כמו "המורה" שלו <b class="hl">והכול תוך 14 יום!</b></p>
     <div class="tcard wideph">
       <div class="ph" style="background-image:url(img/merav_israel2.jpg)" role="img" aria-label="מירב וישראל רבינוביץ"></div>
       <div class="tx">
@@ -308,7 +359,7 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
 <section class="band">
   <div class="wrap">
     <h2>מה כוללת התכנית ללמוד כיצד ללמוד? 🎓</h2>
-    <p class="center lead">כשאתם נרשמים לתכנית אתם מקבלים גישה למערכת הקורס.<br>שם מופיעות כל ההדרכות המקיפות והמשימות להפנמת החומר.<br>ועוד הרבה יותר מזה (אבל על כך בהמשך)<br><b>הכול פשוט ומובן וקל ליישום!</b></p>
+    <p class="center lead">כשאתם נרשמים לתכנית אתם מקבלים גישה למערכת הקורס.<br>שם מופיעות כל ההדרכות המקיפות והמשימות להפנמת החומר.<br>ועוד הרבה יותר מזה (אבל על כך בהמשך)<br><span class="hl">הכול פשוט ומובן וקל ליישום!</span></p>
     <h3 class="center" style="margin-top:30px">אבל מה שבאמת חשוב זה התוצאות שמקבלים מהתכנית:</h3>
     <div class="results">
       <div><i>🔥</i><b>מגבירים את הרצון ללמוד</b>לומדים מה משפיע על המוטיבציה ואיך גורמים לילד לרצות ללמוד</div>
@@ -329,7 +380,7 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
 <section class="band dark">
   <div class="wrap center">
     <h2>זה הזמן הכי חשוב לקדם את הילד שלך, כדי שלא ישאר מאחור!</h2>
-    <p class="lead">ועכשיו אפשר ללמד אותו איך ללמוד כדי שיהפוך לעצמאי בלימודים,<br>יחווה פחות תסכולים, יפסיק לצבור פערים ויחווה עוד הצלחות.</p>
+    <p class="lead">ועכשיו אפשר ללמד אותו איך ללמוד כדי שיהפוך <b class="gold">לעצמאי בלימודים</b>,<br>יחווה פחות תסכולים, יפסיק לצבור פערים ויחווה עוד הצלחות.</p>
     <p class="lead"><span class="gold"><b>והכל במחיר השקה מיוחד + חבילת בונוסים ענקית</b></span> שתאיץ אותו לאורך כל השנה בלימודים</p>
     <div class="ctabox"><a class="cta" href="#join">תנו לי גישה לתכנית במחיר המוזל 🚀</a></div>
   </div>
@@ -397,27 +448,30 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
 <section class="band dark">
   <div class="wrap story">
     <h2>אמא, אבא, זה קורה כמעט לכולנו... 😔</h2>
-    <p>אנחנו חוזרים מהעבודה ומגלים שיש לילד שיעורים או מבחן שצריך להתכונן אליו. אבל הוא כמובן מעדיף לשבת על "פורטנייט" או משחק מחשב אחר, לראות טלוויזה או להיות דבוק למסך אחר. ומה אז?</p>
-    <p class="beat">"המלחמה" מתחילה!</p>
+    <p class="lead center">אנחנו חוזרים מהעבודה ומגלים שיש לילד שיעורים או מבחן שצריך להתכונן אליו. אבל הוא כמובן מעדיף לשבת על "פורטנייט" או משחק מחשב אחר, לראות טלוויזה או להיות דבוק למסך אחר. ומה אז?</p>
+    <div class="tl">
+    <div class="st"><span class="ic">⚔️</span><p class="beat">"המלחמה" מתחילה!</p>
     <p>אחרי שביררנו במה יש שיעורים, הקרב הראשון הוא לגרום לו לשבת איתנו. בדרך כלל הוא אומר שאין לו כח ללמוד (כאילו שלנו יש אחרי יום עבודה).</p>
-    <p>בסוף, אחרי כמה בקשות, שאגות, שוחד או איומים - אנחנו מצליחים איכשהו להושיב אותו אבל אז...</p>
-    <p class="beat">הקרב השני מתחיל!</p>
-    <p>הוא משתעמם, נמרח על השולחן, נזכר שהוא צריך לשירותים, צמא או רעב. בקיצור כל דבר שיעזור לו לברוח מהלימודים (ומאיתנו)</p>
-    <p class="beat">בהתחלה עוד יש לנו סבלנות...</p>
-    <p>אנחנו "אוספים" אותו ומחזירים אותו לעניינים אבל לפעמים זה נמרח ולוקח שעות כי הוא מאבד את הריכוז או שוכח.</p>
-    <p class="beat">זה מתסכל גם אותו וגם אותנו.</p>
+    <p>בסוף, אחרי כמה בקשות, שאגות, שוחד או איומים - אנחנו מצליחים איכשהו להושיב אותו אבל אז...</p></div>
+    <div class="st"><span class="ic">😩</span><p class="beat">הקרב השני מתחיל!</p>
+    <p>הוא משתעמם, נמרח על השולחן, נזכר שהוא צריך לשירותים, צמא או רעב. בקיצור כל דבר שיעזור לו לברוח מהלימודים (ומאיתנו)</p></div>
+    <div class="st"><span class="ic">⏳</span><p class="beat">בהתחלה עוד יש לנו סבלנות...</p>
+    <p>אנחנו "אוספים" אותו ומחזירים אותו לעניינים אבל לפעמים זה נמרח ולוקח שעות כי הוא מאבד את הריכוז או שוכח.</p></div>
+    <div class="st"><span class="ic">💥</span><p class="beat">זה מתסכל גם אותו וגם אותנו.</p>
     <p>בסוף אנחנו "מאבדים את זה" ונשברים.</p>
-    <p>מתחילים להתווכח, מתאכזבים, מרימים את הקול וחושבים לעצמינו:</p>
+    <p>מתחילים להתווכח, מתאכזבים, מרימים את הקול וחושבים לעצמנו:</p></div>
+    </div>
     <p class="bigquote">"לא רוצים יותר להיות המורים שלו"</p>
-    <p>רוצים להישאר רק ההורים שלו. והאמת...בצדק!<br>למה להרוס את היחסים בשביל שיעורי בית?<br>אבל אז אנחנו חושבים:</p>
-    <p class="beat">מה יהיה אם הוא יכשל במבחנים והדימוי העצמי שלו יפגע?</p>
-    <p>הוא יתחיל להרגיש חלש או בעייתי ואנחנו בטח לא רוצים שזה יקרה.<br>אז מה עושים?</p>
-    <p class="beat">לוקחים עזרה חיצונית שעולה הרבה כסף</p>
-    <p>אנחנו מוכנים להוציא מאות ואלפי שקלים כל חודש.<br>רק בשביל שהמורה הפרטית תעשה איתו שיעורים - לנו נשבר!</p>
+    <div class="tl"><div class="st"><span class="ic">💭</span><p>רוצים להישאר רק ההורים שלו. והאמת...בצדק!<br>למה להרוס את היחסים בשביל שיעורי בית?<br>אבל אז אנחנו חושבים:</p></div>
+    <div class="st"><span class="ic">😟</span><p class="beat">מה יהיה אם הוא יכשל במבחנים והדימוי העצמי שלו יפגע?</p>
+    <p>הוא יתחיל להרגיש חלש או בעייתי ואנחנו בטח לא רוצים שזה יקרה.<br>אז מה עושים?</p></div>
+    <div class="st"><span class="ic">💸</span><p class="beat">לוקחים עזרה חיצונית שעולה הרבה כסף</p>
+    <p>אנחנו מוכנים להוציא מאות ואלפי שקלים כל חודש.<br>רק בשביל שהמורה הפרטית תעשה איתו שיעורים - לנו נשבר!</p></div>
+    </div>
     <div class="pill">
       <p class="lead">מוכר? אם גם אצלכם זה המצב חשוב שתדעו -</p>
       <p class="bigquote" style="margin:6px 0 14px">אתם ממש לא לבד!</p>
-      <p>הרבה מאוד הורים נתקלים בבעיה הזו<br><b>וממש לא באשמתם</b><br>ובתכל'ס גם הילד לא אשם!</p>
+      <p>הרבה מאוד הורים נתקלים בבעיה הזו<br><b>וממש לא באשמתם</b><br><b>ובתכל'ס גם הילד לא אשם!</b></p>
       <p>הוא סובל בלימודים, קשה לו<br>וזה מוריד לו את החשק ללמוד.<br>אבל זה לא בגלל שהוא "עצלן" או משהו כזה...</p>
       <p><b>יש סיבה אחרת.</b><br>וזו הסיבה שבגללה הילד שלך סובל בלימודים.<br>אז בואו נכיר אותה!</p>
     </div>
@@ -432,7 +486,7 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
 
     <div class="disc">
       <span class="tag">תגלית ראשונה</span>
-      <h3>קיימים 3 מחסומים בלבד שיכולים לגרום לכל אחד להפסיק להבין את החומר בזמן שהוא לומד!</h3>
+      <h3>קיימים <span class="hl">3 מחסומים בלבד</span> שיכולים לגרום לכל אחד להפסיק להבין את החומר בזמן שהוא לומד!</h3>
       <img src="img/14.png" alt="3 מחסומים" style="margin:16px auto;max-width:520px;width:100%">
       <p class="center">המחסומים הללו גורמים לנו לא להבין את החומר אבל יש עוד...</p>
     </div>
@@ -449,7 +503,7 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
       <p><b>אבל לא רק...</b></p>
       <p>למעשה ישנן <b class="hl">22 תחושות לא נעימות</b> שיכולות לקרות לילד שלך בזמן שהוא לומד.<br>וכמו שאמרנו, זה קורה כשהוא נתקל ב-3 מחסומי הלמידה ומפסיק להבין את החומר.</p>
       <p>הנה עוד כמה דוגמאות לתחושות האלו:<br><b>כאבי ראש, בלבול, עצבנות, חוסר אנרגיה</b></p>
-      <p class="bridge" style="margin:18px 0">התחושות הללו הן מה שהופך את הלמידה לסבל!</p>
+      <p class="bridge" style="margin:18px auto">התחושות הללו הן מה שהופך את הלמידה <span class="mark">לסבל!</span></p>
       <p><b>ומה קורה כאשר הלימודים הופכים לסבל?</b><br>הילד מתחיל לפתח שנאה ללימודים וגם לשיעורי הבית.<br>הוא מתחיל להרגיש שהוא לא מסוגל.<br>הוא מפסיק להיות סקרן ומאבד את המוטיבציה ללמוד.</p>
       <p>וזה הרגע שבו הוא שואל את עצמו:</p>
       <p class="bigquote">"בשביל מה אני צריך את זה?!"</p>
@@ -467,7 +521,7 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
         <div class="barrier"><img src="img/19.png" alt=""><h4>מחסום 2</h4><p>גורם לילד להרגיש<br>בלבול בזמן שהוא לומד</p></div>
         <div class="barrier"><img src="img/19.png" alt=""><h4>מחסום 3</h4><p>גורם לילד להרגיש עייפות, חוסר קשב, חרדה או לחץ, וגם לשכוח את החומר בזמן שהוא לומד</p></div>
       </div>
-      <p class="bridge">כלומר: כל מחסום גורם לילד שלנו לסבול בצורה אחרת!</p>
+      <p class="bridge">כלומר: <span class="mark">כל מחסום</span> גורם לילד שלנו לסבול בצורה אחרת!</p>
     </div>
 
     <h3 class="center" style="margin-top:34px">אז מה קורה כשהילד לא מכיר מחסומי הלמידה<br>ולא יודע לטפל בהם? זה הולך ככה:</h3>
@@ -669,7 +723,7 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
       <h3>עוזב את הכול ומתנדב בבית ספר</h3>
       <p>אחרי כמה חודשים חזרתי לארץ להמשיך בלימודים ובעבודה.</p>
       <p>הפעם הייתי עם הכלים החדשים וגיליתי שדוד שלי צדק: נהיה לי קל ללמוד!</p>
-      <p><b>הממוצע של המבחנים שלי בשנה האחרונה במכללה למנהל היה 96.</b> כנראה הכי גבוה בקמפוס.</p>
+      <p><b>הממוצע של המבחנים שלי בשנה האחרונה במכללה למנהל היה <span class="hl">96</span>.</b> כנראה הכי גבוה בקמפוס.</p>
       <p>גם בעבודה התחלתי להבין כל דבר שאני קורא. התחלתי להנות מקריאה, התחלתי להרגיש שאני לא מתעייף, לא מאבד את הקשב ובקיצור יודע איך ללמוד!</p>
       <p>אחרי חודשיים נוספים בעבודה החלטתי שאני חייב להעביר את זה הלאה!</p>
       <p><b>עזבתי הכול והתחלתי ללמד את השיטה!</b></p>
@@ -747,9 +801,9 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
       </div>
     </div>
     <h3 style="margin-top:26px">מה זה אומר?</h3>
-    <p>זה אומר שיש לכם <b>10 ימים</b> ללמוד את התכנית, לעבוד עם הילד ו...</p>
+    <p>זה אומר שיש לכם <span class="hl">10 ימים</span> ללמוד את התכנית, לעבוד עם הילד ו...</p>
     <p>במידה ואינכם מרוצים מהתכנים או שאתם מרגישים שהם לא נותנים לכם פתרון,<br>אתם פשוט שולחים לנו מייל ומקבלים החזר כספי מלא על התכנית.</p>
-    <p><b>בלי אותיות קטנות ובלי שטויות.</b></p>
+    <p class="bridge" style="margin:18px auto">בלי אותיות קטנות ובלי שטויות.</p>
     <p>אנחנו מוכנים להתחייב על זה כי אנחנו יודעים שאם תעשו את התכנית כמו שצריך,<br>יהיה לילד שלכם שיפור גדול בלימודים שיבוא לידי ביטוי גם בביטחון העצמי שלו<br>וגם בתוצאות בתעודה.</p>
     <p class="bridge" style="margin-top:20px">זה הזמן לצאת לדרך:</p>
     <div class="ctabox"><a class="cta" href="#join">תנו לי גישה לתכנית במחיר המוזל 🚀</a></div>
@@ -811,5 +865,7 @@ footer img{width:200px;margin:0 auto 12px;border-radius:6px}
   <img src="img/39.png" alt="אבירם היכל - העוצמה בחינוך">
   <p>© 2026 כל הזכויות שמורות לאבירם היכל – העוצמה בחינוך.<br>תודה לספריית ל. רון האברד על הזכות להשתמש בתמונות מתוך עבודותיו והספר ללמוד כיצד ללמוד.</p>
 </footer>
+<div class="sticky" id="sticky"><div class="pr"><s>1450 ש"ח</s><b>785 ש"ח</b></div><a href="#join">תנו לי גישה 🚀</a></div>
+<script>(function(){var b=document.getElementById('sticky'),j=document.getElementById('join');function f(){var y=scrollY,jt=j.getBoundingClientRect().top;b.classList.toggle('on',y>700&&jt>innerHeight*0.6)}addEventListener('scroll',f,{passive:true});f()})();</script>
 </body>
 </html>
