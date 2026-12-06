@@ -1,6 +1,10 @@
 <!doctype html>
-<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
-<title>ללמוד כיצד ללמוד | אבירם היכל</title>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>ללמוד כיצד ללמוד - דף הסבר והרשמה לתכנית</title>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WTHM8Q6"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -16,918 +20,770 @@ fbq('init','695330871670549');fbq('track','PageView');
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=695330871670549&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel -->
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Assistant:wght@400;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Assistant:wght@400;600;700;800&display=swap">
 <style>
-:root{
-  --navy:#10233f; --navy2:#1b3459; --gold:#e3b23c; --gold-deep:#a97c12; --gold-soft:#fff5d9;
-  --paper:#ffffff; --mist:#f2f5f9; --ink:#1b2738; --muted:#55637a; --line:#d8dfe9; --ok:#1f8a4c; --ok-soft:#e7f6ec;
-  --head:"Rubik","Arial Hebrew",Arial,sans-serif; --body:"Assistant","Arial Hebrew",Arial,sans-serif;
-}
+:root{--navy:#10233f;--navy2:#1b3a63;--gold:#bf8c14;--gold2:#e9b949;--cream:#fdf8ec;--mist:#f2f5fa;--ink:#1f2a37;--muted:#5b6676;--line:#e3e8f0;--green:#1f8a4c}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:20px;line-height:1.55;direction:rtl;text-align:center;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--ok)}
-h1,h2,h3{font-family:var(--head);margin:0;text-wrap:balance;line-height:1.2}
-p{margin:0}
-img{max-width:100%}
-.wrap{max-width:660px;margin-inline:auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));display:grid;gap:20px}
-.band{padding-block:48px}
+body{margin:0;font-family:Assistant,Arial,sans-serif;font-size:19px;line-height:1.7;color:var(--ink);background:#fff;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,h4{font-family:Rubik,Arial,sans-serif;line-height:1.25;margin:0 0 14px;color:var(--navy)}
+h2{font-size:clamp(28px,4.6vw,40px);font-weight:800;text-align:center}
+h3{font-size:clamp(22px,3.4vw,27px);font-weight:700}
+p{margin:0 0 14px}
+b,strong{font-weight:800}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+.wide{max-width:1040px}
+.band{padding:64px 0}
 .mist{background:var(--mist)}
+.cream{background:var(--cream)}
 .dark{background:var(--navy);color:#fff}
-h2{font-size:clamp(28px,7vw,38px);font-weight:800;color:var(--navy)}
-.dark h2{color:var(--gold)}
-.lines{display:grid;gap:12px;font-size:21px}
-.lines b{color:var(--navy)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.dark h2,.dark h3{color:#fff}
+.center{text-align:center}
+.lead{font-size:clamp(20px,2.8vw,23px)}
+.muted{color:var(--muted)}
+.gold{color:var(--gold)}
+.dark .gold{color:var(--gold2)}
+.hl{background:linear-gradient(transparent 58%,#ffe39a 58%);padding:0 2px}
+.dark .hl{background:none;color:var(--gold2)}
 
-/* done bar: the purchase worked */
-.done{background:var(--ok);color:#fff;padding-block:16px}
-.done .wrap{grid-template-columns:auto 1fr;align-items:center;gap:14px;text-align:right}
-.done .face{width:clamp(92px,26vw,128px);box-shadow:0 0 0 4px #fff,0 6px 18px rgba(0,0,0,.25)}
-.done-txt{display:grid;gap:4px}
-.done strong{font-family:var(--head);font-size:clamp(24px,6.6vw,34px);font-weight:900;line-height:1.1}
-.done .done-big{font-family:var(--head);font-weight:800;font-size:clamp(19px,5.2vw,26px);line-height:1.2;color:#fff}
-.done p{font-size:16px;line-height:1.35;color:#e9fbef}
-.done small{font-size:14px;color:#cdeed9}
+/* top */
+.topbar{background:var(--navy);color:#fff;text-align:center;font-family:Rubik,sans-serif;font-weight:700;font-size:17px;padding:10px 16px}
+.ribbon{overflow:hidden;background:#fff;border-top:3px solid #1e5bb8;border-bottom:3px solid #1e5bb8;white-space:nowrap}
+.ribbon .track{display:inline-block;padding:9px 0;animation:mq 28s linear infinite;font-family:Rubik,sans-serif;font-weight:700;color:#1e5bb8;font-size:17px}
+.ribbon span{margin:0 26px}
+@keyframes mq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.hero{padding:40px 0 56px;text-align:center;background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+.hero .kicker{font-family:Rubik,sans-serif;font-weight:500;font-size:clamp(22px,3.4vw,28px);color:var(--navy2);margin-bottom:8px}
+.hero h1{font-size:clamp(31px,5.4vw,50px);font-weight:900;margin-bottom:16px}
+.hero .nos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin:0 0 26px;padding:0;list-style:none}
+.hero .nos li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:700;font-size:17px;color:var(--navy2)}
+.hero .nos li::before{content:"✕ ";color:#c0392b}
+.heroimg{border-radius:16px;box-shadow:0 14px 40px rgba(16,35,63,.18);margin:0 auto 28px;max-width:780px;width:100%}
+.learn{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:22px 24px;max-width:700px;margin:0 auto 22px;text-align:right}
+.learn h3{margin-bottom:8px}
+.pricebig{font-family:Rubik,sans-serif;font-size:clamp(22px,3.6vw,30px);font-weight:800;color:var(--navy);margin:6px 0 4px}
+.pricebig s{color:#9aa4b2;font-weight:700}
+.pricebig .now{color:var(--green)}
+.fit{max-width:700px;margin:18px auto 0;font-size:18px;color:var(--muted)}
 
-/* hero */
-.hero{background:var(--navy);color:#fff;padding-block:30px 44px}
-.hero .wrap{justify-items:center;gap:14px}
-.who{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:600;color:#d8e2f1}
-.who div{display:flex;border:2px solid var(--gold);border-radius:10px;overflow:hidden}
-.who button{background:transparent;color:#fff;border:0;font-family:var(--head);font-weight:700;font-size:17px;padding:4px 16px;min-height:40px;cursor:pointer}
-.who button[aria-pressed="true"]{background:var(--gold);color:var(--navy)}
-.news{font-family:var(--head);font-weight:900;font-size:clamp(34px,10vw,58px);line-height:1.12;color:#fff}
-.face{width:clamp(96px,28vw,132px);aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px var(--gold)}
-.club-name{font-size:17px;font-weight:600;color:#aebcd2;margin-top:-4px}
-h1{font-size:clamp(42px,12.5vw,80px);font-weight:900;color:var(--gold);line-height:1.06}
-.sub{font-size:21px;line-height:1.45;max-width:30em}
-.sub b{color:var(--gold)}
-
-.vid-line{font-family:var(--head);font-weight:700;font-size:20px;color:#fff}
-.vid{position:relative;display:block;width:100%;max-width:620px;aspect-ratio:16/9;padding:0;border:5px solid var(--gold);border-radius:18px;overflow:hidden;background:#000;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
-.play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:var(--gold);color:var(--navy);font-size:34px;display:grid;place-items:center;padding-left:6px;box-shadow:0 4px 16px rgba(0,0,0,.4)}
 /* buttons */
-.ctabox{display:grid;gap:10px;justify-items:center;width:100%}
-.cta{display:block;width:min(100%,520px);background:var(--gold);color:var(--navy);text-decoration:none;font-family:var(--head);font-weight:800;font-size:clamp(22px,6vw,27px);line-height:1.25;padding:18px 20px 14px;border-radius:16px;border:0;box-shadow:0 6px 0 var(--gold-deep);cursor:pointer}
-.cta small{display:block;font-family:var(--body);font-weight:700;font-size:16px;margin-top:4px;color:var(--navy2)}
-.cta:active{transform:translateY(3px);box-shadow:0 3px 0 var(--gold-deep)}
-.nothanks{background:none;border:0;color:inherit;opacity:.75;font-family:var(--body);font-size:16px;text-decoration:underline;cursor:pointer;padding:8px}
+.cta{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;font-family:Rubik,sans-serif;font-weight:800;font-size:clamp(20px,3vw,24px);padding:17px 34px;border-radius:14px;box-shadow:0 8px 0 #8d6608,0 14px 26px rgba(191,140,20,.35);transition:transform .12s}
+.cta:hover{transform:translateY(-2px)}
+.ctabox{text-align:center;margin:30px 0 8px}
+.notes{max-width:640px;margin:16px auto 0;font-size:16px;color:var(--muted);text-align:center;line-height:1.55}
+.notes p{margin:0 0 4px}
+.dark .notes{color:#c9d3e3}
 
-/* math list */
-.topics{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;margin:0;padding:0}
-.topics li{background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px 14px;font-family:var(--head);font-weight:700;font-size:18px;color:var(--navy)}
-.topics li.have{border-color:var(--ok);background:var(--ok-soft)}
-.topics li.have::after{content:" ✓ כבר אצלכם";font-family:var(--body);font-size:15px;color:var(--ok)}
-.covers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0}
-.covers li{position:relative}
-.covers img{display:block;width:100%;aspect-ratio:480/256;object-fit:cover;border-radius:12px;box-shadow:0 2px 8px rgba(16,35,63,.18)}
-.covers li.have img{outline:4px solid var(--ok);outline-offset:-2px}
-.covers li.have::after{content:"✓ כבר אצלכם";position:absolute;top:6px;left:6px;background:var(--ok);color:#fff;font-weight:700;font-size:14px;padding:2px 9px;border-radius:999px}
-@media (min-width:560px){.covers{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.covers li.plus{grid-column:span 2;display:grid}
-.plus-in{display:grid;place-content:center;gap:2px;min-height:100%;background:var(--navy);border:3px solid var(--gold);border-radius:12px;padding:14px;color:#fff;font-family:var(--head);font-weight:700;font-size:clamp(17px,4.6vw,21px);line-height:1.3;box-shadow:0 2px 8px rgba(16,35,63,.18)}
-.plus-in b{color:var(--gold);font-size:1.35em;font-weight:900}
-@media (min-width:560px){.covers li.plus{grid-column:span 1}.plus-in{aspect-ratio:480/256;font-size:16px;padding:8px}}
-.gaps{list-style:none;margin:0;padding:0;display:grid;gap:8px;justify-items:center}
-.gaps li{background:var(--mist);border-radius:12px;padding:8px 16px;font-weight:700;color:var(--navy)}
-.gaps li::before{content:"✋ "}
-.res{border:4px solid var(--gold);background:var(--gold-soft);border-radius:18px;padding:20px 18px;display:grid;gap:6px}
-.res span{font-family:var(--head);font-weight:800;font-size:20px;color:var(--gold-deep)}
-.res p{font-family:var(--head);font-weight:800;font-size:clamp(24px,6.4vw,30px);line-height:1.3;color:var(--navy)}
+/* testimonials */
+.tcard{background:#fff;border-radius:18px;box-shadow:0 8px 28px rgba(16,35,63,.10);overflow:hidden;display:grid;grid-template-columns:260px 1fr;margin:0 0 26px;border:1px solid var(--line)}
+.tcard .ph{background-size:cover;background-position:center;min-height:260px}
+.tcard .tx{padding:24px 26px}
+.tcard .who{font-family:Rubik,sans-serif;font-weight:700;color:var(--gold);font-size:20px;margin-bottom:10px}
+.tcard .quote{font-size:18px}
+@media(max-width:720px){.tcard{grid-template-columns:1fr}.tcard .ph{min-height:300px}}
+.bridge{font-family:Rubik,sans-serif;font-weight:700;font-size:clamp(21px,3.2vw,26px);color:var(--navy);text-align:center;max-width:720px;margin:0 auto}
 
-/* app */
-.newtag{justify-self:center;background:var(--gold);color:var(--navy);font-family:var(--head);font-weight:800;font-size:17px;padding:5px 14px;border-radius:999px}
-.app-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
-.app-pair figure{margin:0;display:grid;gap:8px}
-.app-pair img{width:100%;border-radius:16px;border:4px solid var(--gold);background:#fff;aspect-ratio:397/600;object-fit:cover;object-position:top}
-.app-pair figcaption{font-size:16px;font-weight:600;color:#d8e2f1}
-.feats{list-style:none;margin:0;padding:0;display:grid;gap:10px;text-align:right}
-.feats li{background:var(--navy2);border-radius:14px;padding:12px 16px;font-size:19px}
-.feats b{color:var(--gold)}
+/* results list */
+.results{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.results div{background:#fff;border:1px solid var(--line);border-right:5px solid var(--green);border-radius:12px;padding:14px 16px;font-size:18px}
+.results b{display:block;color:var(--navy);font-family:Rubik,sans-serif;font-weight:700;font-size:19px;margin-bottom:2px}
+@media(max-width:720px){.results{grid-template-columns:1fr}}
 
-/* more in the club */
-.more{list-style:none;margin:0;padding:0;display:grid;gap:12px;text-align:right}
-.more li{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 16px}
-.more h3{font-size:21px;color:var(--navy)}
-.more li.me{border-color:var(--gold);background:var(--gold-soft)}
-.more li.me p{color:var(--ink)}
-.more p{font-size:18px;color:var(--muted)}
-
-/* stories */
-.stories{display:grid;gap:16px}
-.story{background:#fff;border:2px solid var(--line);border-radius:18px;padding:18px;display:grid;gap:10px;text-align:right}
-.story h3{font-size:21px;color:var(--navy)}
-.story p{font-size:18px}
-.story footer{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--muted);font-size:16px}
-.story footer img{width:52px;height:52px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--gold)}
-
-.letter{background:#fff;border:2px solid var(--line);border-radius:22px;padding:26px 20px;display:grid;gap:14px;text-align:right;box-shadow:0 6px 20px rgba(16,35,63,.08)}
-.letter-face{justify-self:center;width:clamp(100px,30vw,140px);aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px var(--gold)}
-.letter h2{text-align:right}
-.letter p{font-size:20px;line-height:1.55}
-.letter b{color:var(--navy)}
-.letter ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:20px;font-weight:700;color:var(--navy)}
-.letter-sign{font-family:var(--head);font-weight:700;font-size:22px;color:var(--navy)}
-.guarantee{position:relative;background:#fff;border:4px solid var(--navy);border-radius:22px;padding:58px 20px 22px;margin-top:52px;display:grid;gap:12px;justify-items:center;box-shadow:0 0 0 6px var(--gold-soft),0 10px 28px rgba(16,35,63,.12)}
-.seal{position:absolute;top:-52px;left:50%;transform:translateX(-50%);width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6d27a,var(--gold) 55%,var(--gold-deep));display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.25)}
-.seal-in{width:84px;height:84px;border-radius:50%;border:2px dashed var(--navy);display:grid;place-content:center;text-align:center;color:var(--navy);line-height:1}
-.seal-in b{font-family:var(--head);font-weight:900;font-size:23px;letter-spacing:-.5px}
-.seal-in span{font-family:var(--head);font-weight:800;font-size:14px;margin-top:3px}
-.guarantee h3{font-family:var(--head);font-weight:900;font-size:clamp(26px,6.8vw,32px);color:var(--navy)}
-.g-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;text-align:right;width:100%}
-.g-list li{position:relative;padding-right:34px;font-size:clamp(18px,4.8vw,20px);line-height:1.45;color:var(--ink)}
-.g-list li::before{content:"✓";position:absolute;right:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--ok);color:#fff;font-weight:900;font-size:15px;display:grid;place-items:center}
-.g-list b{color:var(--navy)}
-.g-sign{font-family:"Brush Script MT","Segoe Script",var(--head);font-size:26px;color:var(--navy2);border-top:2px solid var(--line);padding-top:8px;width:100%}
-/* offer */
-.offer{background:#fff;color:var(--ink);border:5px solid var(--gold);border-radius:22px;padding:24px 18px;display:grid;gap:14px;justify-items:center}
-.only{background:#c0392b;color:#fff;font-family:var(--head);font-weight:800;font-size:17px;padding:5px 14px;border-radius:999px}
-.prices{display:flex;align-items:flex-end;justify-content:center;gap:22px;flex-wrap:wrap}
-.price{display:grid;justify-items:center;gap:2px}
-.price b{font-family:var(--head);font-weight:900;line-height:1;color:var(--navy);font-size:clamp(56px,18vw,84px)}
-.price.then b{font-size:clamp(40px,12vw,56px);color:var(--muted)}
-.price span{font-size:17px;font-weight:700;color:var(--muted)}
-.once{font-size:19px;line-height:1.45;color:var(--ink)}
-.once b{color:#c0392b}
-.toponly{text-align:center;margin:0 0 14px}
-.toponly .only{display:inline-block;line-height:1.35;font-size:clamp(19px,5.4vw,25px);padding:8px 18px}
-@media (min-width:600px){.toponly .only{white-space:nowrap}.toponly br.m{display:none}}
-.bye-warn{background:#fdecea;border:2px solid #c0392b;border-radius:12px;padding:12px 14px;font-size:18px;line-height:1.45}
-.bye-warn b{color:#c0392b}
-.bonus-bridge{display:grid;gap:4px;justify-items:center;background:#c0392b;color:#fff;border:5px solid var(--gold);border-radius:22px;padding:18px 14px;box-shadow:0 8px 24px rgba(192,57,43,.35);animation:pulse 1.6s ease-in-out infinite}
-.bonus-bridge span{font-family:var(--head);font-weight:700;font-size:clamp(20px,5.4vw,26px)}
-.bonus-bridge b{font-family:var(--head);font-weight:900;font-size:clamp(34px,10vw,54px);line-height:1.1;color:var(--gold)}
-.bonus-bridge .arrow{font-size:34px}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
-@media (prefers-reduced-motion:reduce){.bonus-bridge{animation:none}}
-.calm{font-size:19px;font-weight:700;color:var(--ok)}
-.sign{font-family:var(--head);font-weight:700;font-size:21px;color:var(--navy)}
-
-/* no-thanks panel */
-.bye{position:fixed;inset:0;z-index:40;background:rgba(16,35,63,.88);display:grid;place-items:center;padding:max(18px,env(safe-area-inset-left,0px))}
-.bye[hidden]{display:none}
-.bye-card{background:#fff;color:var(--ink);border-radius:20px;padding:26px 20px;max-width:440px;display:grid;gap:14px}
-.bye-card h3{font-size:24px;color:var(--navy)}
-.back{background:var(--navy);color:#fff;border:0;border-radius:12px;font-family:var(--head);font-weight:700;font-size:19px;padding:12px 18px;cursor:pointer}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.paybox{background:#fff;border:5px solid var(--gold);border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(16,35,63,.18)}
-.pb-head{background:var(--navy);color:var(--gold);font-family:var(--head);font-weight:900;font-size:clamp(26px,7vw,34px);padding:14px 10px}
-.pb-body{display:grid;gap:16px;justify-items:center;padding:20px 16px 22px}
-.pb-lead{font-size:20px}
-.pb-reg{display:grid;gap:2px;width:100%;background:var(--mist);border-radius:16px;padding:12px}
-.pb-reg span{font-size:17px;font-weight:700;color:var(--muted)}
-.pb-reg b{font-family:var(--head);font-weight:900;font-size:clamp(34px,10vw,46px);color:var(--navy);line-height:1.1}
-.pb-reg small{font-family:var(--head);font-weight:700;font-size:18px;color:var(--ok)}
-.pb-deal{display:grid;gap:8px;justify-items:center;width:100%;border:3px dashed #c0392b;border-radius:16px;padding:14px 10px;background:#fff6f4}
-.pb-deal .only{line-height:1.35}
-.pb-ten{display:grid;justify-items:center}
-.pb-ten b{font-family:var(--head);font-weight:900;line-height:1;color:#c0392b;font-size:clamp(64px,20vw,92px)}
-.pb-ten span{font-family:var(--head);font-weight:800;font-size:22px;color:var(--navy)}
-.pb-then{font-size:17px;font-weight:700;color:var(--muted)}
-.proof1600{background:linear-gradient(135deg,rgba(227,178,60,.22),rgba(227,178,60,.08));border:3px solid var(--gold);border-radius:22px;padding:18px 16px;display:grid;gap:8px}
-.proof1600 .num{font-family:var(--head);font-weight:900;font-size:clamp(60px,18vw,88px);line-height:1;color:var(--gold)}
-.proof1600 p{font-size:20px;color:#fff}
-.proof1600 p b{color:var(--gold)}
-.proof1600 .p-end{font-family:var(--head);font-weight:800;font-size:clamp(20px,5.6vw,24px);color:var(--gold)}
-.fit{background:rgba(31,138,76,.16);border:3px solid #2ecc71;border-radius:20px;padding:16px;display:grid;gap:6px;font-size:20px;color:#fff}
-.fit-h{font-family:var(--head);font-weight:900;font-size:clamp(22px,6vw,28px);color:#7ee2a8}
-.fit b{color:var(--gold)}
-.school{margin:4px 0;display:grid;gap:6px}
-.school img{display:block;width:100%;aspect-ratio:3/1;object-fit:cover;border-radius:16px;box-shadow:0 4px 14px rgba(16,35,63,.2)}
-.school figcaption{font-size:16px;color:var(--muted);font-weight:700}
-.trust{display:grid;gap:8px;justify-items:center;margin-top:-4px}
-.t-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
-.t-badge{display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid var(--line);border-radius:999px;padding:4px 12px 4px 10px;font-size:15px;font-weight:700;color:var(--navy)}
-.t-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
-.t-card{width:52px;height:33px;display:block}
-.easybig{display:grid;gap:6px;justify-items:center;background:linear-gradient(135deg,#2ecc71,#1f9d55);color:#fff;border-radius:22px;padding:16px 14px;box-shadow:0 6px 18px rgba(31,157,85,.35)}
-.easybig b{font-family:var(--head);font-weight:900;font-size:clamp(30px,9vw,44px);line-height:1.15;text-shadow:0 2px 3px rgba(0,0,0,.2)}
-.easybig span{font-size:20px;font-weight:700}
-.t-logo{width:auto;display:inline-flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:5px;padding:4px 8px}.t-logo img{height:20px;width:auto;display:block}
-.vid-note{font-size:.8em;font-weight:600;color:#d8e2f1}.paybox .nothanks{color:var(--muted)}
-.clip{margin:0;display:grid;gap:8px;width:100%;max-width:620px}
-.clip video{width:100%;aspect-ratio:848/478;border:5px solid var(--gold);border-radius:18px;background:#000;display:block;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.clip figcaption{font-size:17px;color:#d8e2f1;font-weight:600}
-.clip figcaption small{font-size:15px;font-weight:600;color:#aebcd2}
-.clip-title{font-family:var(--head);font-weight:900;font-size:clamp(28px,8vw,40px);line-height:1.2;color:var(--gold);margin-bottom:-4px}
-.vwrap{position:relative}
-.bigplay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:clamp(84px,24vw,112px);height:clamp(84px,24vw,112px);border-radius:50%;border:5px solid #fff;background:var(--gold);color:var(--navy);font-size:clamp(36px,10vw,48px);display:grid;place-items:center;padding-left:8px;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.45);animation:pulse 1.6s ease-in-out infinite}
-.bigplay span{transform:translateX(3px)}
-@media (prefers-reduced-motion:reduce){.bigplay{animation:none}}
-.bigplay{top:0;left:0;right:0;bottom:0;margin:auto;transform:none}
-/* kefel + club page: own pieces on top of base.css + shared.css */
-.brandrow{display:flex;align-items:center;gap:12px;text-align:right}
-.brandrow .face{width:72px;box-shadow:0 0 0 3px var(--gold)}
-.brandrow b{display:block;font-family:var(--head);font-weight:900;font-size:clamp(22px,6vw,28px);color:#fff;line-height:1.15}
-.brandrow span{font-size:16px;font-weight:600;color:#aebcd2}
-.hquote{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;text-align:right;background:var(--navy2);border:3px solid var(--gold);border-radius:18px;padding:14px;width:100%}
-.hquote img{width:84px;height:84px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px var(--gold)}
-.hquote p{font-family:var(--head);font-weight:800;font-size:clamp(19px,5.2vw,23px);line-height:1.3;color:#fff}
-.hquote small{display:block;font-family:var(--body);font-weight:600;font-size:15px;color:#cdd8ea;margin-top:4px}
-.fb{margin:0;width:100%;background:#242526;border-radius:14px;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
-.fb img{display:block;width:100%;border-radius:8px}
-.fb figcaption{font-size:14px;color:#b0b3b8;padding-top:6px}
-.hook{font-family:var(--head);font-weight:800;font-size:clamp(22px,6vw,28px);color:#fff;margin-top:8px}
-.ct-q{font-family:var(--head);font-weight:900;font-size:clamp(25px,7vw,34px);line-height:1.25;color:var(--gold)}
-.ct-sub{font-size:19px;line-height:1.5;color:#e4ebf6}
-.ct-go{font-family:var(--head);font-weight:800;font-size:22px;color:#fff}
-.clip{position:relative}
-.clip .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:13px;border:5px solid var(--gold);cursor:pointer}
-.clip .poster-t{position:absolute;inset:auto 5px 5px 5px;background:linear-gradient(transparent,rgba(16,35,63,.95));color:#fff;font-family:var(--head);font-weight:800;font-size:clamp(17px,4.6vw,22px);padding:30px 10px 10px;border-radius:0 0 13px 13px;pointer-events:none}
-.watch{font-size:19px;font-weight:700;color:#fff}
-.watch small{display:block;font-size:15px;font-weight:600;color:#aebcd2}
-.moreH{font-family:var(--head);font-weight:900;font-size:clamp(22px,6vw,27px);color:var(--gold)}
-.big5400{display:grid;gap:6px;background:var(--gold-soft);border:4px solid var(--gold);border-radius:22px;padding:18px 14px}
-.big5400 .num{font-family:var(--head);font-weight:900;font-size:clamp(56px,17vw,84px);line-height:1;color:var(--navy)}
-.big5400 p{font-size:20px;font-weight:700;color:var(--navy)}
-.ticks{list-style:none;margin:0;padding:0;display:grid;gap:10px;text-align:right}
-.ticks li{position:relative;background:var(--mist);border-radius:14px;padding:12px 46px 12px 14px;font-size:19px;line-height:1.45}
-.ticks li::before{content:"✓";position:absolute;right:12px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--ok);color:#fff;font-weight:900;font-size:15px;display:grid;place-items:center}
-.ticks b{color:var(--navy)}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;margin:0;padding:0}
-.chips li{background:var(--navy);color:#fff;border-radius:12px;padding:7px 13px;font-family:var(--head);font-weight:700;font-size:17px}
-.chips li.bon{background:var(--gold);color:var(--navy)}
-.diag{font-size:18px;font-weight:700;color:var(--ok)}
-.pain p{font-size:21px}
-.pain .big{font-family:var(--head);font-weight:800;font-size:clamp(22px,6vw,27px);color:var(--navy)}
-.gaps2{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
-.gaps2 li{background:#fff;color:var(--navy);border-radius:12px;padding:7px 14px;font-family:var(--head);font-weight:800;font-size:18px}
-.stat40{font-family:var(--head);font-weight:900;font-size:clamp(26px,7.4vw,36px);line-height:1.2;color:#fff}
-.stat40 b{color:var(--gold);font-size:1.3em}
-.meet{display:grid;gap:4px;background:var(--gold);color:var(--navy);border-radius:20px;padding:16px 12px}
-.meet span{font-family:var(--head);font-weight:700;font-size:20px}
-.meet b{font-family:var(--head);font-weight:900;font-size:clamp(30px,9vw,44px);line-height:1.1}
-.clubline{font-size:20px;font-weight:700;color:var(--muted)}
-.covers li.start img{outline:4px solid var(--ok);outline-offset:-2px}
-.covers li.start::after{content:"✓ כאן מתחילים";position:absolute;top:6px;left:6px;background:var(--ok);color:#fff;font-weight:700;font-size:14px;padding:2px 9px;border-radius:999px}
-.pillars{list-style:none;margin:0;padding:0;display:grid;gap:14px;text-align:right}
-.pillars>li{background:#fff;border:3px solid var(--line);border-radius:20px;padding:16px;display:grid;gap:10px}
-.pillars h3{font-size:clamp(21px,5.8vw,25px);color:var(--navy)}
-.pillars p{font-size:19px}
-.pillars .tag{justify-self:start;background:#c0392b;color:#fff;font-family:var(--head);font-weight:800;font-size:15px;padding:3px 12px;border-radius:999px}
-.pillars .mini-res{background:var(--gold-soft);border-right:5px solid var(--gold);border-radius:10px;padding:8px 12px;font-family:var(--head);font-weight:800;font-size:19px;color:var(--navy)}
-.pillars .mini-res span{display:block;font-size:15px;color:var(--gold-deep)}
-.pillars .pic{display:block;width:100%;border-radius:14px;aspect-ratio:16/9;object-fit:cover}
-.app2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.app2 img{width:100%;aspect-ratio:397/600;object-fit:cover;object-position:top;border-radius:14px;border:3px solid var(--gold)}
-.pcovers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.pcovers img{width:100%;aspect-ratio:480/256;object-fit:cover;border-radius:8px}
-/* choice */
-.choice{display:grid;gap:18px}
-@media (min-width:720px){.choice{grid-template-columns:1.15fr 1fr;align-items:start}.wrap.wide{max-width:980px}}
-.ccard{position:relative;background:#fff;border:3px solid var(--line);border-radius:22px;padding:22px 16px 18px;display:grid;gap:12px;justify-items:center}
-.ccard.best{border:5px solid var(--gold);box-shadow:0 10px 30px rgba(16,35,63,.18);padding-top:30px}
-.cbadge{position:absolute;top:-17px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#c0392b;color:#fff;font-family:var(--head);font-weight:800;font-size:16px;padding:5px 14px;border-radius:999px}
-.ccard h3{font-size:clamp(24px,6.6vw,30px);color:var(--navy)}
-.cprice{display:grid;gap:2px}
-.cprice b{font-family:var(--head);font-weight:900;font-size:clamp(50px,15vw,70px);line-height:1;color:var(--navy)}
-.ccard.best .cprice b{color:#c0392b}
-.cprice span{font-size:17px;font-weight:700;color:var(--muted)}
-.cprice s{color:var(--muted);font-size:20px}
-.cnote{font-size:17px;color:var(--muted);line-height:1.45}
-.clist{list-style:none;margin:0;padding:0;display:grid;gap:8px;text-align:right;width:100%}
-.clist li{position:relative;padding-right:32px;font-size:18px;line-height:1.4}
-.clist li::before{position:absolute;right:0;top:1px;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:14px}
-.clist li.yes::before{content:"✓";background:var(--ok);color:#fff}
-.clist li.no{color:#98a3b4}
-.clist li.no::before{content:"✕";background:#e6eaf0;color:#98a3b4}
-.cta-alt{display:block;width:min(100%,420px);text-align:center;text-decoration:none;border:3px solid var(--navy);color:var(--navy);border-radius:14px;font-family:var(--head);font-weight:800;font-size:20px;padding:12px 14px;background:#fff}
-.choice-end{font-size:18px;font-weight:700;color:var(--navy);background:var(--gold-soft);border-radius:14px;padding:12px}
-.note-pre{font-size:15px;color:#c0392b;font-weight:700}
 /* steps */
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;text-align:right;counter-reset:s}
-.steps li{position:relative;background:#fff;border:3px solid var(--line);border-radius:18px;padding:14px 64px 14px 14px;font-size:19px;counter-increment:s}
-.steps li::before{content:counter(s);position:absolute;right:14px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:var(--head);font-weight:900;font-size:21px;display:grid;place-items:center}
-.steps b{color:var(--navy)}
-.hour{font-family:var(--head);font-weight:800;font-size:clamp(21px,5.8vw,25px);color:var(--navy)}
-.story .fbtag{font-size:14px;color:var(--muted)}
-.story.teacher{border-color:var(--navy)}
-.pressrow{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.pressrow img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px}
-.fitlist{display:grid;gap:10px}
-@media (min-width:600px){.fitlist{grid-template-columns:repeat(3,1fr)}}
-.fitlist div{background:#fff;border:3px solid var(--gold);border-radius:16px;padding:12px;display:grid;gap:2px}
-.fitlist b{font-family:var(--head);font-weight:900;font-size:22px;color:var(--navy)}
-.fitlist span{font-size:17px;color:var(--muted)}
-.faq{display:grid;gap:10px;text-align:right}
-.faq details{background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px}
-.faq summary{font-family:var(--head);font-weight:800;font-size:19px;color:var(--navy);cursor:pointer}
-.faq p{font-size:18px;margin-top:8px}
-.foot{font-size:14px;color:#aebcd2}
-.h1k{font-size:clamp(31px,9.6vw,64px);display:grid;gap:2px}.h1k span{white-space:nowrap}
-.h1k{font-size:clamp(36px,10.8vw,86px)}.hero .sub{font-size:clamp(23px,6.4vw,29px);font-weight:700;line-height:1.4}
-.h1o{display:grid;gap:10px;font-size:clamp(34px,9.6vw,64px);line-height:1.12}.h1o-2{color:#fff;font-size:.78em}
-.stuck p{font-size:21px;line-height:1.5}
-.stuck b{color:var(--navy)}
-.stuck .big{font-family:var(--head);font-weight:800;font-size:clamp(23px,6.4vw,29px);color:var(--navy);line-height:1.3}
-.gapbox{background:var(--navy);color:#fff;border:4px solid var(--gold);border-radius:22px;padding:18px 14px;display:grid;gap:10px}
-.gapbox p{font-size:20px}
-.gapbox .g40{font-family:var(--head);font-weight:800;font-size:clamp(23px,6.4vw,30px);line-height:1.25;color:#fff}
-.gapbox .g40 b{color:var(--gold);font-size:1.6em;font-weight:900}
-.gapbox .gaps2 li{background:var(--gold)}
-.revo{background:var(--ok-soft);border:4px solid var(--ok);border-radius:20px;padding:16px;display:grid;gap:6px}
-.revo b{font-family:var(--head);font-weight:900;font-size:clamp(24px,6.6vw,30px);color:var(--ok)}
-.revo p{font-family:var(--head);font-weight:700;font-size:clamp(20px,5.4vw,23px);color:var(--navy)}
-/* v11 Kefel-New structure */
-.lead2{font-size:21px;line-height:1.5}
-.dark .lead2{color:#e4ebf6}
-.h2s{font-size:clamp(24px,6.4vw,30px)}
-.asseen{font-size:17px;font-weight:700;color:#aebcd2;margin-bottom:-8px}
-.chips.press li{background:#fff;color:var(--navy)}
-.cany{font-size:21px;font-weight:700;color:#fff}
-.cbig{font-family:var(--head);font-weight:900;font-size:clamp(30px,8.6vw,46px);line-height:1.15;color:var(--gold)}
-.cbig2{font-family:var(--head);font-weight:900;font-size:clamp(26px,7.2vw,36px);line-height:1.2;color:var(--navy)}
-.ifimp{font-size:21px;line-height:1.5;color:#fff}
-.ifimp b{color:var(--gold)}
-.pmini{font-family:var(--head);font-weight:800;font-size:20px;line-height:1.3;color:#fff}
-.pmini b{font-size:clamp(40px,12vw,56px);font-weight:900;color:var(--gold)}
-.pmini s{color:#aebcd2;font-size:20px}
-.band:not(.dark) .pmini{color:var(--navy)}
-.band:not(.dark) .pmini b{color:#c0392b}
-.band:not(.dark) .pmini s{color:var(--muted)}
-.pbig{display:grid;gap:2px}
-.pbig b{font-family:var(--head);font-weight:900;font-size:clamp(64px,20vw,96px);line-height:1;color:#c0392b}
-.pbig span{font-family:var(--head);font-weight:800;font-size:22px;color:var(--navy)}
-.pbig s{color:var(--muted)}
-.fnote{font-size:15px;color:var(--muted)}
-.dark .fnote{color:#aebcd2}
-.bonusbox{display:grid;gap:6px;width:100%;background:var(--gold-soft);border:3px solid var(--gold);border-radius:16px;padding:14px}
-.bonusbox b{font-family:var(--head);font-weight:900;font-size:clamp(20px,5.6vw,24px);color:var(--navy)}
-.bonusbox p{font-size:18px}
-.lastq{background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 18px;display:grid;gap:12px;text-align:right}
-.lastq h2{text-align:right;font-size:clamp(23px,6.2vw,29px)}
-.lastq p{font-size:19px}
-.lastq b{color:var(--navy)}
-.presslogos{display:block;width:min(100%,380px);margin-inline:auto;border-radius:10px}
-.tvgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tvgrid img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;border:3px solid var(--gold)}
-.tvgrid img:first-child{grid-column:span 2}
-@media (min-width:600px){.tvgrid{grid-template-columns:repeat(3,1fr)}.tvgrid img:first-child{grid-column:auto}}
-.demoh{font-family:var(--head);font-weight:900;font-size:clamp(24px,6.6vw,32px);line-height:1.25;color:var(--navy)}.band:not(.dark) .clip figcaption{color:var(--muted)}
-.onlystart b{display:block;font-family:var(--head);font-weight:900;font-size:clamp(24px,6.6vw,30px);color:var(--navy);margin-bottom:4px}
-.proofsec .onlystart{margin-top:22px}
-/* v17 split + photos + bestseller */
-.sgrid{display:grid;grid-template-columns:1fr;gap:16px}
-@media (min-width:640px){.sgrid{grid-template-columns:1fr 1fr}.wrap:has(.sgrid){max-width:980px}}
-.story.ph{padding:0;overflow:hidden;gap:0;align-content:start}
-.story .sphoto{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 25%;border-bottom:4px solid var(--gold)}
-.story .sbody{display:grid;gap:10px;padding:16px 18px 18px}
-.optn{justify-self:center;background:var(--navy);color:var(--gold);font-family:var(--head);font-weight:900;font-size:17px;padding:3px 14px;border-radius:999px}
-.ccard .cnote b{color:var(--navy)}
-.pb-or{font-family:var(--head);font-weight:900;font-size:26px;color:var(--navy)}
-.mfdeal{border-color:var(--gold);background:var(--gold-soft)}
-.mfdeal .only{background:var(--navy)}
-.mfdeal .pb-ten b{color:var(--navy)}
-.orkefel{font-size:18px;color:#d8e2f1}
-.orkefel a{color:var(--gold);font-weight:700}
-#meet .covers li.start::after{content:"✓ כאן מתחילים"}
-.bestseller{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--gold-soft);border:2px solid var(--gold);border-radius:999px;padding:4px 14px 4px 6px;max-width:100%}
-.bestseller svg{width:38px;height:38px;flex:none}
-.bestseller p{font-family:var(--head);font-weight:700;font-size:clamp(12.5px,3.6vw,19px);white-space:nowrap;color:var(--navy);min-width:0}
-.bestseller b{color:#c0392b;font-weight:900}
-/* v19 dual buttons + smaller parent photos */
-.dual{display:grid;gap:12px;justify-items:center;width:100%}
-.dual .cta small{font-size:15px}
-.dual .cta-alt small{display:block;font-family:var(--body);font-weight:700;font-size:15px;margin-top:2px;color:var(--muted)}
-.dark .dual .cta-alt{background:transparent;color:#fff;border-color:#fff}
-.dark .dual .cta-alt small{color:#d8e2f1}
-.red{color:#c0392b}
-.kids-t{color:var(--navy)}
-.story.ph{padding:18px 18px 16px;gap:10px;justify-items:center;text-align:center}
-.story .sphoto{width:110px;height:110px;aspect-ratio:1;border-radius:50%;object-position:center 25%;border:0;box-shadow:0 0 0 4px var(--gold)}
-.story .sbody{padding:0;text-align:right;width:100%}
-#final .cta-alt{background:#fff}
-.choose{color:#fff;font-size:clamp(28px,8vw,40px)}
-/* v23: tighter gap between button text and its small line */
-.cta small,.dual .cta-alt small{margin-top:0;line-height:1.2}
-.cta{line-height:1.15}
-.cta .nw{white-space:nowrap;font-size:clamp(19px,5.4vw,26px)}
-/* v26: bonus bridge - strong red, white text, more prominent */
-.bonus-bridge{background:linear-gradient(180deg,#e3191c,#b80d10);border-width:6px;padding:22px 16px;box-shadow:0 10px 28px rgba(184,13,16,.45)}
-.bonus-bridge span,.bonus-bridge .bb-pre{color:#fff;text-shadow:0 2px 3px rgba(0,0,0,.35)}
-.bonus-bridge .bb-pre{font-weight:900;font-size:clamp(26px,7vw,34px)}
-.bonus-bridge b{color:#fff;font-size:clamp(40px,12vw,62px);text-shadow:0 3px 4px rgba(0,0,0,.4)}
-/* v27: parents-club topics as colorful cards */
-.more2{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;width:100%;text-align:right}
-.more2 li{--c:#2f6fd6;--s:#eaf2ff;background:var(--s);border:3px solid var(--c);border-radius:20px;overflow:hidden;box-shadow:0 6px 18px rgba(16,32,64,.10)}
-.more2 .mt-head{display:flex;align-items:center;gap:12px;background:var(--c);padding:12px 14px}
-.more2 .mt-ic{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#fff;font-size:28px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
-.more2 h3{margin:0;color:#fff;font-family:var(--head);font-weight:900;font-size:clamp(21px,5.6vw,24px);line-height:1.25}
-.more2 p{margin:0;padding:14px 16px 16px;font-size:19px;line-height:1.5;color:var(--navy);font-weight:600}
-.more2 .c1{--c:#6b3fd6;--s:#f2ecff}.more2 .c2{--c:#e08a00;--s:#fff5e0}.more2 .c3{--c:#1f8a5b;--s:#e8f7ef}
-.more2 .c4{--c:#d2352b;--s:#fdecea}.more2 .c5{--c:#1f6fd1;--s:#e9f2ff}.more2 .c6{--c:#13294b;--s:#eef2f8}
-.commit{display:grid;gap:6px;justify-items:center;width:100%;margin-top:22px;background:linear-gradient(180deg,#13294b,#0c1c36);color:#fff;border:5px solid var(--gold);border-radius:22px;padding:22px 16px}
-.commit-ic{font-size:36px}
-.commit b{font-family:var(--head);font-weight:900;font-size:clamp(24px,6.6vw,32px);line-height:1.25;color:var(--gold)}
-.commit p{margin:0;font-size:clamp(19px,5.2vw,22px);line-height:1.5;font-weight:700}
-/* v28: buttons that invite a click - green 3D, arrow, shine, lift */
-.cta{position:relative;overflow:hidden;background:linear-gradient(180deg,#34d06a 0%,#1fa851 55%,#178a42 100%);color:#fff;text-shadow:0 2px 2px rgba(0,0,0,.25);border:3px solid #fff;box-shadow:0 7px 0 #0f6b32,0 14px 28px rgba(23,138,66,.40);padding:20px 22px 16px;border-radius:18px;transition:transform .12s,box-shadow .12s;animation:ctaBreath 2.4s ease-in-out infinite}
-.cta small{color:#eafff1;text-shadow:none;font-size:16px}
-.dual .cta small{font-size:15px}
-.cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:ctaShine 3.2s ease-in-out infinite;pointer-events:none}
-.cta:hover{transform:translateY(-3px);box-shadow:0 10px 0 #0f6b32,0 18px 32px rgba(23,138,66,.45)}
-.cta:active{transform:translateY(5px);box-shadow:0 2px 0 #0f6b32,0 6px 12px rgba(23,138,66,.35)}
-.cta-alt{background:#fff;border:3px solid var(--navy);box-shadow:0 5px 0 var(--navy);border-radius:16px;font-size:21px;padding:13px 16px 11px;transition:transform .12s,box-shadow .12s}
-.cta-alt::before{content:"👈 ";}
-.cta-alt:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--navy);background:#f3f7ff}
-.cta-alt:active{transform:translateY(4px);box-shadow:0 1px 0 var(--navy)}
-.dark .dual .cta-alt{background:rgba(255,255,255,.08);box-shadow:0 5px 0 rgba(255,255,255,.55)}
-.dark .dual .cta-alt:hover{background:rgba(255,255,255,.16)}
-@keyframes ctaShine{0%,55%{left:-60%}100%{left:130%}}
-@keyframes ctaBreath{0%,100%{scale:1}50%{scale:1.03}}
-@media (prefers-reduced-motion:reduce){.cta,.cta::after{animation:none}}
-/* v30: joy box - each line stays whole (no jumping lines), size fits the screen */
-.letter .joyline .jl{display:block;white-space:nowrap}
-.letter .joyline p.joy-main{font-size:min(26px,calc((100vw - 96px) / 20.5))}
-.letter .joyline .joy-sub{font-size:min(21px,calc((100vw - 96px) / 21))}
-/* v31: success stories - photo beside the headline, quote below (clean on phone too) */
-.story.ph{display:grid;grid-template-columns:84px 1fr;column-gap:14px;row-gap:10px;align-items:center;justify-items:stretch;text-align:right;padding:18px 18px 16px;border:2px solid var(--line);border-top:5px solid var(--gold);box-shadow:0 6px 18px rgba(16,32,64,.08)}
-.story.ph .sbody{display:contents}
-.story.ph .sphoto{grid-column:1;grid-row:1;width:84px;height:84px;box-shadow:0 0 0 3px var(--gold)}
-.story.ph h3{grid-column:2;grid-row:1;margin:0;font-size:clamp(19px,5vw,21px);line-height:1.3}
-.story.ph p{grid-column:1 / -1;margin:0;line-height:1.6}
-.story.ph footer{grid-column:1 / -1;margin:0;border-top:1px solid var(--line);padding-top:10px;color:var(--navy2,#33476b)}
-.story.ph footer::before{content:"💬";margin-left:2px}
-/* v33: wide photo (father + daughter) - show both faces */
-.story.ph .sphoto.wide{grid-column:1 / -1;grid-row:1;justify-self:center;width:100%;max-width:300px;height:auto;aspect-ratio:260/148;border-radius:14px;object-fit:cover;object-position:center;box-shadow:0 0 0 3px var(--gold)}
-.story.ph:has(.sphoto.wide) h3{grid-column:1 / -1;grid-row:2;text-align:center}
-/* v34: option cards - buttons at the same height on computer */
-@media (min-width:720px){
-  .choice{align-items:stretch}
-  .choice .ccard{display:flex;flex-direction:column;align-items:center}
-  .choice .ccard > a,.choice .ccard > .calm{margin-top:auto}
-  .choice .ccard > .calm + a{margin-top:0}
-  .choice .ccard > a{min-height:92px;display:flex;flex-direction:column;justify-content:center;align-items:center;box-sizing:border-box}
-}
-@media (min-width:720px){
-  .choice .ccard > a.cta-alt{flex-direction:row;flex-wrap:wrap;align-content:center;gap:0 6px}
-  .choice .ccard > a.cta-alt small{flex-basis:100%}
-}
-/* v39: bonuses stand out */
-.bonusban{position:relative;justify-self:center;display:grid;justify-items:center;gap:2px;width:min(100%,560px);margin:26px auto 6px;padding:34px 18px 18px;background:linear-gradient(180deg,#e3191c,#b80d10);color:#fff;border:5px solid var(--gold);border-radius:24px;box-shadow:0 10px 28px rgba(184,13,16,.40);text-align:center;animation:pulse 1.8s ease-in-out infinite}
-.bonusban .bb-gift{position:absolute;top:-34px;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--gold);border:4px solid #fff;font-size:34px;box-shadow:0 6px 14px rgba(0,0,0,.25)}
-.bonusban .bb-num{display:inline-block;background:var(--gold);color:var(--navy);font-family:var(--head);font-weight:900;font-size:clamp(20px,5.6vw,24px);padding:3px 18px;border-radius:999px;margin-bottom:6px}
-.bonusban .bb-name{font-family:var(--head);font-weight:900;font-size:clamp(26px,7.4vw,36px);line-height:1.2;text-shadow:0 2px 3px rgba(0,0,0,.35)}
-.bonusban .bb-sub{font-family:var(--head);font-weight:700;font-size:clamp(18px,5vw,21px);color:#ffe9a8;margin-top:4px}
-@media (prefers-reduced-motion:reduce){.bonusban{animation:none}}
-.clist li.bon{background:var(--gold-soft);border:2px solid var(--gold);border-radius:10px;padding:4px 8px;font-weight:800;color:var(--navy)}
-.clist li.bon{padding:5px 40px 5px 10px}
-.clist li.bon::before{right:8px;top:50%;transform:translateY(-50%)}
-/* v49: cards on dark bands keep dark text */
-.ccard{color:var(--navy)}
-.ccard .clist li.yes,.ccard p{color:var(--navy)}
-.ccard .clist li.no{color:#98a3b4}
-.ccard .cprice span,.ccard .cnote{color:var(--muted)}
-.ccard .cnote b{color:var(--navy)}
-.ccard .calm{color:var(--ok)}
-@media (min-width:720px){.choice .ccard > a.cta-alt{display:block;min-height:0;padding-top:16px;padding-bottom:14px}}
-.nwp{white-space:nowrap}
-.ccard .cta-alt small{display:block;font-family:var(--body);font-weight:700;font-size:15px;margin-top:2px;color:var(--muted)}
-/* v52 bestseller badge redesign */
-.bestseller{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 14px;border:0;border-radius:18px;background:linear-gradient(135deg,#fff3c4 0%,#f3cd5f 45%,#e3b23c 70%,#fbe39a 100%);box-shadow:0 8px 22px rgba(0,0,0,.35),inset 0 0 0 2px rgba(255,255,255,.55),inset 0 -3px 0 rgba(169,124,18,.45);max-width:min(560px,100%)}
-.bestseller::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.65) 50%,transparent 70%);transform:translateX(-120%);animation:bsShine 4.5s ease-in-out infinite}
-@keyframes bsShine{0%,60%{transform:translateX(120%)}100%{transform:translateX(-120%)}}
-.bestseller svg{width:62px;height:62px;flex:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.3))}
-.bs-txt{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;text-align:right}
-.bs-tag{font-family:var(--head);font-weight:900;font-size:clamp(15px,4.2vw,19px);color:#fff;background:#c0392b;border-radius:999px;padding:2px 14px;letter-spacing:.5px;box-shadow:0 2px 0 #7f1d14}
-.bs-name{font-family:var(--head);font-weight:800;font-size:clamp(15px,4.3vw,21px);line-height:1.25;color:var(--navy);text-wrap:balance}
-.bs-stars{color:#c0392b;font-size:clamp(15px,4vw,18px);letter-spacing:2px;display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px}
-.bs-stars small{font-family:var(--body);color:var(--navy);font-weight:700;font-size:clamp(13px,3.6vw,15.5px);letter-spacing:0}
-@media (prefers-reduced-motion:reduce){.bestseller::after{animation:none;display:none}}
-/* v53 smaller bestseller + bigger covers */
-.bestseller{gap:9px;padding:7px 14px 7px 10px;border-radius:14px;max-width:min(470px,100%)}
-.bestseller svg{width:44px;height:44px}
-.bs-txt{gap:2px}
-.bs-tag{font-size:clamp(13px,3.6vw,15px);padding:1px 11px}
-.bs-name{font-size:clamp(13.5px,3.8vw,17px)}
-.bs-stars{font-size:clamp(13px,3.4vw,15px)}
-.bs-stars small{font-size:clamp(12px,3.2vw,13.5px)}
-.covers{width:min(780px,calc(100vw - 28px));justify-self:center;gap:12px}
-/* v54 phone fixes */
-.nw{white-space:nowrap}
-@media (max-width:560px){
-  .letter .joyline .jl{white-space:normal;text-wrap:balance}
-  .letter .joyline p.joy-main{font-size:20px;line-height:1.35}
-  .letter .joyline .joy-sub{font-size:17.5px;line-height:1.4}
-  .letter .joyline .joy-sub .jl+.jl{margin-top:4px}
-}
-/* v55 3 steps like Kefel-New (dark boxes + big icons) */
-.steps3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;width:min(920px,calc(100vw - 28px));justify-self:center}
-.steps3 li{position:relative;background:linear-gradient(180deg,var(--navy2),var(--navy));border:3px solid var(--gold);border-radius:20px;padding:30px 16px 22px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;box-shadow:0 10px 24px rgba(16,35,63,.25)}
-.steps3 .s3n{position:absolute;top:-20px;left:50%;transform:translateX(-50%);width:42px;height:42px;border-radius:50%;background:var(--gold);color:var(--navy);font-family:var(--head);font-weight:900;font-size:23px;display:grid;place-items:center;box-shadow:0 3px 0 var(--gold-deep)}
-.steps3 p{margin:0;color:#fff;font-size:19px;line-height:1.45;flex:1}
-.steps3 b{color:var(--gold);font-family:var(--head);font-weight:800;display:block;font-size:21px;margin-bottom:4px}
-.steps3 svg{width:110px;height:110px;flex:none}
-@media (max-width:640px){
-  .steps3{grid-template-columns:minmax(0,1fr);gap:26px}
-  .steps3 li{flex-direction:row;text-align:right;padding:26px 16px 18px;gap:12px}
-  .steps3 .s3n{left:auto;right:18px;transform:none}
-  .steps3 svg{width:78px;height:78px}
-}
-/* v59: lead form before payment */
-.lead{position:fixed;inset:0;z-index:60;background:rgba(16,35,63,.88);display:grid;place-items:center;padding:16px;overflow-y:auto}
-.lead[hidden]{display:none}
-.lead-card{position:relative;background:#fff;color:var(--navy);border:5px solid var(--gold);border-radius:24px;padding:30px 20px 18px;width:min(100%,470px);display:grid;gap:12px;text-align:center;box-shadow:0 16px 40px rgba(0,0,0,.45)}
-.lead-x{position:absolute;top:8px;left:8px;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:#fff;color:var(--navy);font-size:20px;font-weight:900;cursor:pointer}
-.lead-pick{justify-self:center;background:var(--gold-soft);border:2px solid var(--gold);border-radius:14px;padding:6px 12px;font-family:var(--head);font-weight:800;font-size:16px;line-height:1.35}
-.lead-card h3{font-family:var(--head);font-weight:900;font-size:clamp(26px,7vw,32px);color:var(--navy)}
-.lead-sub{font-size:19px;font-weight:700;color:var(--muted)}
-#leadForm{display:grid;gap:12px;text-align:right}
-#leadForm label{display:grid;gap:4px;font-family:var(--head);font-weight:800;font-size:18px}
-#leadForm input{font:inherit;font-family:var(--body);font-weight:600;font-size:20px;padding:12px 14px;border:3px solid var(--line);border-radius:14px;color:var(--navy);background:#fff;width:100%}
-#leadForm input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
-#leadForm input[type=tel],#leadForm input[type=email]{direction:ltr;text-align:right}
-.lead-err{background:#fdecea;border:2px solid #c0392b;color:#c0392b;border-radius:12px;padding:8px 12px;font-weight:800;font-size:17px;text-align:center}
-.lead-go{width:100%;margin-top:4px}
-.lead-back{justify-self:center;background:var(--navy);color:#fff;border:0;border-radius:12px;font-family:var(--head);font-weight:800;font-size:19px;padding:12px 22px;cursor:pointer}
-#leadForm .trust{margin-top:2px}
-/* ===== coop page additions (on top of base/shared/kefel) ===== */
-.hero{background:var(--navy);color:#fff;padding-block:28px 40px}
-.prodtag{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;text-align:right;background:var(--navy2);border:3px solid var(--gold);border-radius:18px;padding:12px 14px}
-.prodtag img{width:78px;height:78px;border-radius:50%;object-fit:cover;object-position:center 20%;box-shadow:0 0 0 3px var(--gold)}
-.prodtag b{display:block;font-family:var(--head);font-weight:900;font-size:clamp(21px,5.8vw,26px);color:var(--gold);line-height:1.2}
-.prodtag span{display:block;font-size:17px;color:#dfe7f3;margin-top:3px}
-.hero .h1k{color:#fff}
-.talk{display:grid;gap:8px;max-width:440px;margin-inline:auto;width:100%}
-.talk p{background:#fff;color:var(--ink);border-radius:16px 16px 4px 16px;padding:9px 14px;font-size:19px;justify-self:start;text-align:right;font-weight:600}
-.talk p.kid{background:#2a466f;color:#dfe7f3;border-radius:16px 16px 16px 4px;justify-self:end;font-weight:400}
-.talk p.loud{background:#c0392b;color:#fff;font-family:var(--head);font-weight:900;font-size:24px}
-.turn{font-family:var(--head);font-weight:900;font-size:clamp(27px,7.6vw,36px);color:var(--gold);line-height:1.2}
-.hero .sub{color:#fff}
-.hero .sub b{color:var(--gold)}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}
+.goals div{background:var(--cream);border-radius:14px;padding:18px 20px;text-align:center;font-size:19px}
+.steps{display:grid;gap:18px;margin-top:20px}
+.step{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.step img{border-radius:12px;width:100%}
+.step .num{display:inline-block;background:var(--navy);color:#fff;font-family:Rubik,sans-serif;font-weight:800;border-radius:999px;padding:3px 16px;font-size:17px;margin-bottom:8px}
+@media(max-width:720px){.goals,.step{grid-template-columns:1fr}}
 
-.clipph{aspect-ratio:16/9;background:var(--navy);color:var(--gold);border-radius:14px;display:grid;place-content:center;gap:8px;font-size:54px;border:5px solid var(--gold)}
-.vimeo{display:block;width:100%;aspect-ratio:16/9;border:5px solid var(--gold);border-radius:14px;background:var(--navy)}
-.clipph span{font-size:17px;color:#fff;padding-inline:16px}
+/* topics */
+.topics{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
+.topic{background:#fff;border-radius:14px;padding:18px 20px;border:1px solid var(--line)}
+.topic .n{font-family:Rubik,sans-serif;font-weight:800;color:var(--gold);font-size:16px}
+.topic h3{font-size:22px;margin:2px 0 6px}
+.topic p{margin:0;font-size:18px}
+@media(max-width:720px){.topics{grid-template-columns:1fr}}
+.resultbox{margin:28px auto 0;max-width:720px;background:var(--navy);color:#fff;border-radius:16px;padding:22px 26px;text-align:center;font-family:Rubik,sans-serif;font-size:clamp(20px,3vw,24px);font-weight:700}
+.resultbox .t{color:var(--gold2);font-size:17px;display:block;margin-bottom:4px;letter-spacing:.5px}
 
-.rule{background:var(--gold-soft);border:3px solid var(--gold);border-radius:20px;padding:18px 16px;display:grid;gap:6px}
-.rule span{font-family:var(--head);font-weight:800;font-size:18px;color:var(--gold-deep)}
-.rule p{font-family:var(--head);font-weight:800;font-size:clamp(23px,6.4vw,29px);color:var(--navy);line-height:1.3}
-.rule b{color:#c0392b}
-.tool3{list-style:none;counter-reset:t;margin:0;padding:0;display:grid;gap:10px;text-align:right}
-.tool3 li{counter-increment:t;position:relative;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 58px 14px 14px;font-size:19px;line-height:1.45}
-.tool3 li::before{content:counter(t);position:absolute;right:12px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:var(--head);font-weight:900;font-size:19px;display:grid;place-items:center}
-.tool3 b{color:var(--navy);font-family:var(--head)}
+/* bonuses */
+.bonus{display:grid;grid-template-columns:240px 1fr;gap:22px;align-items:start;background:#fff;border:2px dashed #e3d3a6;border-radius:16px;padding:20px;margin:0 0 18px}
+.bonus img{border-radius:10px;width:100%}
+.bonus h3{font-size:21px}
+.bonus .val{display:inline-block;background:var(--cream);color:var(--gold);font-weight:800;border-radius:8px;padding:3px 12px;margin-top:4px}
+@media(max-width:720px){.bonus{grid-template-columns:1fr}}
 
-.band p.bridge,.bridge{font-family:var(--head);font-weight:800;font-size:clamp(22px,6vw,27px);color:var(--navy);padding-top:6px}
-.dark .bridge,.band.dark p.bridge{color:var(--gold)}
+/* story / pain */
+.story p{font-size:19px}
+.story .beat{font-family:Rubik,sans-serif;font-weight:800;color:var(--navy);font-size:clamp(22px,3.2vw,27px);margin:30px 0 8px}
+.bigquote{font-family:Rubik,sans-serif;font-weight:800;font-size:clamp(24px,4vw,34px);color:var(--navy);text-align:center;margin:26px 0;line-height:1.3}
+.pill{background:var(--cream);border-radius:16px;padding:22px 24px;margin:26px 0;text-align:center}
 
-.offercard{background:#fff;color:var(--ink);border:4px solid var(--gold);border-radius:24px;padding:22px 18px;display:grid;gap:14px;box-shadow:0 10px 30px rgba(16,32,64,.15)}
-.oname{font-family:var(--head);font-weight:900;font-size:clamp(23px,6.4vw,29px);color:var(--navy);line-height:1.25}
-.ometa{font-size:17px;color:var(--muted)}
-.oprice b{display:block;font-family:var(--head);font-weight:900;font-size:clamp(46px,13vw,64px);color:var(--navy);line-height:1}
-.oprice span{display:block;font-size:17px;color:var(--muted);margin-top:6px}
-.oprice2{display:grid;gap:10px}
-.ototal{font-family:var(--head);font-weight:800;font-size:clamp(24px,6.6vw,30px);color:var(--navy)}
-.ototal b{font-weight:900;font-size:1.35em;white-space:nowrap}
-.ohow{font-size:18px;color:var(--muted)}
-.opays{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;align-items:stretch}
-.opay{border:3px solid var(--line);border-radius:16px;padding:12px 8px;display:grid;gap:4px;align-content:center;background:var(--mist)}
-.opay b{font-family:var(--head);font-weight:900;font-size:clamp(26px,7.4vw,34px);color:var(--navy);line-height:1.1;white-space:nowrap;direction:rtl}
-.opay span{font-size:16px;color:var(--muted);line-height:1.35}
-.opay.main{border-color:var(--gold);background:var(--gold-soft)}
-.onote{font-family:var(--head);font-size:clamp(18px,5vw,21px);font-weight:800;color:var(--ok)}
-.oprice span.o10{font-size:18px;font-weight:700;color:var(--navy)}
-.step{font-size:16px;font-weight:700;color:var(--ok)}
-.formph{border:3px dashed var(--line);border-radius:16px;padding:26px 12px;color:var(--muted);font-size:17px}
+/* discoveries */
+.disc{background:#fff;border-radius:18px;border:1px solid var(--line);box-shadow:0 6px 22px rgba(16,35,63,.07);padding:28px 26px;margin:0 0 24px}
+.disc .tag{display:inline-block;background:var(--gold);color:#fff;font-family:Rubik,sans-serif;font-weight:800;border-radius:999px;padding:4px 18px;margin-bottom:12px}
+.feel{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.feel figure{margin:0;text-align:center}
+.feel img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.feel figcaption{font-family:Rubik,sans-serif;font-weight:700;margin-top:6px;color:var(--navy)}
+@media(max-width:720px){.feel{grid-template-columns:repeat(2,1fr)}}
+.barriers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.barrier{background:var(--mist);border-radius:14px;padding:18px;text-align:center}
+.barrier img{width:64px;margin:0 auto 8px}
+.barrier h4{font-family:Rubik,sans-serif;font-size:22px;color:var(--gold);margin:0 0 6px}
+@media(max-width:720px){.barriers{grid-template-columns:1fr}}
+.flow{list-style:none;padding:0;margin:18px 0;counter-reset:none}
+.flow li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 10px;position:relative}
+.flow li+li::before{content:"⬇";position:absolute;top:-20px;right:50%;color:#c0392b;font-size:18px}
+.outcome{background:#fff1f0;border-right:5px solid #c0392b;border-radius:12px;padding:16px 20px;font-weight:700}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.col{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line)}
+.col.bad{border-top:6px solid #c0392b}
+.col.good{border-top:6px solid var(--green)}
+.col ol{padding-right:22px;margin:0}
+.col li{margin-bottom:10px}
+@media(max-width:720px){.cols2{grid-template-columns:1fr}}
 
-.lessons{display:grid;gap:12px}
-.lessons article{position:relative;text-align:right;background:#fff;border:2px solid var(--line);border-top:5px solid var(--gold);border-radius:18px;padding:16px 16px 14px 16px;display:grid;gap:6px;box-shadow:0 6px 18px rgba(16,32,64,.06)}
-.lessons .ln{position:absolute;left:14px;top:12px;font-family:var(--head);font-weight:900;font-size:40px;color:var(--gold);line-height:1;opacity:.85}
-.lessons h3{font-size:clamp(22px,6vw,26px);color:var(--navy);padding-left:44px}
-.lessons p{font-size:19px}
-.lessons .rr{background:var(--ok-soft);border-radius:12px;padding:9px 12px;font-size:19px;font-weight:600}
-.lessons .rr b{display:block;color:var(--ok);font-family:var(--head);font-size:20px}
+/* people */
+.people{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.person{background:#fff;border-radius:16px;border:1px solid var(--line);padding:22px;text-align:center}
+.person img{width:160px;height:160px;border-radius:50%;object-fit:cover;object-position:top;margin:0 auto 12px;border:4px solid var(--cream)}
+.person h3{margin-bottom:10px}
+.person ul{text-align:right;padding-right:20px;margin:0;font-size:17px}
+.person li{margin-bottom:8px}
+@media(max-width:720px){.people{grid-template-columns:1fr}}
+.endorse{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start;background:#fff;border-radius:16px;border:1px solid var(--line);padding:22px;margin:0 0 20px}
+.endorse img{border-radius:14px;width:150px}
+.endorse .head{font-family:Rubik,sans-serif;font-weight:800;color:var(--navy);font-size:21px;line-height:1.35;margin-bottom:6px}
+@media(max-width:720px){.endorse{grid-template-columns:1fr}.endorse img{margin:0 auto}}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.vid{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.vid .fr{position:relative;padding-top:56.25%}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid p{padding:14px 16px;margin:0;font-weight:700;font-size:17px}
+@media(max-width:720px){.videos{grid-template-columns:1fr}}
+.pcard{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:start;background:#fff;border-radius:18px;border:1px solid var(--line);padding:24px;margin:0 0 20px}
+.pcard img{width:150px;border-radius:50%}
+.pcard .who{font-family:Rubik,sans-serif;font-weight:800;color:var(--navy);font-size:21px}
+.pcard .role{color:var(--gold);font-weight:700;margin-bottom:10px}
+.pcard p{font-size:18px}
+@media(max-width:720px){.pcard{grid-template-columns:1fr}.pcard img{margin:0 auto}}
 
-.bonusbox{background:#fff;border:3px solid #c0392b;border-radius:20px;padding:18px 16px;text-align:right;display:grid;gap:10px}
-.bonusbox h3{color:#c0392b;font-size:clamp(23px,6.2vw,28px);text-align:center}
-.bonusbox ul{margin:0;padding:0 20px 0 0;display:grid;gap:10px;font-size:19px}
-.bonusbox b{color:var(--navy)}
-.bonusbox span{color:var(--muted);font-size:16px;white-space:nowrap}
+/* aviram story */
+.chap{display:grid;grid-template-columns:1fr 230px;gap:22px;align-items:start;margin:0 0 26px}
+.chap.noimg{grid-template-columns:1fr}
+.chap img{border-radius:12px}
+.chap h3{color:var(--gold)}
+@media(max-width:720px){.chap{grid-template-columns:1fr}.chap img{max-width:300px}}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.gallery figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery figcaption{padding:10px 14px;font-size:16px;font-weight:600}
+@media(max-width:720px){.gallery{grid-template-columns:1fr}}
 
-.pname{font-size:clamp(24px,6.6vw,30px);color:var(--navy)}
-.letter + .letter{margin-top:4px}
-.stories{display:grid;gap:14px}
+/* includes + price */
+.inc{list-style:none;padding:0;margin:20px 0}
+.inc li{background:#fff;border-radius:12px;padding:14px 18px 14px 18px;margin:0 0 10px;border:1px solid var(--line);position:relative;padding-right:48px}
+.inc li::before{content:"✔";position:absolute;right:16px;top:13px;color:var(--green);font-weight:800;font-size:20px}
+.inc li.b{border-color:#e3d3a6;background:var(--cream)}
+.inc li.b::before{content:"🎁";font-size:18px}
+.offer{background:#fff;color:var(--ink);border-radius:20px;padding:30px 26px;max-width:720px;margin:24px auto 0;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.25)}
+.offer .pricebig{font-size:clamp(26px,4.4vw,38px)}
+.guar{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center}
+@media(max-width:720px){.guar{grid-template-columns:1fr}.guar img{max-width:200px;margin:0 auto}}
 
-/* method: 3 stages in order */
-.gold{color:var(--gold-deep)}
-.method{list-style:none;margin:0;padding:0;display:grid;gap:0;text-align:right}
-.method li{position:relative;background:#fff;border:3px solid var(--navy);border-radius:20px;padding:16px 18px;display:grid;gap:6px}
-.method li + li{margin-top:34px}
-.method li + li::before{content:"⬇";position:absolute;top:-32px;right:50%;transform:translateX(50%);font-size:24px;color:var(--gold-deep)}
-.mstep{justify-self:start;font-family:var(--head);font-weight:900;font-size:16px;color:#fff;background:var(--navy);border-radius:999px;padding:3px 14px}
-.method h3{font-size:clamp(25px,7vw,31px);color:var(--navy)}
-.method p{font-size:19px}
-.mmods{justify-self:start;font-size:15px;font-weight:700;color:var(--gold-deep);background:var(--gold-soft);border-radius:8px;padding:2px 10px}
-.why3{background:var(--navy);color:#fff;border-radius:18px;padding:16px;display:grid;gap:6px}
-.why3 b{font-family:var(--head);font-size:21px;color:var(--gold)}
-.why3 p{font-size:19px}
-.dream{background:#fff;border:3px solid var(--ok);border-radius:20px;padding:16px 18px;text-align:right;display:grid;gap:8px}
-.dream b{font-family:var(--head);font-weight:800;font-size:clamp(21px,5.8vw,25px);color:var(--ok)}
-.dream ul{margin:0;padding:0 22px 0 0;display:grid;gap:6px;font-size:19px}
-.gmini{font-size:17px;color:var(--ink);background:var(--ok-soft);border-radius:12px;padding:10px 12px}
-.gmini b{color:var(--ok)}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:0 18px}
+summary{cursor:pointer;list-style:none;font-family:Rubik,sans-serif;font-weight:700;font-size:19px;color:var(--navy);padding:16px 0;position:relative;padding-left:30px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;left:0;top:12px;font-size:26px;color:var(--gold)}
+details[open] summary::after{content:"–"}
+details p{font-size:18px}
 
-/* bonuses: should look worth more than the program itself (Aviram 28.11) */
-.bonusband{background:radial-gradient(120% 70% at 50% 0%,#2a4a7a 0%,var(--navy) 60%);color:#fff}
-.bb-kicker{font-family:var(--head);font-weight:700;font-size:19px;color:#dfe7f3}
-.bonusband h2.bb-title{color:#fff;font-size:clamp(34px,9.6vw,48px);line-height:1.1}
-.bb-title span{color:var(--gold);font-size:1.15em}
-.gifts{display:grid;gap:22px}
-.gift{position:relative;text-align:right;background:linear-gradient(180deg,#fffaf0 0%,#fff 60%);color:var(--ink);border:3px solid var(--gold);border-radius:22px;padding:0 18px 18px;display:grid;gap:10px;box-shadow:0 0 0 6px rgba(227,178,60,.18),0 14px 30px rgba(0,0,0,.35);overflow:hidden}
-.gift::before{content:"";position:absolute;inset:0 auto 0 34px;width:14px;background:linear-gradient(90deg,#c0392b,#e0584a);opacity:.9}
-.gift > *{position:relative}
-.gift-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-inline:-18px;padding:12px 18px;background:var(--navy);flex-wrap:wrap}
-.gift-tag{font-family:var(--head);font-weight:900;font-size:20px;color:var(--navy);background:var(--gold);border-radius:999px;padding:4px 16px}
-.gift-val{font-family:var(--head);font-weight:800;font-size:19px;color:#fff;white-space:nowrap}
-.gift-val s{color:#9fb2cf;font-weight:600;margin-left:6px}
-.gift h3{font-size:clamp(28px,8vw,36px);color:var(--navy);line-height:1.1;padding-left:40px;padding-top:4px}
-.gift-what{font-weight:700;font-size:18px;color:var(--muted);padding-left:40px}
-.gift ul{margin:0;padding:0 22px 0 40px;display:grid;gap:6px;font-size:19px}
-.gift li::marker{color:var(--gold-deep)}
-.gift-res{background:var(--ok-soft);border-radius:14px;padding:10px 14px;font-size:18px;font-weight:600;margin-left:40px}
-.gift-res b{display:block;color:var(--ok);font-family:var(--head)}
-.gift-sum{border:3px dashed var(--gold);border-radius:20px;padding:16px;display:grid;gap:4px}
-.gift-sum p{font-size:20px;color:#dfe7f3}
-.gift-sum s{color:#9fb2cf}
-.gift-sum .gs-big{font-family:var(--head);font-weight:900;font-size:clamp(32px,9vw,44px);color:var(--gold);line-height:1.1}
-.gift-sum .gs-small{font-size:17px}
-.bonusband .bridge{color:var(--gold)}
-.band.bonusband p.bridge{color:var(--gold)}
-
-/* modules on dark: each one a separate light-on-dark box (Aviram 28.11: "בלאגן בעיניים") */
-.lessonsband .lessons{gap:22px}
-.lessonsband .lessons article{background:#1f3a63;border:2px solid #3b5a86;border-right:6px solid var(--gold);border-top:2px solid #3b5a86;border-radius:20px;padding:20px 18px 18px;gap:10px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
-.lessonsband .lessons .ln{position:static;justify-self:start;font-size:15px;font-family:var(--head);font-weight:800;color:var(--navy);background:var(--gold);border-radius:999px;padding:4px 14px;opacity:1}
-.lessonsband .lessons .ln::before{content:"מודול "}
-.lessonsband .lessons h3{color:#fff;padding-left:0;font-size:clamp(24px,6.6vw,29px)}
-.lessonsband .lessons p{color:#dfe7f3;font-size:20px;line-height:1.5}
-.lessonsband .lessons .rr{background:var(--gold-soft);color:var(--navy);border-radius:14px;padding:12px 14px;margin-top:4px}
-.lessonsband .lessons .rr b{color:var(--gold-deep)}
-
-@media (min-width:760px){
-  .lessons{grid-template-columns:1fr 1fr}
-}
-/* ===== LHTL page additions ===== */
-.words6{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px auto 18px;max-width:520px}
-.words6 span{background:#fff;border:3px solid var(--navy);border-radius:16px;padding:14px 6px;font-family:var(--head);font-weight:800;font-size:clamp(24px,7vw,32px);color:var(--navy);text-align:center}
-.reveal{margin:18px auto;max-width:560px;background:var(--gold-soft);border:3px dashed var(--gold-deep);border-radius:18px;padding:14px 18px;text-align:center}
-.reveal summary{cursor:pointer;font-family:var(--head);font-weight:900;font-size:24px;color:var(--navy);list-style:none}
-.reveal summary::-webkit-details-marker{display:none}
-.reveal p{font-size:21px;margin-top:10px}
-
-.eyeband{background:linear-gradient(180deg,#fff3cf,#ffe6a3)}
-.eyeband h2{font-size:clamp(36px,10vw,52px)}
-.barriers{display:grid;gap:18px;margin:20px 0}
-.bar{background:#fff;border-radius:22px;padding:18px;border:4px solid;text-align:right;display:grid;gap:6px;box-shadow:0 6px 18px rgba(16,35,63,.12)}
-.bar.b1{border-color:#2f6fd6}.bar.b2{border-color:#1f8a4c}.bar.b3{border-color:#d1453b}
-.bn{justify-self:start;font-family:var(--head);font-weight:900;font-size:15px;color:#fff;border-radius:999px;padding:3px 14px}
-.b1 .bn{background:#2f6fd6}.b2 .bn{background:#1f8a4c}.b3 .bn{background:#d1453b}
-.bar h3{font-size:clamp(28px,8vw,36px);color:var(--navy)}
-.sees{font-family:var(--head);font-weight:800;font-size:18px;color:var(--muted);margin-top:4px}
-.sg{font-size:21px;font-weight:600}
-.ex{background:var(--mist);border-radius:14px;padding:12px 14px;display:grid;gap:4px;margin-top:6px}
-.ex span{font-family:var(--head);font-weight:800;font-size:22px;color:var(--navy)}
-.ex small{font-size:18px;color:var(--ink)}
-.most{text-align:center;font-size:22px;font-weight:700;margin:10px 0 18px}
-.most s{color:#d1453b}
-.aha{background:var(--navy);color:#fff;border-radius:22px;padding:22px 18px;text-align:center;display:grid;gap:10px}
-.aha b{font-family:var(--head);font-size:clamp(28px,8vw,36px);color:var(--gold)}
-.aha p{font-size:21px}
-
-.timeline{list-style:none;padding:0;margin:14px 0;display:grid;gap:10px}
-.timeline li{background:rgba(255,255,255,.08);border-right:5px solid var(--gold);border-radius:12px;padding:12px 14px;font-size:20px}
-
-.methodband .method li + li{margin-top:16px}
-.methodband .method li + li::before{content:none}
-.methodband .mstep{background:none;font-size:34px;padding:0}
-.method .rr{background:var(--ok-soft);border-radius:12px;padding:9px 12px;font-size:19px;font-weight:600}
-.method .rr b{color:var(--ok)}
-
-.resband h2{color:var(--gold)}
-.bigres{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:14px}
-.bigres li{font-family:var(--head);font-weight:800;font-size:clamp(24px,7vw,30px);line-height:1.3;background:rgba(255,255,255,.08);border-radius:16px;padding:14px 16px}
-
-.oprice2 s.was{color:#b33;font-size:.8em;margin-left:6px}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-.gallery figure{margin:0}
-.gallery .wide{grid-column:1/-1}
-.gallery img{width:100%;height:100%;max-height:260px;object-fit:cover;border-radius:14px;display:block}
-.gallery figcaption{font-size:15px;color:var(--muted);text-align:center;margin-top:4px}
-
+/* join */
+.join{background:#fff;color:var(--ink);border-radius:20px;padding:30px 26px;max-width:720px;margin:0 auto;text-align:center}
+.join ol{text-align:right;max-width:560px;margin:14px auto;padding-right:24px}
+.join li{margin-bottom:10px}
+.lastq{max-width:720px;margin:0 auto;text-align:center}
+footer{background:#0b1830;color:#9fb0c8;text-align:center;font-size:14px;padding:26px 20px}
+footer img{width:200px;margin:0 auto 12px;border-radius:6px}
 </style>
-</head><body>
+</head>
+<body>
+
+<div class="topbar">המורה לשיטות למידה שהוביל אלפי תלמידים להצלחה בלימודים בתכנית אינטרנטית חדש:</div>
+<div class="ribbon" aria-hidden="true"><div class="track"><span>✡ מבצע מיוחד לימים שכולנו בבית</span><span>✡ מבצע מיוחד לחזרה ללימודים</span><span>✡ מבצע מיוחד לימים שכולנו בבית</span><span>✡ מבצע מיוחד לחזרה ללימודים</span><span>✡ מבצע מיוחד לימים שכולנו בבית</span><span>✡ מבצע מיוחד לחזרה ללימודים</span><span>✡ מבצע מיוחד לימים שכולנו בבית</span><span>✡ מבצע מיוחד לחזרה ללימודים</span></div></div>
 
 <!-- HERO -->
-<header class="hero">
+<section class="hero">
   <div class="wrap">
-    <div class="prodtag"><img src="img/aviram_hero.jpg" alt="אבירם היכל"><div><b>ללמוד כיצד ללמוד</b><span>התוכנית האינטרנטית להורה ולילד, עם אבירם היכל ואורלי גרובר</span></div></div>
-    <h1 class="h1k"><span>ילד שיודע ללמוד</span><span>לבד!</span></h1>
-    <div class="talk">
-      <p class="kid">"אני לא מבין כלום!"</p>
-      <p>"תקרא שוב את השאלה."</p>
-      <p class="kid">(קורא. ועוד פעם. ועוד פעם...)</p>
-      <p class="kid">"מה רוצים פה בכלל?!"</p>
-      <p class="loud">"נו, תתרכז!!!"</p>
+    <div class="kicker">ללמוד כיצד ללמוד - הקורס האינטרנטי</div>
+    <h1>סוף סוף תכנית שתגרום לילדך להיות מרוכז יותר, להבין באמת את החומר ולרצות יותר ללמוד - כדי שלא יצבור פערים ותסכול</h1>
+    <ul class="nos"><li>בלי להתווכח איתו שיבוא ללמוד</li><li>בלי להסביר כל דבר שוב ושוב</li><li>בלי להוציא כספים על מורים</li></ul>
+    <img class="heroimg" src="img/01.png" alt="ללמוד כיצד ללמוד אונליין - אבירם היכל ואורלי גרובר">
+    <div class="learn">
+      <h3>קבל את התכנית המלאה ולמד:</h3>
+      <p>איך להפוך את הילד לעצמאי בלימודים ולגרום לו להבין כל דבר באמת.<br>וגם איך להפוך אותו לפחות מוסח ולהגביר את ההנאה, הביטחון והמוטיבציה שלו בלימודים.</p>
     </div>
-    <p class="turn">אבל הוא לא "לא מרוכז".<br>משהו עצר אותו דקה לפני.</p>
-    <p class="sub">🆕 ידע חדש על למידה, שלא לומדים בשום מקום:<br>ההורה והילד לומדים <b>ביחד</b> לזהות מה עוצר את הלמידה,<br>ואיך עוברים את זה. <b>בכל מקצוע.</b></p>
-    <div class="ctabox"><a class="cta" href="#try">רוצים לבדוק את זה עכשיו? 👇<small>תרגיל של דקה אחת, עם נייר ועיפרון</small></a></div>
-  </div>
-</header>
-
-<!-- VALUE FIRST: the 6-words drawing test from the course intro -->
-<section class="band proofsec" id="try">
-  <div class="wrap">
-    <h2>תרגיל של דקה אחת<br>שישנה לכם את הראש</h2>
-    <p class="lead2">קחו נייר ועיפרון. 📝<br>קראו את 6 המילים, ורק אז <b>ציירו את כולן</b> בלי להסתכל.</p>
-    <div class="words6"><span>כיסא</span><span>סביבון</span><span>כורסה</span><span>ילד</span><span>בלון</span><span>בריכה</span></div>
-    <p class="lead2">הלך בקלות, נכון? 😊<br>עכשיו עוד סיבוב:</p>
-    <div class="words6"><span>שמש</span><span>ענן</span><span>מרקוע</span><span>עוגה</span><span>גלידה</span><span>עץ</span></div>
-    <p class="lead2">כמה הצלחתם לצייר הפעם?</p>
-    <details class="reveal">
-      <summary>מה קרה פה? 👈 לחצו</summary>
-      <p><b>"מרקוע" זה ביסקוויט, עוגייה יבשה.</b></p>
-      <p>ומילה אחת שלא הבנתם הספיקה<br>כדי שגם המילים שאחריה ייעלמו לכם.</p>
-      <p>הריכוז "נפל". הזיכרון "נמחק".<br><b>וזה בדיוק מה שקורה לילד שלכם בכיתה,<br>כל יום.</b></p>
-    </details>
-    <div class="res"><span>אז מה עושים?</span><p>לא אומרים "תתרכז!".<br>חוזרים איתו כמה שורות אחורה ושואלים:<br>"יש פה מילה שלא ממש ברורה לך?"</p></div>
-    <p class="lead2 onlystart"><b>אבל מילה שלא מבינים היא רק מחסום אחד.</b><br>יש עוד שניים, ורוב ההורים לא מכירים אף אחד מהם.</p>
+    <p class="pricebig">עכשיו בהשקעה של <span class="now">785 ש"ח</span> במקום <s>1450 ש"ח</s></p>
+    <p class="lead"><b class="gold">+ חבילת בונוסים בשווי 1950 ש"ח</b> שתעזור לכם לקדם את ילדכם עוד יותר מהר</p>
+    <p class="fit">התכנית היא גם להורה וגם לילד ומתאימה במיוחד<br><b>לגילאי בית ספר יסודי בכיתות א' עד ו'</b><br>(מתאים גם לילדים שאובחנו עם לקות למידה, דיסלקציה, דיסקלקוליה או הפרעת קשב)</p>
   </div>
 </section>
 
-<!-- EYE-OPENER: the 3 barriers -->
-<section class="band eyeband">
-  <div class="wrap">
-    <h2>למה ילד חכם<br>נתקע בלמידה?</h2>
-    <p class="lead2">יש <b>3 מחסומים</b> שעוצרים כל לומד.<br>ולכל מחסום יש <b>סימנים</b> שאפשר לראות מבחוץ:</p>
-    <div class="barriers">
-      <article class="bar b1">
-        <span class="bn">מחסום 1</span>
-        <h3>📖 מילה שלא הבין</h3>
-        <p class="sees">מה רואים?</p>
-        <p class="sg">מפהק, "נעלם", מסתכל מהחלון,<br>"הוא לא מרוכז", "אני לא זוכר מה קראתי"</p>
-        <div class="ex"><span>"מה <b>ההפרש</b> בין 12 ל-7?"</span><small>ילד שלא יודע מה זה "הפרש" לא יפתור,<br>גם אם הוא אלוף בחיסור!</small></div>
-      </article>
-      <article class="bar b2">
-        <span class="bn">מחסום 2</span>
-        <h3>🍎 בלי הדבר עצמו</h3>
-        <p class="sees">מה רואים?</p>
-        <p class="sg">"מרוח" על השולחן, משועמם,<br>כואב לו הראש, "זה משעמם!"</p>
-        <div class="ex"><span>מסבירים לו "שבר" רק במילים</span><small>במקום לחתוך איתו פיצה לחלקים 🍕</small></div>
-      </article>
-      <article class="bar b3">
-        <span class="bn">מחסום 3</span>
-        <h3>🧗 קפיצה גבוהה מדי</h3>
-        <p class="sees">מה רואים?</p>
-        <p class="sg">מבולבל, מתעצבן, מוותר,<br>"אני לא מבין כלום!"</p>
-        <div class="ex"><span>לא מצליח בחילוק?</span><small>הבעיה בדרך כלל בכפל, שלב אחד אחורה</small></div>
-      </article>
-    </div>
-    <p class="most">רוב ההורים מכירים רק את המילים<br>"<s>לא מרוכז</s>", "<s>עצלן</s>", "<s>לא מתאמץ</s>"</p>
-    <div class="aha">
-      <b>זה לא חייב להיות ככה!</b>
-      <p>לכל מחסום יש סימנים, ולכל מחסום יש פתרון.<br>ויש שיטה שמלמדת אתכם לזהות ולפתור את שלושתם! 🎯</p>
-      <a class="cta" href="#join">אני רוצה את השיטה! 🚀</a>
-    </div>
-  </div>
-</section>
-
-<!-- AGITATION (short, parent never at fault) -->
-<section class="band stuck">
-  <div class="wrap">
-    <h2>ומחסום שלא מטפלים בו<br>לא נעלם לבד</h2>
-    <ul class="timeline">
-      <li><b>היום:</b> מאבקים על שיעורי בית, "תתרכז!" בפעם העשירית.</li>
-      <li><b>בחטיבה:</b> החומר נהיה כבד יותר, והפערים גדלים.</li>
-      <li><b>בתיכון:</b> "אני פשוט לא טוב בזה", ומוותר על מקצועות שלמים.</li>
-    </ul>
-    <p class="big">💔 והכי כואב: מה שזה עושה לו בפנים.</p>
-    <p>ילד שנתקע שוב ושוב מתחיל להאמין<br>שהוא "לא חכם".</p>
-    <div class="revo"><b>וזה לא בגלל שלא השקעתם.</b><p>פשוט אף אחד לא לימד אותנו, ההורים,<br><b>איך לומדים.</b> רק מה לומדים.</p></div>
-    <p class="big">והחדשות הטובות: את זה אפשר ללמוד.<br>וכשההורה יודע, הילד מקבל עזרה אמיתית.</p>
-  </div>
-</section>
-
-<!-- THE PROGRAM -->
-<section class="band methodband">
-  <div class="wrap">
-    <h2>מה מחכה לכם<br><span class="gold">בתוכנית?</span></h2>
-    <p class="lead2">6 שלבים, צעד אחרי צעד.<br><b>ההורה והילד לומדים ביחד.</b></p>
-    <ol class="method">
-      <li><span class="mstep">🎬</span><h3>סרטונים קצרים עם אבירם ואורלי</h3><p>בכל שלב מסבירים את הרעיון, עם הדגמות מהחיים.</p><p class="rr">✨ <b>והתוצאה?</b> מבינים מהר, וגם נהנים.</p></li>
-      <li><span class="mstep">📖</span><h3>הספר "ללמוד כיצד ללמוד", מוקרא בקול</h3><p>פרק אחרי פרק, על המסך, עם קריינות.</p><p class="rr">✨ <b>והתוצאה?</b> גם ילד שלא אוהב לקרוא עובר את הכל.</p></li>
-      <li><span class="mstep">📚</span><h3>מילון לכל פרק</h3><p>כל מילה קשה מוסברת בפשטות. ככה גם אתם מתרגלים את מחסום 1 בעצמכם.</p><p class="rr">✨ <b>והתוצאה?</b> אף מילה לא נשארת לא מובנת.</p></li>
-      <li><span class="mstep">✍️</span><h3>12 תרגילים קלילים</h3><p>שאלות קצרות בסוף כל חלק, שמחברות את מה שלמדתם לחיים שלכם.</p><p class="rr">✨ <b>והתוצאה?</b> הידע נשאר, ולא מתנדף אחרי יום.</p></li>
-      <li><span class="mstep">🧩</span><h3>כלים להדגמה בבית</h3><p>ערכת הדגמה, ציור "סקיצה" ופלסטלינה: איך מביאים את "הדבר עצמו" לכל נושא.</p><p class="rr">✨ <b>והתוצאה?</b> שיעורי בית שנראים כמו משחק.</p></li>
-      <li><span class="mstep">🕵️</span><h3>חידות לסיום</h3><p>"מה תעשו אם הילד מרוח על השולחן?" ככה בודקים שאתם יודעים לזהות כל מחסום.</p><p class="rr">✨ <b>והתוצאה?</b> אתם יודעים בדיוק מה לעשות, ברגע האמת.</p></li>
-    </ol>
-  </div>
-</section>
-
-<!-- RESULT -->
-<section class="band dark resband">
-  <div class="wrap">
-    <h2>והתוצאה בבית:</h2>
-    <ul class="bigres">
-      <li>✅ הוא מזהה לבד מה הוא לא מבין, ומטפל בזה</li>
-      <li>✅ פחות "תתרכז!", פחות מאבקים על שיעורי בית</li>
-      <li>✅ ילד שלא מפחד מלמידה, בכל מקצוע</li>
-    </ul>
-  </div>
-</section>
-
-<!-- STORIES (verbatim, LHTL online program) -->
+<!-- TESTIMONIALS 1 -->
 <section class="band mist">
   <div class="wrap">
-    <h2>הורים שעשו את התוכנית<br>עם הילדים</h2>
-    <div class="stories">
-      <article class="story"><h3>"היא מאתרת בעצמה מה היא לא מבינה"</h3><p>"עשיתי עם הבת שלי (בת 8) את התכנית ללמוד כיצד ללמוד וזה נתן לה את הכלים איך נכון ללמוד ולהנות מהלימודים. כעת כשהיא לומדת נושאים שונים, היא מאתרת בעצמה מה היא לא מבינה ומיד מטפלת בזה בעצמה. היא יודעת לטפל במחסומים שהיא נתקלת בהם במהלך הלמידה, בדיוק כמו שלמדנו בתכנית, והשפה שלה הופכת ליותר ויותר עשירה. והכי חשוב בעיני זה שהיא לא מפחדת מלמידה. התכנית עצמה היתה חוויה כייפית לשתינו."</p><footer>יפעת שגב, אמא של אמילי (כיתה ב')</footer></article>
-      <article class="story"><h3>"אולי הידע הכי משמעותי שלמדתי כהורה"</h3><p>"הבת שלי יושבת בעצמה על הלימודים (פעם תמיד הייתי צריכה להתחנן שהיא תשב איתי). עם הכלים שלמדנו בתכנית היא שמחה ללמוד ובמיוחד שמחה שהיא יותר מצליחה. הקשב שלה השתפר והיא כבר לא "מעופפת" כמו קודם. הביטחון שלה בלימודים עלה / הידע שלמדתי בתכנית הוא אולי הידע הכי משמעותי שלמדתי כהורה. ואני מאוד שמחה שלמדתי אותו עם בתי."</p><footer>נועה לנדאו, אמא של שני</footer></article>
+    <h2>השיטה שאיתה כל הורה יכול להפוך את הלמידה עם הילד לחוויה נעימה.</h2>
+    <p class="lead center" style="margin-bottom:30px">בלי ויכוחים ותסכולים ובלי להרגיש כמו "המורה" שלו <b class="hl">והכול תוך 14 יום!</b></p>
+    <div class="tcard">
+      <div class="ph" style="background-image:url(img/02.jpg)" role="img" aria-label="יפעת שגב ואמילי"></div>
+      <div class="tx">
+        <div class="who">יפעת שגב, אמא של אמילי (כיתה ב') מספרת:</div>
+        <div class="quote">
+          <p>עשיתי עם הבת שלי (בת 8) את התכנית ללמוד כיצד ללמוד וזה נתן לה את הכלים איך נכון ללמוד ולהנות מהלימודים.</p>
+          <p>כעת כשהיא לומדת נושאים שונים, היא מאתרת בעצמה מה היא לא מבינה ומיד מטפלת בזה בעצמה. היא יודעת לטפל במחסומים שהיא נתקלת בהם במהלך הלמידה, בדיוק כמו שלמדנו בתכנית, והשפה שלה הופכת ליותר ויותר עשירה.</p>
+          <p><b>והכי חשוב בעיני זה שהיא לא מפחדת מלמידה.</b></p>
+          <p>התכנית עצמה היתה חוויה כייפית לשתינו. התכנית בנויה בצורה ברורה מאוד וקלילה. המוסיקה בין השיעורים גרמה לנו להמציא ריקוד פתיחה שחיכינו לו בכל שיעור.<br>ממליצה מאוד על התכנית הזו, שמעניקה לילדים כלים וביטחון בלימודים.</p>
+        </div>
+      </div>
     </div>
+    <div class="tcard">
+      <div class="ph" style="background-image:url(img/03.jpg)" role="img" aria-label="נועה לנדאו"></div>
+      <div class="tx">
+        <div class="who">נועה לנדאו, אמא של שני מספרת:</div>
+        <div class="quote">
+          <p><b>הבת שלי יושבת בעצמה על הלימודים</b> (פעם תמיד הייתי צריכה להתחנן שהיא תשב איתי).</p>
+          <p>עם הכלים שלמדנו בתכנית היא שמחה ללמוד ובמיוחד שמחה שהיא יותר מצליחה. הקשב שלה השתפר והיא כבר לא "מעופפת" כמו קודם. הביטחון שלה בלימודים עלה</p>
+          <p>הידע שלמדתי בתכנית הוא אולי הידע הכי משמעותי שלמדתי כהורה. ואני מאוד שמחה שלמדתי אותו עם בתי.</p>
+        </div>
+      </div>
+    </div>
+    <p class="bridge">הורים יקרים, אם אתם חווים קושי לשבת עם הילד ללמוד, וחשוב לכם שהוא לא יצבור פערים ותסכול בלימודים - חשוב שתקראו את הדף הזה עד סופו כי<br><span class="gold">זו יכולה להיות נקודת המפנה שלכם בנושא!</span></p>
   </div>
 </section>
 
-<!-- HOW EASY -->
+<!-- WHAT'S INCLUDED + RESULTS -->
 <section class="band">
   <div class="wrap">
-    <h2>איך מתחילים?<br>ממש פשוט</h2>
-    <ol class="steps3 simple">
-      <li><span class="s3n">1</span><p><b>נרשמים, ומקבלים גישה למייל</b> תוך שניות.</p></li>
-      <li><span class="s3n">2</span><p><b>יושבים ביחד, הורה וילד,</b> וצופים בשלב אחד.</p></li>
-      <li><span class="s3n">3</span><p><b>עושים את התרגיל הקליל,</b> ומשתמשים בכלי כבר בשיעורי הבית של מחר.</p></li>
-    </ol>
-    <p class="lead2">📱 בטלפון או במחשב, בקצב שלכם.<br><b>מתאים לילדים מכיתה ב' ומעלה, וגם להורים עצמם.</b></p>
+    <h2>מה כוללת התכנית ללמוד כיצד ללמוד?</h2>
+    <p class="center lead">כשאתם נרשמים לתכנית אתם מקבלים גישה למערכת הקורס.<br>שם מופיעות כל ההדרכות המקיפות והמשימות להפנמת החומר.<br>ועוד הרבה יותר מזה (אבל על כך בהמשך)<br><b>הכול פשוט ומובן וקל ליישום!</b></p>
+    <h3 class="center" style="margin-top:30px">אבל מה שבאמת חשוב זה התוצאות שמקבלים מהתכנית:</h3>
+    <div class="results">
+      <div><b>מגבירים את הרצון ללמוד</b>לומדים מה משפיע על המוטיבציה ואיך גורמים לילד לרצות ללמוד</div>
+      <div><b>מתמודדים נכון עם חוסר הריכוז</b>לומדים להפחית למינימום את הסחות הדעת בלימודים</div>
+      <div><b>מסבירים בצורה שהילד יבין</b>לומדים איך להסביר לילד כל דבר כדי שיבין באמת ובלי לחזור שוב ושוב</div>
+      <div><b>משפרים את הבנת הנקרא</b>לומדים ומיישמים מייד שיטה שאיתה הבנת הנקרא משתפרת במהירות</div>
+      <div><b>מרחיבים את אוצר המילים</b>לומדים את המונחים החשובים בכל מקצוע בבית ספר</div>
+      <div><b>משפרים את הזיכרון</b>משפרים את היכולת של הילד לקלוט מידע ולשלוף אותו</div>
+      <div><b>מפסיקים את הסבל מהלימודים</b>לומדים איך לעזור לילד להתגבר על שעמום, עייפות, כאבי ראש ובלבול בלימודים</div>
+      <div><b>חווית למידה נעימה ביחד</b>לומדים לעבוד עם הילד בצורה חוויתית ומהנה גם עבורו וגם עבורך</div>
+      <div><b>מדביקים את הפער</b>לומדים איך להדביק במהירות את הפערים בלימודים</div>
+      <div><b>מלמדים את הילד ללמוד לבד</b>הופכים את הלמידה של הילד ליותר ויותר עצמאית</div>
+    </div>
   </div>
 </section>
 
-<!-- ABOUT -->
+<!-- CTA 1 -->
+<section class="band dark">
+  <div class="wrap center">
+    <h2>זה הזמן הכי חשוב לקדם את הילד שלך, כדי שלא ישאר מאחור!</h2>
+    <p class="lead">ועכשיו אפשר ללמד אותו איך ללמוד כדי שיהפוך לעצמאי בלימודים,<br>יחווה פחות תסכולים, יפסיק לצבור פערים ויחווה עוד הצלחות.</p>
+    <p class="lead"><span class="gold"><b>והכל במחיר השקה מיוחד + חבילת בונוסים ענקית</b></span> שתאיץ אותו לאורך כל השנה בלימודים</p>
+    <div class="ctabox"><a class="cta" href="#join">תנו לי גישה לתכנית במחיר המוזל ←</a></div>
+    <div class="notes">
+      <p>* מייד לאחר ההרשמה לתכנית מקבלים מייל עם פרטי הגישה למערכת הקורס ומתחילים ללמוד</p>
+      <p>*כדי לקבל את מחיר ההשקה + חבילת הבונוסים יש להכניס את הקופון BONUS100 בדף התשלום</p>
+      <p>*אם המחיר לא משתנה לאחר הכנסת הקופון סימן שהמכסה הסתיימה והתכנית כעת במחיר הרגיל</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
 <section class="band mist">
   <div class="wrap">
-    <h2>מי מלמד אתכם?</h2>
-    <div class="letter">
-      <img class="letter-face" src="img/aviram_hero.jpg" alt="אבירם היכל">
-      <h3 class="pname">אבירם היכל</h3>
-      <ul>
-        <li>✓ בתחום משנת 2000, 26 שנים של עבודה עם הורים וילדים</li>
-        <li>✓ מעל 27,000 הורים, ילדים ומורים עברו אצלנו הרצאות והכשרות</li>
-        <li>✓ הכשיר מעל 350 מאמנים לכישורי למידה</li>
-        <li>✓ מומחה לטכנולוגיית למידה</li>
-        <li>✓ הפעילות שלנו סוקרה בחדשות 12, כאן 11 ו-NTD</li>
-      </ul>
+    <h2>ללמוד כיצד ללמוד - איך זה עובד ומי לומד את התכנית?</h2>
+    <p class="center lead">לתכנית ללמוד כיצד ללמוד יש שתי מטרות</p>
+    <div class="goals">
+      <div><b class="gold">המטרה הראשונה היא</b><br>ללמד את ההורה איך לעבוד עם הילד בצורה נכונה כדי שהילד יבין באמת, ירצה לשבת וישאר מרוכז.</div>
+      <div><b class="gold">המטרה השנייה היא</b><br>ללמד את הילד איך ללמוד בצורה עצמאית יותר ולהתגבר על כל קושי בלימודים.</div>
     </div>
-    <div class="letter">
-      <img class="letter-face" src="img/orly.jpg" alt="אורלי גרובר">
-      <h3 class="pname">אורלי גרובר</h3>
-      <ul>
-        <li>✓ אשת חינוך ומאמנת שמכשירה הורים וילדים מעל 30 שנה</li>
-        <li>✓ עזרה למאות משפחות בתקשורת במשפחה, ביטחון עצמי, אחריות ולמידה נכונה</li>
-      </ul>
+    <h3 class="center">כדי להשיג את המטרות הללו - לומדים את התכנית בשני שלבים:</h3>
+    <div class="steps">
+      <div class="step"><img src="img/05.png" alt="שלב ראשון - ההורה לומד"><div><span class="num">1 &nbsp;בשלב ראשון</span><h3>רק ההורה לומד את התכנית.</h3><p>ההורה צופה בהדרכות ולומד איך להגביר את המוטיבציה של הילד ללמוד וגם איך לרתום אותו. בנוסף הוא לומד איך לעזור לילד להבין כל נושא בקלות. והכול בצורה מהנה ועם הבנה מלאה.</p></div></div>
+      <div class="step"><img src="img/07.png" alt="שלב שני - ההורה והילד לומדים יחד"><div><span class="num">2 &nbsp;בשלב השני</span><h3>ההורה והילד לומדים יחד את החלק בתכנית שמיועד לילדים.</h3><p>ההורה והילד צופים יחד בהדרכות כדי שגם הילד ילמד את כל הכלים. עם הידע הזה הוא לומד איך להפוך לתלמיד עצמאי, מצליח ובטוח בעצמו.</p></div></div>
     </div>
-    <div class="gallery">
-      <figure class="wide"><img src="img/proof/hall2.jpg" alt=""><figcaption>הדרכה להורים ולמורים</figcaption></figure>
-      <figure><img src="img/proof/lecture.jpg" alt=""><figcaption>הדרכה להורים</figcaption></figure>
-      <figure><img src="img/proof/zoom_live.jpg" alt=""><figcaption>הדרכה חיה בזום</figcaption></figure>
+    <p class="bridge" style="margin-top:24px">לאחר השלב הזה להורה ולילד יש שפה משותפת ודרך ברורה, יעילה ומהנה לעבוד ביחד.</p>
+  </div>
+</section>
+
+<!-- TOPICS -->
+<section class="band">
+  <div class="wrap">
+    <h2>ההדרכות והנושאים שמקבלים<br>בתכנית ללמוד כיצד ללמוד:</h2>
+    <div class="topics">
+      <div class="topic"><span class="n">נושא 1</span><h3>לקלוט ולזכור</h3><p>לומדים לשפר את היכולת של הילד לקלוט מידע ולזכור אותו לאורך זמן</p></div>
+      <div class="topic"><span class="n">נושא 2</span><h3>ללמוד בכיף</h3><p>איך ללמד את הילד בכיף בלי ויכוחים ומריבות ובלי לאבד סבלנות</p></div>
+      <div class="topic"><span class="n">נושא 3</span><h3>הסוד הגדול</h3><p>3 פריצות הדרך בתחום הלמידה וההוראה שיהפכו את ילדך לתלמיד מצליח</p></div>
+      <div class="topic"><span class="n">נושא 4</span><h3>בלי שעמום</h3><p>מהם הכלים שיעזרו לילדך ללמוד בלי שעמום, כאבי ראש, עצבנות, ו"מריחה"</p></div>
+      <div class="topic"><span class="n">נושא 5</span><h3>השלמת פער</h3><p>איך לעזור לילד להתגבר על בלבול בלימודים ואיך להשלים את הפערים מהר</p></div>
+      <div class="topic"><span class="n">נושא 6</span><h3>להבין הכול</h3><p>איך משפרים את הבנת הנקרא של הילד במהירות וגורמים לו להבין כל דבר</p></div>
+      <div class="topic"><span class="n">נושא 7</span><h3>נושאים קשים</h3><p>איך עוזרים לילד להתמודד עם מקצוע שקשה לו במיוחד</p></div>
+      <div class="topic"><span class="n">נושא 8</span><h3>אוצר מילים</h3><p>איך להעשיר את אוצר המילים של הילד כדי שיבין ויתבטא טוב יותר</p></div>
+    </div>
+    <div class="resultbox"><span class="t">התוצאות</span>1) הורה שיודע לעזור לילד שלו ללמוד ו-2) ילד שיודע איך ללמוד לבד ולהצליח</div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="band cream">
+  <div class="wrap">
+    <h2>בונוסים לתקופת ההשקה בלבד!</h2>
+    <p class="center lead" style="margin-bottom:28px">בונוסים מיוחדים שיעזרו לך לקדם עוד את הילד בלימודים:</p>
+    <div class="bonus"><img src="img/08.png" alt="בונוס 1"><div><h3>בונוס 1: מקבלים הביתה עם שליח את הספר 'ללמוד כיצד ללמוד'. הספר מכיל סיכום של כל הידע והכלים שנלמדו בתכנית</h3><p>כך תוכלו להיזכר בחומר, לעבור עליו שוב וללמוד כל הזמן לפי השיטה גם לאחר התכנית. והכול בלי הצורך להיכנס כל פעם למערכת הקורס. הספר נכתב על ידי הסופר והמחנך ל. רון האברד וניתן לקבל אותו בעברית, ערבית, רוסית או אנגלית לבחירתכם.</p><span class="val">שווי הבונוס: 120 ש"ח</span></div></div>
+    <div class="bonus"><img src="img/09.png" alt="בונוס 2"><div><h3>בונוס 2: וובינר חי של שאלות ותשובות. בוובינר נענה לכם על כל השאלות שיעלו לכם בתכנית.</h3><p>במהלך התכנית ואחרי שתתחילו לעבוד עם הילד יתכן ויעלו לכם שאלות. כדי לענות לכם על הכול, נזמין אתכם לוובינר חי. בוובינר נענה על הכול באופן אישי!</p><span class="val">שווי הבונוס: 500 ש"ח</span></div></div>
+    <div class="bonus"><img src="img/10.png" alt="בונוס 3"><div><h3>בונוס 3: מנוי לשנה עבור התכנית 'פשוט להבין'. התכנית שמגדילה את אוצר המילים ומשפרת את הבנת הנקרא</h3><p>האם ילדך יודע מה ההבדל בין מספר לספרה? או מה זה סכום, הפרש או מנה? בחשבון והנדסה וגם במקצועות אחרים כמו גאוגרפיה, מדעים (ובכל מקצוע) יש מילים חשובות שהילד צריך לדעת! בתכנית פשוט להבין מקבלים בכל יום במשך שנה קובץ יומי עם מילה חדשה שאותה לומדים בדרך פשוטה ומעניינת. כך הילד מעשיר את אוצר המילים ואת ההבנה שלו.</p><span class="val">שווי הבונוס: 348 ש"ח</span></div></div>
+    <div class="bonus"><img src="img/11.png" alt="בונוס 4"><div><h3>בונוס 4: הדרכה של 90 דקות איך לשפר את הקשב של ילדכם באופן טבעי (ובלי כימיקלים)</h3><p>איך משפרים את התזונה של הילדים כדי שיהיו מרוכזים יותר? איך דואגים שינסו מאכלים חדשים? האם ריטלין מתאים לילד שלך או לא? איך דואגים שהילד ישן בזמן? הדרכה חובה של נועה אדם גרוס, מנהלת בית הספר לתזונה ומנהלת המרפאה 'רפואה שלמה'. ידע מעשי לגידול ילדים בריאים.</p><span class="val">שווי הבונוס: 480 ש"ח</span></div></div>
+    <div class="bonus"><img src="img/12.png" alt="בונוס 5"><div><h3>בונוס 5: עוזרים לילד להשתפר בחשבון. מדריך עם 10 כלים לקדם במהירות את הילד בחשבון</h3><p>במדריך הזה, שנכתב על ידי אבירם, תקבל 10 שיטות וכלים לגרום לילד "לראות" חשבון והנדסה בצורה מוחשית. עם הכלים האלו תוכל לגרום לילדך באמת להבין חשבון ולא רק לפתור תרגילים כמו תוכי.</p><span class="val">שווי הבונוס: 197 ש"ח</span></div></div>
+    <div class="bonus"><img src="img/13.png" alt="בונוס 6"><div><h3>בונוס 6: איך לשלב משחקים בלמידה כדי להגביר את שיתוף הפעולה</h3><p>ילדים אוהבים משחקים! כאשר משלבים משחקים תוך כדי הלימוד, הילדים משתפים יותר פעולה. כך התוצאות טובות יותר וכיף יותר לעבוד יחד. לכן, הכנו לכם מדריך עם משחקים פשוטים שהופכים את הלמידה לכיף.</p><span class="val">שווי הבונוס: 305 ש"ח</span></div></div>
+  </div>
+</section>
+
+<!-- CTA 2 -->
+<section class="band dark">
+  <div class="wrap center">
+    <p class="lead">מלמדים את כל הילדים בבית איך ללמוד לפי התכנית<br>ומקבלים בנוסף את חבילת הבונוסים המשלימים. בונוסים שיעזרו לכם<br>לקדם עוד יותר את הילדים בתקופה המיוחדת הזו -<br><b class="gold">והכול במחיר השקה מוזל מיוחד!</b></p>
+    <div class="ctabox"><a class="cta" href="#join">תנו לי גישה לתכנית במחיר המוזל ←</a></div>
+    <div class="notes">
+      <p>* מייד לאחר ההרשמה לתכנית מקבלים מייל עם פרטי גישה למערכת הקורס ומתחילים ללמוד</p>
+      <p>*כדי לקבל את מחיר ההשקה + חבילת הבונוסים יש להכניס את הקופון BONUS100 בדף התשלום</p>
+      <p>*אם המחיר לא משתנה לאחר הכנסת הקופון סימן שהמכסה הסתיימה והתכנית כעת במחיר הרגיל</p>
     </div>
   </div>
 </section>
 
-<!-- FINAL OFFER -->
-<section class="band dark" id="join">
-  <div class="wrap">
-    <h2>מוכנים שהלמידה תפסיק<br>להיות מאבק? 🎉</h2>
-    <div class="offercard">
-      <p class="oname">ללמוד כיצד ללמוד</p>
-      <ul class="clist">
-        <li class="yes">6 שלבים: סרטונים, הספר המלא בקריינות, מילון ו-12 תרגילים</li>
-        <li class="yes">לומדים ביחד, הורה וילד</li>
-        <li class="yes">גישה בטלפון או במחשב, בקצב שלכם</li>
-      </ul>
-      <div class="oprice2">
-        <p class="ototal">מחיר התוכנית: <s class="was">1,450 ש"ח</s> <b>785 ש"ח</b></p>
-        <p class="onote">או עד 10 תשלומים</p>
-        <p class="onote">⚡ נרשמים, והגישה אצלכם במייל!</p>
-      </div>
-      <p class="step">תשלום מאובטח באשראי או בביט</p>
-      <div class="ctabox"><a class="cta" href="#join">אבירם, אני רוצה שהילד שלי ידע ללמוד! 🚀<small>785 ש"ח, או עד 10 תשלומים</small></a></div>
+<!-- PAIN STORY -->
+<section class="band">
+  <div class="wrap story">
+    <h2>אמא, אבא, זה קורה כמעט לכולנו...</h2>
+    <p>אנחנו חוזרים מהעבודה ומגלים שיש לילד שיעורים או מבחן שצריך להתכונן אליו. אבל הוא כמובן מעדיף לשבת על "פורטנייט" או משחק מחשב אחר, לראות טלוויזה או להיות דבוק למסך אחר. ומה אז?</p>
+    <p class="beat">"המלחמה" מתחילה!</p>
+    <p>אחרי שביררנו במה יש שיעורים, הקרב הראשון הוא לגרום לו לשבת איתנו. בדרך כלל הוא אומר שאין לו כח ללמוד (כאילו שלנו יש אחרי יום עבודה).</p>
+    <p>בסוף, אחרי כמה בקשות, שאגות, שוחד או איומים - אנחנו מצליחים איכשהו להושיב אותו אבל אז...</p>
+    <p class="beat">הקרב השני מתחיל!</p>
+    <p>הוא משתעמם, נמרח על השולחן, נזכר שהוא צריך לשירותים, צמא או רעב. בקיצור כל דבר שיעזור לו לברוח מהלימודים (ומאיתנו)</p>
+    <p class="beat">בהתחלה עוד יש לנו סבלנות...</p>
+    <p>אנחנו "אוספים" אותו ומחזירים אותו לעניינים אבל לפעמים זה נמרח ולוקח שעות כי הוא מאבד את הריכוז או שוכח.</p>
+    <p class="beat">זה מתסכל גם אותו וגם אותנו.</p>
+    <p>בסוף אנחנו "מאבדים את זה" ונשברים.</p>
+    <p>מתחילים להתווכח, מתאכזבים, מרימים את הקול וחושבים לעצמינו:</p>
+    <p class="bigquote">"לא רוצים יותר להיות המורים שלו"</p>
+    <p>רוצים להישאר רק ההורים שלו. והאמת...בצדק!<br>למה להרוס את היחסים בשביל שיעורי בית?<br>אבל אז אנחנו חושבים:</p>
+    <p class="beat">מה יהיה אם הוא יכשל במבחנים והדימוי העצמי שלו יפגע?</p>
+    <p>הוא יתחיל להרגיש חלש או בעייתי ואנחנו בטח לא רוצים שזה יקרה.<br>אז מה עושים?</p>
+    <p class="beat">לוקחים עזרה חיצונית שעולה הרבה כסף</p>
+    <p>אנחנו מוכנים להוציא מאות ואלפי שקלים כל חודש.<br>רק בשביל שהמורה הפרטית תעשה איתו שיעורים - לנו נשבר!</p>
+    <div class="pill">
+      <p class="lead">מוכר? אם גם אצלכם זה המצב חשוב שתדעו -</p>
+      <p class="bigquote" style="margin:6px 0 14px">אתם ממש לא לבד!</p>
+      <p>הרבה מאוד הורים נתקלים בבעיה הזו<br><b>וממש לא באשמתם</b><br>ובתכל'ס גם הילד לא אשם!</p>
+      <p>הוא סובל בלימודים, קשה לו<br>וזה מוריד לו את החשק ללמוד.<br>אבל זה לא בגלל שהוא "עצלן" או משהו כזה...</p>
+      <p><b>יש סיבה אחרת.</b><br>וזו הסיבה שבגללה הילד שלך סובל בלימודים.<br>אז בואו נכיר אותה!</p>
     </div>
+  </div>
+</section>
+
+<!-- DISCOVERIES -->
+<section class="band mist">
+  <div class="wrap">
+    <h2>למה הילד שלך סובל מהלימודים?</h2>
+    <p class="center lead gold" style="margin-bottom:30px"><b>פריצת דרך חדשה בתחום ההוראה והלימוד</b></p>
+
+    <div class="disc">
+      <span class="tag">תגלית ראשונה</span>
+      <h3>קיימים 3 מחסומים בלבד שיכולים לגרום לכל אחד להפסיק להבין את החומר בזמן שהוא לומד!</h3>
+      <img src="img/14.png" alt="3 מחסומים" style="margin:16px auto;max-width:520px;width:100%">
+      <p class="center">המחסומים הללו גורמים לנו לא להבין את החומר אבל יש עוד...</p>
+    </div>
+
+    <div class="disc">
+      <span class="tag">תגלית שנייה</span>
+      <h3>כשאנחנו נתקלים במחסומי הלמידה הם יכולים לגרום לנו:</h3>
+      <div class="feel">
+        <figure><img src="img/15.png" alt=""><figcaption>לשכוח את החומר</figcaption></figure>
+        <figure><img src="img/16.png" alt=""><figcaption>להתעייף</figcaption></figure>
+        <figure><img src="img/17.png" alt=""><figcaption>לאבד את הקשב</figcaption></figure>
+        <figure><img src="img/18.png" alt=""><figcaption>להשתעמם</figcaption></figure>
+      </div>
+      <p><b>אבל לא רק...</b></p>
+      <p>למעשה ישנן <b class="hl">22 תחושות לא נעימות</b> שיכולות לקרות לילד שלך בזמן שהוא לומד.<br>וכמו שאמרנו, זה קורה כשהוא נתקל ב-3 מחסומי הלמידה ומפסיק להבין את החומר.</p>
+      <p>הנה עוד כמה דוגמאות לתחושות האלו:<br><b>כאבי ראש, בלבול, עצבנות, חוסר אנרגיה</b></p>
+      <p class="bridge" style="margin:18px 0">התחושות הללו הן מה שהופך את הלמידה לסבל!</p>
+      <p><b>ומה קורה כאשר הלימודים הופכים לסבל?</b><br>הילד מתחיל לפתח שנאה ללימודים וגם לשיעורי הבית.<br>הוא מתחיל להרגיש שהוא לא מסוגל.<br>הוא מפסיק להיות סקרן ומאבד את המוטיבציה ללמוד.</p>
+      <p>וזה הרגע שבו הוא שואל את עצמו:</p>
+      <p class="bigquote">"בשביל מה אני צריך את זה?!"</p>
+      <p class="center"><b>אבל זה לא הכול...</b></p>
+    </div>
+
+    <div class="disc">
+      <span class="tag">תגלית שלישית</span>
+      <p>עד עכשיו גילינו שישנם 3 מחסומים נסתרים שגורמים לילד שלנו להיעצר בלימודים.</p>
+      <p>גילנו גם שאותם מחסומים גורמים ל-22 תחושות לא נעימות ולסבל בלימודים.</p>
+      <p>אבל זה לא הכול, יש משהו נוסף מדהים שהתגלה:</p>
+      <h3 class="center">כל אחד מ-3 המחסומים גורם לנו לתחושות אחרות.</h3>
+      <div class="barriers">
+        <div class="barrier"><img src="img/19.png" alt=""><h4>מחסום 1</h4><p>גורם לילד להרגיש<br>שעמום, כאבי ראש ולהיות כפוף על השולחן ועוד תחושות בזמן שהוא לומד</p></div>
+        <div class="barrier"><img src="img/19.png" alt=""><h4>מחסום 2</h4><p>גורם לילד להרגיש<br>בלבול בזמן שהוא לומד</p></div>
+        <div class="barrier"><img src="img/19.png" alt=""><h4>מחסום 3</h4><p>גורם לילד להרגיש עייפות, חוסר קשב, חרדה או לחץ, וגם לשכוח את החומר בזמן שהוא לומד</p></div>
+      </div>
+      <p class="bridge">כלומר: כל מחסום גורם לילד שלנו לסבול בצורה אחרת!</p>
+    </div>
+
+    <h3 class="center" style="margin-top:34px">אז מה קורה כשהילד לא מכיר מחסומי הלמידה<br>ולא יודע לטפל בהם? זה הולך ככה:</h3>
+    <ol class="flow">
+      <li><b>1.</b> הילד מתחיל ללמוד ונתקל באחד משלושת המחסומים הנסתרים ללמידה<br>(אבל לא יודע בכלל שהוא נתקל במחסום וממשיך ללמוד)</li>
+      <li><b>2.</b> בגלל המחסום הוא מפסיק להבין את החומר</li>
+      <li><b>3.</b> הוא מתחיל לסבול משעמום, עייפות, חוסר קשב או תחושות לא נעימות אחרות</li>
+      <li><b>4.</b> הוא מתחיל לחשוב לעצמו שאולי יש לו בעיה בהבנה,<br>אולי הוא לא כל כך חכם או שיש לו הפרעת קשב.</li>
+    </ol>
+    <p class="outcome">התוצאה: הדימוי העצמי שלו נפגע והמוטיבציה ללמידה יורדת</p>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="band">
+  <div class="wrap">
+    <h2>אז מה הפתרון?</h2>
+    <p class="center lead"><b>ללמוד מהם שלושת מחסומי הלמידה<br>וללמד את הילד איך ללמוד</b></p>
+    <div class="cols2">
+      <div class="col bad">
+        <ol>
+          <li>בבית ספר מלמדים את הילד רק את החומר.<br>כלומר מראים לו מה צריך ללמוד אבל לא איך ללמוד</li>
+          <li>כדי לעזור לילד לשרוד אנחנו לוקחים לו באופן קבוע מורה פרטית, הוראה מתקנת או יושבים איתו בעצמנו על ש"ב ומבחנים</li>
+          <li>חלק מאיתנו שולח את הילד לאבחון שמוביל להקלות כמו: תוספת זמן במבחן, שימוש במחשבון וכו'</li>
+          <li>כן, לפעמים זה עוזר. ככה הוא שורד ועובר איכשהו את המבחנים.</li>
+        </ol>
+        <p style="margin-top:12px"><b>אבל...<br>בצורה הזו הוא בחיים לא יהיה עצמאי בלימודים!</b></p>
+      </div>
+      <div class="col good">
+        <h3>פתרון טוב יותר</h3>
+        <p>פתרון מוצלח יותר הוא לצייד את הילד בכלים. הנה מה שצריך לעשות:</p>
+        <ol>
+          <li>להראות לו מהם שלושת מחסומי הלמידה הנסתרים שעוצרים אותו בלימודים</li>
+          <li>ללמד אותו איך ללמוד כדי שיצליח להבין כל דבר</li>
+          <li>לתרגל אותו כדי שידע ללמוד באופן עצמאי</li>
+        </ol>
+      </div>
+    </div>
+    <div class="resultbox" style="text-align:right">
+      <span class="t">התוצאה</span>
+      כאשר הילד שלך ידע איך ללמוד הוא:
+      <ol style="margin:10px 0 0;padding-right:24px;font-weight:600;font-size:19px">
+        <li>ידע לאתר בעצמו מה גורם לו לא להבין את החומר</li>
+        <li>יוכל לטפל בזה לבד (בלי עזרה)</li>
+        <li>אוצר המילים שלו יגדל והוא יבין טוב יותר את מה שהוא קורא</li>
+      </ol>
+    </div>
+    <h3 class="center" style="margin-top:34px">והנה הבונוס הגדול באמת...</h3>
+    <p class="center">האם היית מרגיש בטוח לנהוג בכביש בלי שהיית לומד איך לנהוג? ברור שלא...<br>ככה זה גם בלימודים. כשהילד שלך לא יודע איך ללמוד הוא חש חוסר ביטחון.</p>
+    <p class="center lead"><b>כאשר הוא ידע איך ללמוד הוא ירגיש ביטחון לגבי הלימודים.<br>ועם ההצלחות שיבואו יהיה לו גם יותר רצון ללמוד!</b></p>
+    <div class="pill">
+      <p class="lead">אלפי הורים, ילדים ונערים שעברו את התכנית<br>'ללמוד כיצד ללמוד' דיווחו על:</p>
+      <p><b>שיפור ברצון ללמוד ושיפור ניכר בתוצאות בבית ספר.</b><br>אבל יותר מהכול הם סיפרו שחווית הלמידה הפכה לנעימה<br>ומשמעותית יותר - גם לילד וגם להורה.</p>
+    </div>
+    <p class="center lead">אם חשוב לך שהילד שלך יהנה יותר ללמוד, ירצה יותר ללמוד ושידע ללמוד באופן עצמאי זה הזמן להתחיל! לחצו על הכפתור ועברו לדף ההרשמה</p>
+    <div class="ctabox"><a class="cta" href="#join">תנו לי גישה לתכנית במחיר המוזל ←</a></div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section class="band mist">
+  <div class="wrap">
+    <h2>מי מעביר לכם את הקורס?</h2>
+    <div class="people">
+      <div class="person"><img src="img/21.jpg" alt="אבירם היכל"><h3>אבירם היכל</h3><ul>
+        <li>איש חינוך שהכשיר ב-20 השנים האחרונות באופן אישי מאות מורים ואלפי הורים וילדים בנושאים של מיומנויות למידה, שיפור קשב והורות</li>
+        <li>מפתח שיטת 'גאון בחשבון' להוראה נכונה של חשבון והנדסה</li>
+        <li>בשנת 2001 ייסד את 'תבונה' - ארגון המסייע כל שנה למאות ילדים והורים לעבור תכניות להעצמה בתחום הלמידה, התקשורת הבין-אישית והאחריות</li></ul></div>
+      <div class="person"><img src="img/22.jpg" alt="אורלי גרובר"><h3>אורלי גרובר</h3><ul>
+        <li>אשת חינוך שעובדת עם הורים ומורים כבר מעל 30 שנה (עוד מהצבא, שם היתה מורה חיילת). עזרה עד היום למאות משפחות, הורים וילדים בנושאים של למידה נכונה, שיפור קשב, התנהגות והורות</li>
+        <li>מומחית לייעוץ אישי</li>
+        <li>בשנת 2001 ייסדה יחד עם אבירם את 'תבונה הוראה איכותית'. ארגון שבתחילת דרכו היה מרכז למידה וכיום הוא מכללה המסייעת מדי שנה לאלפי הורים וילדים בתכניות העצמה בתחום הלמידה, התקשורת הבין-אישית והאחריות.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT PEOPLE SAY -->
+<section class="band">
+  <div class="wrap">
+    <h2>מה אנשים מספרים על אבירם ואורלי?</h2>
+    <div class="endorse"><img src="img/23.png" alt="יוספה עדה"><div>
+      <p class="head">"קרה לי נס! ילד שלי מצליח בלי ריטלין והפסקתי לקבל שיחות לא נעימות מהמורה!"</p>
+      <p class="gold"><b>יוספה עדה, אמא לילד בכיתה ג' מספרת:</b></p>
+      <p>עברתי עם הבן שלי שנים של חיפושים. ואני לא אומרת סתם שנים!</p>
+      <p>התלונות על הבן שלי התחילו עוד כשהיה בגן.</p>
+      <p>הגננת אמרה לי שהילד לא יסתדר בבית הספר בלי ריטלין.<br>ודרשה שישאר עוד שנה בגן.</p>
+      <p>למרות כל ההמלצות, העמדה שלי היתה ונשארה:<br><b>ריטלין זה מוצא אחרון!</b></p>
+      <p>אחרי שהתחלנו את התכנית של אבירם והתוצאות לא איחרו להגיע. אני מתרגשת לומר אבל כל הטלפונים שקיבלתי בכיתה א' פסקו כמעט לחלוטין.<br>האמת שלא מזמן כן קיבלתי טלפון אחד. טלפון ממורה שהיתה מתקשרת אלי פעמיים בשבוע. וכשאני רואה את המספר שלה אני נלחצת. הפעם היא התקשרה לספר לי שהכול בסדר!</p>
+      <p>והיא התקשרה רק כי הוא שכח משהו בכיתה ואמרה שהוא מתנהג יפה. הטלפון הזה היה נס מבחינתי. ומאז יש ניסים נוספים.</p>
+      <p>הרצון של הילד ללמוד, לקרוא, להכין ש"ב (רק עם תזכורת קטנה),<br>פתקי נחת מהמחנכת, כוכב השבוע ועוד.</p>
+      <p><b>והכי חשוב הבן שלי לומד היום בכיתה ג' ומצליח וללא ריטלין.</b> יוספה</p>
+    </div></div>
+    <div class="endorse"><img src="img/24.jpg" alt="גיא בן צבי"><div>
+      <p class="head">"אני ממליץ לכל הורה שמתלבט רגע לפני הריטלין (או רגע אחרי) לעבור את התכנית של אבירם"</p>
+      <p class="gold"><b>גיא בן צבי, מנכ"ל אומגה גליל</b></p>
+      <p>"בסוף ההדרכה ההורים יוצאים עם כלים פרקטיים.<br>עם הכלים האלו הם יכולים להביא למיצוי הפוטנציאל של הילד<br>(ללא שימוש בכימיקלים זרים).</p>
+      <p>ראיתי הורים שמגיעים מבולבלים<br>והתכניות של אבירם עושות להם סדר!</p>
+      <p>אני ממליץ בכל ליבי לכל משפחה המתמודדת עם הדילמה,<br>רגע לפני הריטלין (וגם רגע אחרי) להשתתף בתכנית<br>ללמוד כיצד ללמוד של אבירם"</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="band mist">
+  <div class="wrap wide">
+    <h2>מה הורים ותלמידים מספרים על הלימודים אצלנו?</h2>
+    <div class="videos">
+      <div class="vid"><div class="fr"><iframe loading="lazy" src="https://www.youtube.com/embed/vxAPhzyxmeo" title="שושנה" allowfullscreen></iframe></div><p>"עברתי מהפך בלימודים. הגדירו אותי כילדה שצריכה ריטלין. היום אני מצליחה עם ציונים טובים ובלי כדורים" שושנה</p></div>
+      <div class="vid"><div class="fr"><iframe loading="lazy" src="https://www.youtube.com/embed/-s25y30DcKQ" title="שרון" allowfullscreen></iframe></div><p>לבן שלי היו קשיים בהבנת הנקרא. היום הוא מקבל ציונים גבוהים של 90 ומעלה. שרון</p></div>
+      <div class="vid"><div class="fr"><iframe loading="lazy" src="https://www.youtube.com/embed/MmCWXjZckvc" title="כיתה ט'" allowfullscreen></iframe></div><p>"הבת שלי בכיתה ט' ואחרי התכנית של ללמוד כיצד ללמוד המוטיבציה שלה ללמוד השתפרה מאוד!</p></div>
+      <div class="vid"><div class="fr"><iframe loading="lazy" src="https://www.youtube.com/embed/Acb_OT7qgcw" title="חווית למידה" allowfullscreen></iframe></div><p>"החוויה של הלמידה עם הבת שלי הפכה לחוויה נעימה. היום היא רוצה ללמוד איתי. היא פונה אלי שנלמד יחד!</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PARENTS -->
+<section class="band">
+  <div class="wrap">
+    <h2>מה מספרים הורים שעברו את התכנית?</h2>
+    <div class="pcard"><img src="img/25.png" alt="יעל תדהר בייקר"><div>
+      <div class="who">יעל תדהר בייקר</div><div class="role">אמא ומאמנת חינוכית</div>
+      <p>בעבר ניסיתי 3 פעמים לעשות תואר אבל בכל פעם כשהגעתי לקורס סטטיסטיקה חוויתי תופעות של חרדה, תסכול, שכולם הסתיימו בהפסקה של הלימודים.</p>
+      <p>כשלמדתי את התכנית 'ללמוד כיצד ללמוד' בגיל 34<br>הבנתי לראשונה מה חוויתי כל חיי בלימודים, ובעיקר כיצד לתקן זאת ולשפר מהותית את הישגי.</p>
+      <p><b>עברתי מחוויה של דחייה ללמידה,<br>למישהי שכמהה ללמוד.</b><br>וכל זה בזכות שיטת הלמידה שלמדתי בתכנית של 'ללמוד כיצד ללמוד'.</p>
+      <p>כיום אני מאמנת חינוכית ומעבירה את הבשורה בעצמי לתלמידים ברחבי הארץ!</p>
+      <p>אין ספק שללמוד כיצד ללמוד<br>היתה המתנה הטובה ביותר עבורי!</p>
+      <p>יעל</p>
+    </div></div>
+    <div class="pcard"><img src="img/26.png" alt="מור כץ"><div>
+      <div class="who">מור כץ</div><div class="role">אמא ל-4 ויזמית</div>
+      <p><b>הבן שלי בכיתה ד' כבר לא נעזר בי בזמן הלמידה.</b></p>
+      <p>בעבר הייתי צריכה להשקיע זמן רב בלשבת איתו על הלימודים.</p>
+      <p>אחרי שלמדתי בעצמי את התכנית של 'ללמוד כיצד ללמוד' הסברתי לו את העקרונות הכל כך פשוטים והעוצמתיים האלו.</p>
+      <p>והיום הוא מיישם!</p>
+      <p>הוא לומד בעצמו וקורא לי רק לעיתים נדירות.</p>
+      <p>והוא אפילו עוזר לשאר האחים שלו בלימודים.</p>
+      <p>בנוסף לכלים שקיבלתי עבורו, קיבלתי גם מתנה לעצמי.</p>
+      <p>אני יודעת היום איך ללמוד בעצמי בצורה טובה יותר ואני יודעת שהיום אני יכולה ללמוד כל תחום בלי להיעצר.</p>
+      <p>תודה גדולה,<br>מור</p>
+    </div></div>
+    <div class="pcard"><img src="img/27.png" alt="אורטל אש"><div>
+      <div class="who">אורטל אש</div><div class="role">אמא ומנהלת משאבי אנוש</div>
+      <p>יישמתי עם הילדים את מה שלמדתי על מחסומי הלמידה,</p>
+      <p><b>וזה עבד כמו קסם!</b></p>
+      <p>קיבלתי כלים שאפשר ליישם בעברית, בחשבון ובכל תחום בחיים.</p>
+      <p>אני דווקא אוהבת לשבת עם הילדים שלי על הלימודים ואוהבת ללמד אותם.</p>
+      <p>אבל עכשיו יש לי כלים נפלאים להפוך את הלמידה למאוד מובנת עבורם. זה חוסך לנו הרבה זמן ומאפשר לנו לעשות גם דברים אחרים.</p>
+      <p>בנוסף, זו הפעם הראשונה בחיי, שהצלחתי להבין דברים שלא הצלחתי להבין כשהייתי בעצמי תלמידה בבית ספר.</p>
+      <p>מחכה ללמוד מכם עוד.</p>
+      <p>אורטל</p>
+    </div></div>
+    <p class="bridge" style="margin-top:26px">אתם נמצאים במרחק של צעד אחד משידרוג גדול באיכות החיים של הילד ושלכם בכל מה שקשור ללימודים. מוכנים לעשות את הצעד?</p>
+    <div class="ctabox"><a class="cta" href="#join">תנו לי גישה לתכנית במחיר המוזל ←</a></div>
+  </div>
+</section>
+
+<!-- AVIRAM STORY -->
+<section class="band cream">
+  <div class="wrap">
+    <h2>איך נחשפתי לשיטה?</h2>
+    <p class="center lead" style="margin-bottom:30px">אבירם היכל, שמעביר את הקורס 'ללמוד כיצד ללמוד' ביחד עם אורלי גרובר מספר איך נחשף לשיטה:</p>
+    <div class="chap"><div>
+      <h3>לא הייתי תלמיד מצטיין...</h3>
+      <p>בחיים לא חשבתי שאהיה מורה או איש חינוך.</p>
+      <p>בבית ספר לא הייתי תלמיד מבריק. הייתי טוב במתמטיקה אבל זהו.</p>
+      <p>בכל מה שקשור למקצועות אחרים כמו אנגלית או עברית - הייתי רחוק מלככב.</p>
+      <p>אחרי הלימודים בתיכון התחלתי ללמוד במכללה למנהל. למדתי מנהל עסקים. חלמתי להיות מנהל עסקים מצליח. מהר מאוד הבנתי שאין ממש קשר בין השם של המקצוע (מנהל עסקים) למה שלומדים בפועל.</p>
+      <p>למדנו סטטיסטיקה, כלכלה, מתמטיקה, מחשבים אבל בטח לא לנהל עסקים.</p>
+      <p>גם שם הייתי איך לומר: בינוני מינוס. ציונים של 60,70 - עושה הכול בשביל לעבור את המבחנים (לפעמים במועד הראשון ולרוב במועד השני).</p>
+    </div><img src="img/28.png" alt="המכללה למינהל"></div>
+    <div class="chap noimg"><div>
+      <h3>סובל בעבודה</h3>
+      <p>במקביל ללימודים התחלתי לעבוד בשוק ההון.</p>
+      <p>במסגרת העבודה שלי הייתי צריך ללמוד המון. כל היום קראתי וניתחתי דוחות כספיים של חברות.</p>
+      <p>יש כאלו שאוהבים את זה, בשבילי זה היה שעמום היסטרי, יותר נכון סיוט!</p>
+      <p>בזמן שקראתי הייתי מתעייף, "מרחף" וכמעט נרדם.</p>
+      <p>מחכה שהשעות יעברו כדי לברוח מהמשרד.</p>
+      <p>בקיצור, בחור צעיר בן 22 שלא נהנה ממה שהוא עושה. הרגשתי שלעשות משהו שאני לא אוהב, עושה אותי חולה!</p>
+    </div></div>
+    <div class="chap noimg"><div>
+      <h3>הנס (קפה) ששינה לי את החיים</h3>
+      <p>אבל אז קרה הנס שלי. דוד שלי שגר בארצות הברית הגיע לביקור בישראל. הוא ירד מהארץ עם המשפחה 13 שנים לפני, כשאני הייתי בן 9.</p>
+      <p>לא ממש הכרתי אותו וכשהוא הגיע לביקור ישבנו על כוס קפה. סיפרתי לו על ה"תענוג" הגדול שלי בעבודה ובלימודים.</p>
+      <p>ואז הוא אמר לי משפט אחד (ששינה לי את המסלול בחיים):</p>
+      <p class="bigquote">"אתה לא יודע איך ללמוד".</p>
+      <p>בהתחלה לא הבנתי אז הוא הסביר:</p>
+      <p>"אתה כל היום לומד. גם בלימודים שלך וגם בעבודה. ולפי זה שאתה משתעמם, מתעייף, לא רוצה להמשיך וכו', סימן שאתה נתקל בשלושת מחסומי הלמידה שגורמים לך לא להבין את החומר.</p>
+      <p>בקיצור אתה לא יודע איך ללמוד. כשתדע איך ללמוד תרגיש אחרת בעבודה ובלימודים. תוכל להנות ממה שאתה לומד ולהצליח.</p>
+      <p>בדרך כלל הייתי עובר הלאה אבל הוא התעקש - "בוא איתי לאמריקה ותלמד איך ללמוד". זוכרים שרציתי רק לברוח...?</p>
+    </div></div>
+    <div class="chap"><div>
+      <h3>הנסיעה לקמפוס של הארגון ללמידה יישומית</h3>
+      <p>אז חודש אחרי הייתי בארצות הברית. בתוך הקמפוס המיוחד של הארגון ללמידה יישומית. במקום לומדים את השיטה שרים ממדינות שונות, מורים ואנשי חינוך מכל העולם.</p>
+      <p>שם נחשפתי לשיטה המיוחדת: שמלמדת ללמוד כיצד ללמוד. השיטה הזאת נקראת טכנולוגיית הלמידה והיא פותחה על ידי הסופר והמחנך ל. רון האברד.</p>
+      <p>תוך כדי הקורס שעשיתי ביחד עם אנשי חינוך מכל העולם, למדתי כיצד ללמוד, למדתי על כל המחסומים שעצרו אותי בלימודים.</p>
+      <p>אני זוכר את הרגע שבו תפסתי את הראש ואמרתי לעצמי: "וואו. זה גאוני. וזה כל כך פשוט. איך לא מלמדים את זה בבית הספר?"</p>
+    </div><div><img src="img/29.jpg" alt="הקמפוס" style="margin-bottom:14px"><img src="img/30.png" alt="הספר ללמוד כיצד ללמוד"></div></div>
+    <div class="chap"><div>
+      <h3>עוזב את הכול ומתנדב בבית ספר</h3>
+      <p>אחרי כמה חודשים חזרתי לארץ להמשיך בלימודים ובעבודה.</p>
+      <p>הפעם הייתי עם הכלים החדשים וגיליתי שדוד שלי צדק: נהיה לי קל ללמוד!</p>
+      <p><b>הממוצע של המבחנים שלי בשנה האחרונה במכללה למנהל היה 96.</b> כנראה הכי גבוה בקמפוס.</p>
+      <p>גם בעבודה התחלתי להבין כל דבר שאני קורא. התחלתי להנות מקריאה, התחלתי להרגיש שאני לא מתעייף, לא מאבד את הקשב ובקיצור יודע איך ללמוד!</p>
+      <p>אחרי חודשיים נוספים בעבודה החלטתי שאני חייב להעביר את זה הלאה!</p>
+      <p><b>עזבתי הכול והתחלתי ללמד את השיטה!</b></p>
+      <p>בהתחלה התנדבתי בבית ספר ולימדתי קבוצות של תלמידים בכיתות ח' שמתקשים במתמטיקה.</p>
+      <p>ילדים שלא רצו ללמוד, ילדים שלא ממש "ספרו" אותי, אבל כשהתחלתי להשתמש בכלים של 'ללמוד כיצד ללמוד' הם הקשיבו לי.</p>
+    </div><img src="img/31.png" alt="אבירם מלמד"></div>
+    <div class="chap"><div>
+      <h3>מפיץ את הבשורה</h3>
+      <p>התלמידים שלי התקדמו והמורים התלהבו. לכן שלחו אלי מלא תלמידים לשיעורים פרטיים.</p>
+      <p>התחלתי ללמד בבית ילדים עם ADD, ADHD, ילדים עם לקויות למידה, ילדים עם בעיות בחשבון, בעברית ובכלל. יישמתי את הכלים וזה עבד כמעט עם כולם!</p>
+      <p>תלמידים שלא האמינו בעצמם (ושאף אחד כבר לא האמין בהם) התחילו פתאום לקבל ציונים גבוהים. לעלות ל-4 ו-5 יחידות במתמטיקה ולהפציץ!</p>
+      <p>זה הרגע שבו התחלתי להפיץ את הידע הזה גם להורים ולמורים.</p>
+      <p>הקמתי מרכז למידה בשם 'תבונה' ביחד עם אורלי, מאמנת מעולה שעבדה בשיטה. וכיום אנחנו עובדים יחד ומעצימים ילדים, נערים, הורים, מורים ואנשי חינוך בשיטות וכלים שונים בתחום האימון. למידה נכונה, תקשורת בין-אישית, אחריות ועוד.</p>
+    </div><img src="img/32.jpg" alt="אבירם בהרצאה"></div>
+    <div class="chap noimg"><div>
+      <h3>ועכשיו גם אתה יכול</h3>
+      <p>עד היום העברנו את הקורס רק בצורה פיזית.</p>
+      <p>הורים, מורים וילדים היו מגיעים אלינו למרכז הלמידה ולומדים את התכנית.</p>
+      <p>ועכשיו, בזמן "חופשת" הקורונה צילמנו, הכנו, ערכנו ופתחנו את התכנית האינטרנטית שבה אנו מלמדים את השיטה של 'ללמוד כיצד ללמוד'.</p>
+      <p>אז אם גם אתה רוצה ללמד את הילד שלך איך ללמוד,</p>
+      <p>ולהפוך את הלימודים שלו לקלים יותר, מעניינים יותר ומהנים יותר.</p>
+      <p><b>עכשיו זה אפשרי! אצלך בבית ובמחיר מוזל במיוחד (לעת עתה).</b></p>
+      <p>אורלי ואני מחכים לך בצד השני עם התכנית שהכנו עבורך!</p>
+      <p>שיהיה לנו בהצלחה,<br><b>אבירם היכל</b></p>
+    </div></div>
+    <h3 class="center" style="margin-top:36px">ככה זה היה נראה לפני הקורונה</h3>
+    <div class="gallery">
+      <figure><img src="img/33.png" alt=""><figcaption>אבירם מכשיר הורים ומורים על שיפור קשב ואיך ללמד נכון ובכיף</figcaption></figure>
+      <figure><img src="img/34.png" alt=""><figcaption>אבירם בסדנה להורים ומורים - איך להפוך את הילד לאלוף בחשבון</figcaption></figure>
+      <figure><img src="img/35.jpg" alt=""><figcaption>אבירם בכנס בבית ציוני אמריקה לומדים איך ללמוד וללמד</figcaption></figure>
+      <figure><img src="img/36.jpg" alt=""><figcaption>אבירם מכשיר הורים איך מלמדים בכיף ומשפרים קשב וריכוז</figcaption></figure>
+      <figure><img src="img/37.png" alt=""><figcaption>אבירם כשעוד היו לו שערות, בתחילת הדרך כשהתחיל ללמד.<br>וכמובן שאי אפשר לפספס את החולצה :-)</figcaption></figure>
+    </div>
+    <p class="bridge" style="margin-top:28px">ועכשיו הכול בתכנית אינטרנטית אצלך במחשב עם גישה<br>לכל החיים ואפשרות ללמד את כל הילדים בבית!</p>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="band dark">
+  <div class="wrap">
+    <h2>מה מכילה התכנית?</h2>
+    <ul class="inc">
+      <li>גישה למערכת הקורס שבה 12 סרטוני הדרכה והדגמה שמלמדים את ההורה והילד ללמוד איך ללמוד וללמד</li>
+      <li>הצ'קליסט - רשימת כל הצעדים שצריך לעשות בתכנית. משימות, תרגילים וחידונים שעוזרים לילדים להפנים את החומר בצורה מלאה</li>
+      <li>בנוסף לקורס הדיגיטלי, מקבלים גם ספר לימוד עם סיכום התכנים. את הספר מקבלים עם שליח עד הבית</li>
+      <li class="b">בונוס 1: וובינר שאלות ותשובות עם אבירם ואורלי שיענו לך על כל שאלה בנוגע לחומר שנלמד בתכנית</li>
+      <li class="b">בונוס 2: מנוי לשנה לתכנית 'פשוט להבין' שתעזור לילד שלך להרחיב את אוצר המילים ולהבין את הנקרא</li>
+      <li class="b">בונוס 3: הדרכה של 90 דקות איך לשפר את הקשב והריכוז בצורה טבעית (וללא כימיקלים)</li>
+      <li class="b">בונוס 4: מדריך של אבירם היכל. 10 כלים שיעזרו לך להוביל את הילד להצלחה בחשבון והנדסה</li>
+      <li class="b">בונוס 5: איך לשלב משחקים במהלך הלימוד כדי להשיג יותר שיתוף פעולה מהילד</li>
+    </ul>
+    <div class="offer">
+      <p class="lead">אתם נמצאים במרחק של צעד אחד משיפור גדול במצב של הילד שלכם בלימודים! עם התכנית הזו תדעו איך לקדם אותו באמת ותעזרו לו להפוך לתלמיד עצמאי, מצליח ובטוח בעצמו בלימודים.</p>
+      <h3>מוכנים לעשות את הצעד?</h3>
+      <p class="pricebig">ההשקעה שלך בתכנית היא <span class="now">785 ש"ח בלבד</span> במקום <s>1450 ש"ח</s></p>
+      <p>+ חבילת בונוסים שתיתן לך פתרון לכל קושי שיש לך עם הילד בלימודים.</p>
+      <p>זה הזמן הכי חשוב לעזור לילד שלך להתקדם, להשלים פערים ולהרגיש ביטחון בכיתה -</p>
+      <p><b>וללמד אותו פעם אחת ולתמיד איך ללמוד בהצלחה</b><br>וכל זה במחיר מוזל מיוחד לתקופת ההשקה</p>
+      <div class="ctabox"><a class="cta" href="#join">תנו לי גישה לתכנית במחיר המוזל ←</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="band">
+  <div class="wrap">
+    <div class="guar">
+      <img src="img/38.png" alt="100% אחריות מלאה">
+      <div>
+        <h2 style="text-align:right">אחריות מלאה!</h2>
+        <p><b>בנינו לכם תכנית מעולה!</b><br>זה לקח לנו הרבה זמן של הכנות צילומים, עריכות ועוד.</p>
+        <p>התוכן בתכנית הזו הוא מאוד מעשי, קל לשימוש ומביא תוצאות מעולות.<br>כשמשתמשים בו כמו שצריך הוא מביא לשיפור מהיר בלימודים ובציונים!</p>
+        <p>אבל חשוב לנו לדעת שלקחנו תשלום רק ממי שקיבל ערך מהתכנית.</p>
+        <p class="lead"><b>לכן אנחנו נותנים לכם אחריות של <span class="hl">100% החזר כספי מובטח!</span></b></p>
+      </div>
+    </div>
+    <h3 style="margin-top:26px">מה זה אומר?</h3>
+    <p>זה אומר שיש לכם <b>10 ימים</b> ללמוד את התכנית, לעבוד עם הילד ו...</p>
+    <p>במידה ואינכם מרוצים מהתכנים או שאתם מרגישים שהם לא נותנים לכם פתרון,<br>אתם פשוט שולחים לנו מייל ומקבלים החזר כספי מלא על התכנית.</p>
+    <p><b>בלי אותיות קטנות ובלי שטויות.</b></p>
+    <p>אנחנו מוכנים להתחייב על זה כי אנחנו יודעים שאם תעשו את התכנית כמו שצריך,<br>יהיה לילד שלכם שיפור גדול בלימודים שיבוא לידי ביטוי גם בביטחון העצמי שלו<br>וגם בתוצאות בתעודה.</p>
+    <p class="bridge" style="margin-top:20px">זה הזמן לצאת לדרך:</p>
+    <div class="ctabox"><a class="cta" href="#join">תנו לי גישה לתכנית במחיר המוזל ←</a></div>
   </div>
 </section>
 
 <!-- FAQ -->
 <section class="band mist">
   <div class="wrap">
-    <h2>שאלות ותשובות</h2>
-    <div class="faq">
-      <details open><summary>לאיזה גיל זה מתאים?</summary><p>לילדים מכיתה ב' ומעלה, יחד עם ההורה. גם הורים שלומדים בעצמם (קורס, תואר, עבודה) מקבלים מזה המון.</p></details>
-      <details><summary>הילד שלי לא אוהב לקרוא. זה יעבוד?</summary><p>כן. הספר מוקרא בקול על המסך, ויש סרטונים קצרים והדגמות. לא צריך לשבת מול טקסט ארוך.</p></details>
-      <details><summary>כמה זמן זה לוקח?</summary><p>כל שלב לוקח בערך חצי שעה. עושים שלב אחד, משתמשים בכלי בשיעורי הבית, ורק אז ממשיכים. בלי לחץ.</p></details>
-      <details><summary>במה זה שונה ממורה פרטי?</summary><p>מורה פרטי עוזר במקצוע אחד. כאן הילד לומד <b>איך ללמוד</b>, וזה עובד בכל מקצוע: חשבון, שפה, אנגלית ומדעים.</p></details>
-    </div>
-    <p class="lead2">שאלה נוספת? כותבים לנו למייל שירות הלקוחות<br><span class="nw" dir="ltr">service@a-h.co.il</span><br>ואנחנו עונים בכיף 💙</p>
+    <h2>ללמוד כיצד ללמוד - שאלות ותשובות</h2>
+    <details><summary>אם הילד שלי בכיתה א' האם הוא מסוגל לעבור את התכנית?</summary><p>כן! את התכנית לומדים בשני שלבים. השלב הראשון הוא להורה בלבד. המטרה שלנו היא ללמד אותך איך לשבת עם הילד בכל נושא בלימודים. וגם איך לעבוד עם הילד על החלק השני בתכנית. בתכנית נלמד איך לעבור את התכנית גם עם ילד שיודע לקרוא, וגם עם ילד שעדיין לא קורא.</p></details>
+    <details><summary>האם ילדים בתיכון יכולים לעבור את התכנית לבד?</summary><p>אנו ממליצים בכל מקרה שגם ההורה וגם הילד ילמדו את התכנית. בכל גיל.</p></details>
+    <details><summary>האם התכנית יכולה לעזור גם לילדים בחטיבת הביניים או בתיכון?</summary><p>כן. הכלים שנלמד בתכנית מתאימים לתלמיד בכל גיל.<br>תלמיד שיודע איך ללמוד יכול ללמוד כל נושא בהצלחה.<br>בתחילת התכנית אנחנו מסבירים לתלמידים המבוגרים יותר שהתכנית מותאמת גם לתלמידים בכיתות הנמוכות. לכן הצגת החומר היא פשוטה מאוד כדי שכל אחד יוכל להבין אותה. אבל השיטה של איך ללמוד מתאימה לכולם.</p></details>
+    <details><summary>כמה זמן ייקח לי ולילדי ללמוד את התכנית?</summary><p>זה תלוי בכם! ככל שתשקיעו יותר זמן בתכנית כך תסיימו אותה מהר יותר. בממוצע, תלמידים מסיימים אותה בתוך שבועיים עד שלושה שבועות.</p></details>
+    <details><summary>לכמה זמן יש לי גישה לתכנית?</summary><p>התכנים של התכנית יהיו זמינים עבורך ללא הגבלת זמן. כך תוכלו תמיד להתרענן בחומר ואולי גם ללמד בעתיד את הילדים שעדיין לא בבית ספר :-)</p></details>
+    <details><summary>האם התכנית מתאימה גם למורים?</summary><p>בהחלט! הידע בתכנית מהווה פריצת דרך בתחום ההוראה והלמידה.<br>הוא מפתיע מאוד גם אנשי חינוך ותיקים שמלמדים מעל 20 שנה. מורים שמיישמים את השיטה בכיתות שלהם מדווחים על ירידה חדה בבעיות המשמעת, עלייה במוטיבציה של התלמידים בכיתה ושיפור של בין 15% ל-30% בממוצע הציונים הכיתתי.</p></details>
+    <details><summary>לילד שלי מאובחן עם לקות למידה או הפרעת קשב - האם התכנית מתאימה לו?</summary><p>כן. תלמידים עם קשיים של 'קשב וריכוז' או 'לקויות למידה' נתקלים כל הזמן במחסומי הלמידה.<br>מחסומי הלמידה גורמים להם להיכשל בלימודים, להפסיק להאמין שהם מסוגלים (ולהרים ידיים).<br>הידע שבתכנית 'ללמוד כיצד ללמוד' עוזר לתלמידים שמתקשים להבין מה באמת הקשיים. ועוד יותר חשוב - איך להתגבר עליהם. אחרי שהם לומדים איך ללמוד הם מתחילים להשתפר ועם השיפור יש גם עליה בביטחון העצמי ובאמונה שהם מסוגלים. זו גם הסיבה שהמוטיבציה שלהם ללמוד חוזרת.</p></details>
+    <details><summary>קשה לי לשבת עם הילד שלי ואני רוצה עזרה חיצונית. האם התכנית מתאימה לי?</summary><p>כמו כל דבר בחיים, כאשר לומדים איך לעשות אותו - הוא הופך להיות קל יותר. לדוגמה, אם מישהו לא יודע איך לנהוג הוא יסתייע בנהג אחר (מונית, אוטובוס, בן משפחה). אבל כאשר אנו לומדים ויודעים לנהוג אנחנו מעדיפים, בדרך כלל, לעשות את זה בעצמנו! הסיבה היחידה שקשה לנו לשבת עם הילד על הלימודים היא שחסר לנו את הידע איך לעשות את זה. ואת זה בדיוק אנחנו מלמדים בתכנית ללמוד כיצד ללמוד.</p><p>זו הסיבה שבנינו את התכנית בשני חלקים. קודם כל ההורה לומד איך לשבת עם הילד וללמד אותו בכיף, ביעילות ובסבלנות. ורק לאחר שההורה יודע איך לעבוד נכון עם הילד, עוברים לחלק השני ומלמדים גם את הילד את השיטות והכלים. בדרך הזו יש גם יותר שיתוף פעולה מצד הילד והוא גם הופך בהדרגה ליותר ויותר עצמאי.</p></details>
+    <details><summary>מה עלי לומר לילד שלי כדי לגרום לו לעשות את התכנית ביחד איתי?</summary><p>כשתסיים את החלק הראשון של התכנית, תדע בדיוק מה לעשות כדי לגרום לילד לבוא ללמוד איתך.</p></details>
+    <details><summary>מה אם הילד שלי לא ירצה לעשות את התכנית?</summary><p>מניסיון, גם אם רק ההורים עוברים את התכנית הם יודעים לעזור לילד שלהם ללמוד בצורה הרבה יותר טובה.<br>בנוסף, אם הילד שלך התחיל את התכנית ביחד איתך, ולא רוצה להמשיך - סימן שהוא נתקל במחסום למידה. וזה בדיוק מה שתלמדו לטפל בו בתכנית.</p></details>
+    <details><summary>אני לא טכני, האם אצליח לתפעל את התכנית?</summary><p>אין שום צורך בידע טכני.<br>התכנית בנויה מסרטונים שרצים אחד אחרי השני. כל מה שצריך זה מחשב וזוג רמקולים.<br>כל מי שיודע ללחוץ על סרטון ביוטיוב, מסוגל גם להפעיל את הסרטונים בתכנית.<br>אפילו סבא וסבתא יכולים לעשות את התכנית עם הנכד ממש בקלות.</p></details>
   </div>
 </section>
 
-</body></html>
+<!-- JOIN -->
+<section class="band dark" id="join">
+  <div class="wrap">
+    <h2>הבנתי הכול ואני רוצה להירשם לתכנית</h2>
+    <div class="join">
+      <h3>מה ההשקעה שלי?</h3>
+      <p>המחיר הרגיל של התכנית 'ללמוד כיצד ללמוד' אונליין הוא <s>1450 ש"ח</s>.<br>אך אלו ימים מיוחדים ולמרבה הצער הילדים לא לומדים כמו שצריך ונשארים מאחור</p>
+      <p>לכן החלטנו למכור את התכנית במחיר מוזל מיוחד,<br>כדי שכל הורה יוכל לקדם את הילד שלו ועכשיו!</p>
+      <p>ובנוסף נעניק לך חבילת בונוסים מקיפה שתשלים את כל התמונה<br>ותעזור לך לקדם את הילד גם בעברית, חשבון, קשב וריכוז ועוד.</p>
+      <p class="pricebig">וכל זה במחיר של <span class="now">785 ש"ח</span></p>
+      <p>ואפילו אפשר לחלק עד 12 תשלומים שווים של כ-65 ש"ח (ללא ריבית)</p>
+      <h3 style="margin-top:20px">כדי לזכות במחיר המיוחד ולקבל את חבילת הבונוסים צריך:</h3>
+      <ol>
+        <li>למלא את טופס ההרשמה למטה ולעבור לדף התשלום המאובטח</li>
+        <li>בדף התשלום יש למלא את הקופון BONUS100<br>(*הקופון מתבטל אוטומטית לאחר 100 רכישות במחיר המוזל המיוחד)</li>
+        <li>לבצע את התשלום ולקבל לתיבת המייל את פרטי הגישה לתכנית + עם כל חבילת הבונוסים</li>
+      </ol>
+      <p class="lead" style="margin-top:20px"><b>אבירם, זה נשמע מעולה! אני רוצה להירשם לתכנית ולדעת איך ללמד את הילד שלי ללמוד באופן עצמאי כדי שיצליח:</b></p>
+      <div class="ctabox"><a class="cta" id="paybtn" href="#join">רשמו אותי לקורס ללמוד כיצד ללמוד!</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- LAST Q -->
+<section class="band cream">
+  <div class="lastq wrap">
+    <h2>אבירם, רק עוד שאלה קטנה לפני, אם אתקל בקושי תעזור לי?</h2>
+    <p>האמת, שהתכנית בנויה בצורה כל כך ברורה ופשוטה שכמעט אף אחד לא נתקל בקושי. אבל...</p>
+    <p>יש כאלה שכן צריכים עוד עצה או טיפ תוך כדי עבודה ואני עונה ממש בשמחה על כל שאלה ועוזר בכיף<br>בדרך כלל במייל: <span dir="ltr">aviram@a-h.co.il | service@a-h.co.il</span> או בווטסאפ<br>(אין מה לרשום - שולח לך אותם מייד עם סיום ההרשמה)</p>
+    <p>וגם לא לשכוח שיש לנו וובינר חי של שאלות ותשובות שבו ניפגש...</p>
+    <p class="lead"><b>מחכה לך בתכנית</b></p>
+  </div>
+</section>
+
+<footer>
+  <img src="img/39.png" alt="אבירם היכל - העוצמה בחינוך">
+  <p>© 2026 כל הזכויות שמורות לאבירם היכל – העוצמה בחינוך.<br>תודה לספריית ל. רון האברד על הזכות להשתמש בתמונות מתוך עבודותיו והספר ללמוד כיצד ללמוד.</p>
+</footer>
+</body>
+</html>
