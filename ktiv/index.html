@@ -1632,7 +1632,7 @@ function go(f){var ok=false;f.onsubmit=function(e){e.preventDefault();if(ok)retu
  er.textContent='';ok=true;b.disabled=true;b.textContent='רגע, עוברים לתשלום...';
  try{(window.dataLayer=window.dataLayer||[]).push({event:'ktiv_lead'})}catch(x){}
  try{window.fbq&&fbq('track','Lead',{content_name:'ktiv'})}catch(x){}
- var done=false,fin=function(u){if(done)return;done=true;location.href=u||PAY};
+ var done=false,fin=function(u){if(done)return;done=true;u=u||PAY;location.href=u+(u.indexOf('?')<0?'?':'&')+'ExtCInvoiceTo='+encodeURIComponent(n)+'&ExtCUserEmail='+encodeURIComponent(m)+'&ExtMobilPhone='+encodeURIComponent(p)};
  setTimeout(function(){fin(PAY)},8000);
  fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({a:'ktivLead',name:n,email:m,phone:p,src:location.search.slice(1)+(f.mkt&&f.mkt.checked?'&mkt=1':'')})})
   .then(function(r){return r.json()}).then(function(r){fin(r&&r.ok&&r.pay?r.pay:PAY)}).catch(function(){fin(PAY)});
