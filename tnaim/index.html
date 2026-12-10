@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מועדון הדור הבא - תנאי שימוש וביטול</title>
+<meta name="claude:search" content="דף תנאי השימוש של מנוי חודשי למועדון הורים: מה מקבלים, כמה זה עולה, מתי מחייבים, איך מבטלים ומה קורה אחרי הביטול. דף קריאה פשוט בעברית מימין לשמאל, עם ציר זמן של חודש מנוי ותקציר בראש הדף. דומה לתקנון או למדיניות ביטול.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: חם, ברור, בגובה העיניים. הורה עסוק מבין הכל ברפרוף.
+   IDEA: דף מידע שמודבק על המקרר: תקציר גדול למעלה, ופירוט מסודר מתחת.
+   PICTURE: ציר זמן של חודש מנוי: הצטרפות, חיוב, ביטול, עד מתי פתוח.
+   COLOUR and TYPE: לבן, כחול עמוק לכותרות, תכלת רך לתקציר, כתום אחד להדגשה. Rubik.
+   LAYOUT: עמודה אחת רחבה, טקסט 18px, ריווח נדיב, תוכן עניינים בשורה אחת. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1724);--ink:light-dark(#1d2433,#e8edf5);--soft:light-dark(#5a6478,#a9b4c6);
+--deep:light-dark(#173a6e,#9cc0ff);--pale:light-dark(#eaf3ff,#16243a);--line:light-dark(#d9e2ee,#2a3a52);
+--acc:light-dark(#e2581b,#ff9a62);--ok:light-dark(#127a4a,#5fd39a);--card:light-dark(#f7f9fc,#141f30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(5vw,16px)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0 6px}
+.back{font:500 17px Rubik,sans-serif;color:var(--deep);background:var(--pale);border:1px solid var(--line);border-radius:12px;padding:10px 18px;min-height:44px;cursor:pointer;text-decoration:none}
+.back:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.brand{color:var(--soft);font-size:15px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.1;color:var(--deep);margin:18px 0 8px;text-wrap:balance}
+.upd{color:var(--soft);font-size:15px;margin:0 0 22px}
+.sum{background:var(--pale);border-radius:20px;padding:24px clamp(18px,3vw,32px);margin-bottom:26px}
+.sum h2{margin:0 0 10px;font-size:24px;color:var(--deep)}
+.sum ul{margin:0;padding:0;list-style:none}
+.sum li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:baseline}
+.sum li:last-child{border:0}
+.sum b{color:var(--deep)}
+.k{flex:none;width:28px;height:28px;border-radius:50%;background:var(--deep);color:var(--bg);font-size:15px;font-weight:700;display:grid;place-items:center;transform:translateY(5px)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
+.toc a{font-size:15px;color:var(--deep);border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none}
+.line{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px clamp(14px,3vw,28px);margin:0 0 34px}
+.line h3{margin:0 0 4px;font-size:20px;color:var(--deep)}
+.line p{margin:0 0 16px;color:var(--soft);font-size:16px}
+.tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;margin-top:10px}
+.tl:before{content:"";position:absolute;top:22px;right:10%;left:10%;height:4px;background:var(--line);border-radius:4px}
+.st{text-align:center;position:relative;padding:0 4px}
+.dot{width:48px;height:48px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;font-weight:800;font-size:15px;background:var(--bg);border:4px solid var(--deep);color:var(--deep);position:relative}
+.st.c .dot{border-color:var(--acc);color:var(--acc)}
+.st.o .dot{border-color:var(--ok);color:var(--ok)}
+.st.x .dot{border-style:dashed;border-color:var(--soft);color:var(--soft)}
+.st b{display:block;font-size:16px;line-height:1.3}
+.st span{display:block;font-size:14px;color:var(--soft);line-height:1.35;margin-top:3px}
+@media(max-width:600px){.tl{grid-template-columns:1fr;gap:14px}.tl:before{top:10px;bottom:10px;right:23px;left:auto;width:4px;height:auto}
+.st{display:grid;grid-template-columns:48px 1fr;gap:12px;text-align:start;align-items:center}.dot{margin:0}}
+section{padding:6px 0 18px;border-top:1px solid var(--line)}
+section h2{font-size:26px;line-height:1.25;color:var(--deep);margin:24px 0 10px}
+section p,section li{max-width:68ch}
+section ul,section ol{padding-inline-start:24px}
+section li{margin:6px 0}
+.note{border-inline-start:5px solid var(--acc);background:var(--card);border-radius:12px;padding:14px 18px;margin:14px 0}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.how b{display:block;color:var(--deep);font-size:18px;margin-bottom:4px}
+.how a{color:var(--deep);font-weight:500;overflow-wrap:anywhere}
+.nw{white-space:nowrap}
+footer{color:var(--soft);font-size:15px;padding:24px 0 48px;border-top:1px solid var(--line);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <button class="back" id="back" type="button">→ חזרה</button>
+    <span class="brand">אבירם היכל · העוצמה בחינוך</span>
+  </div>
+
+  <h1>מועדון הדור הבא:<br>תנאי השימוש והביטול</h1>
+  <p class="upd">עודכן ב-10.12.2026 · חשוב לקרוא פעם אחת, לוקח 3 דקות</p>
+
+  <div class="sum" id="short">
+    <h2>בקצרה</h2>
+    <ul>
+      <li><span class="k">1</span><span>המנוי עולה <b class="nw">97 ₪ לחודש</b>, בהוראת קבע בכרטיס האשראי. נרשמתם בהצעה מיוחדת? החודש הראשון שלכם היה במחיר ההצעה.</span></li>
+      <li><span class="k">2</span><span>החיוב יורד <b>כל חודש באותו תאריך שבו הצטרפתם</b>.</span></li>
+      <li><span class="k">3</span><span><b>בלי התחייבות.</b> אפשר לבטל בכל רגע, בהודעה אחת. החיובים נעצרים <b>תוך 72 שעות מהרגע שהודעתם</b>.</span></li>
+      <li><span class="k">4</span><span>אחרי ביטול <b>לא יורד יותר שום חיוב</b>, והגישה נשארת פתוחה עד סוף החודש שכבר שילמתם.</span></li>
+      <li><span class="k">5</span><span>משלמים על <b>הגישה לתכנים</b>, לא על הצפייה. חודש שחויב לא מוחזר, גם אם לא נכנסתם, כי כל התכנים היו פתוחים לכם כל החודש.</span></li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="תוכן הדף">
+    <a href="#what">מה מקבלים</a><a href="#enter">איך נכנסים</a><a href="#price">מחיר וחיובים</a><a href="#use">שימוש בתכנים</a><a href="#cancel">איך מבטלים</a><a href="#after">אחרי הביטול</a><a href="#refund">החזרים</a><a href="#card">כרטיס שלא עבר</a><a href="#fair">שימוש הוגן</a><a href="#contact">יצירת קשר</a>
+  </nav>
+
+  <div class="line" aria-label="דוגמה לחודש מנוי">
+    <h3>ככה זה עובד, בדוגמה</h3>
+    <p>מי שהצטרף ב-10 בחודש, ומבטל באמצע החודש השני:</p>
+    <div class="tl">
+      <div class="st"><div class="dot">10.1</div><div><b>הצטרפות</b><span>תשלום החודש הראשון (97 ₪ או מחיר ההצעה)</span></div></div>
+      <div class="st"><div class="dot">10.2</div><div><b>חיוב חודשי</b><span>97 ₪, באותו תאריך</span></div></div>
+      <div class="st c"><div class="dot">20.2</div><div><b>שולחים ביטול</b><span>החיובים נעצרים תוך 72 שעות</span></div></div>
+      <div class="st o"><div class="dot">9.3</div><div><b>עדיין פתוח</b><span>הגישה נשארת עד סוף החודש ששולם</span></div></div>
+      <div class="st x"><div class="dot">10.3</div><div><b>אין חיוב</b><span>המנוי הסתיים</span></div></div>
+    </div>
+  </div>
+
+  <section id="what">
+    <h2>מה מקבלים במועדון</h2>
+    <ul>
+      <li>הדרכות הורים: מסכים, שיתוף פעולה, בית רגוע, בוקר מוצלח ועוד.</li>
+      <li>תוכניות מדויקות ללימוד הבסיס בחשבון ובנושאים חשובים נוספים.</li>
+      <li>הדרכות לשיפור קשב וריכוז באופן טבעי.</li>
+      <li>הרצאה חודשית בלייב בזום.</li>
+      <li>מחולל האימונים האישי לילד/ה, למנויים פעילים.</li>
+      <li>קבוצת ווטסאפ אישית עם אבירם ואורית: שאלות, התייעצות ועזרה טכנית.</li>
+    </ul>
+    <p>התכנים מתעדכנים ומתווספים מדי פעם. המנוי הוא משפחתי: שני ההורים נכנסים עם אותו מנוי.</p>
+  </section>
+
+  <section id="enter">
+    <h2>איך נכנסים</h2>
+    <ul>
+      <li>מיד אחרי ההצטרפות פותחים לכם קבוצת ווטסאפ אישית עם אבירם ואורית.</li>
+      <li>בקבוצה, ובתיאור שלה, מחכה <b>הקישור האישי שלכם לכל התכנים</b>. בלי שם משתמש ובלי סיסמה.</li>
+      <li>למחולל האימונים נכנסים עם המייל שאיתו נרשמתם.</li>
+      <li>לומדים מהטלפון או מהמחשב, מתי שנוח לכם.</li>
+    </ul>
+    <p>לא מצליחים להיכנס? כתבו לנו בקבוצה האישית ונעזור עוד באותו יום (לא בשבת ובחג).</p>
+  </section>
+
+  <section id="price">
+    <h2>כמה זה עולה ומתי מחייבים</h2>
+    <ul>
+      <li>המחיר: <b class="nw">97 ₪ לחודש</b> בהוראת קבע.</li>
+      <li>החודש הראשון משולם ביום ההצטרפות: 97 ₪, או מחיר מוזל אם נרשמתם בהצעה מיוחדת.</li>
+      <li>מהחודש השני: 97 ₪ לחודש, לכולם.</li>
+      <li>החיוב יורד כל חודש <b>באותו תאריך שבו הצטרפתם</b>.</li>
+      <li>הוראת הקבע ממשיכה כל עוד לא ביקשתם לבטל.</li>
+    </ul>
+  </section>
+
+  <section id="use">
+    <h2>המנוי הוא על הגישה, לא על הצפייה</h2>
+    <p>מהרגע שהצטרפתם, כל התכנים פתוחים לכם, 24 שעות ביום, בכל חודש שבו המנוי פעיל.</p>
+    <p>החיוב החודשי הוא על <b>הזמינות של הכל</b>: ההדרכות, התוכניות, ההרצאה החודשית, המחולל והקבוצה האישית. לא על מספר הכניסות.</p>
+    <div class="note">לכן חודש שבו לא נכנסתם עדיין נחשב חודש מנוי. אנחנו לא בודקים כמה צפיתם ולא מחזירים לפי זה. רוצים להפסיק? מבטלים, וזה עוצר את החיובים הבאים.</div>
+    <p>לא יודעים מאיפה להתחיל, או שאין לכם זמן? כתבו לנו בקבוצה האישית. נבנה לכם יחד צעד ראשון של 10 דקות.</p>
+  </section>
+
+  <section id="cancel">
+    <h2>איך מבטלים</h2>
+    <p>אפשר לבטל בכל רגע, בכל אחת מהדרכים האלה:</p>
+    <div class="how">
+      <div><b>📝 טופס ביטול</b>הדרך המהירה ביותר:<br><a href="https://docs.google.com/forms/d/1gN3SVfoVxUxROZMpdGqvAI5HVzdpntmN_nHgTitHWUE/viewform">לטופס הביטול</a></div>
+      <div><b>💬 ווטסאפ</b>הודעה אחת בקבוצה האישית שלכם עם אבירם</div>
+    </div>
+    <p>מה לכתוב: שם מלא, הטלפון או המייל שאיתם נרשמתם, ו"אני רוצה לבטל את המנוי למועדון".</p>
+    <ul>
+      <li>הוראת הקבע נעצרת <b>תוך 72 שעות מהרגע שהודעתם</b>.</li>
+      <li>תקבלו מאיתנו הודעת אישור, עם התאריך שעד אליו הגישה פתוחה.</li>
+      <li>בלי שאלות מציקות ובלי שכנועים.</li>
+    </ul>
+    <div class="note">כדאי לבטל לפחות 3 ימים לפני תאריך החיוב הבא, כדי שהביטול ייכנס לתוקף לפניו.</div>
+  </section>
+
+  <section id="after">
+    <h2>מה קורה אחרי הביטול</h2>
+    <ul>
+      <li>לא יורד יותר שום חיוב.</li>
+      <li>הגישה לכל התכנים נשארת פתוחה <b>עד היום שלפני תאריך החיוב הבא</b>. החודש ששילמתם נשאר שלכם עד הסוף.</li>
+      <li>ביום שבו המנוי מסתיים נשלח לכם הודעת סיום, ובימים שאחריה תצאו מהקבוצות של המועדון.</li>
+      <li>רוצים לחזור? כתבו לנו, ונחזיר אתכם בשמחה.</li>
+    </ul>
+  </section>
+
+  <section id="refund">
+    <h2>החזרים</h2>
+    <ul>
+      <li><b>חודש שכבר חויב לא מוחזר</b>, גם אם לא נכנסתם בו, כי התכנים היו פתוחים לכם כל החודש.</li>
+      <li><b>חיוב שירד אחרי שביקשתם לבטל</b> (יותר מ-72 שעות אחרי שהודעתם) מוחזר במלואו.</li>
+    </ul>
+  </section>
+
+  <section id="card">
+    <h2>כרטיס שלא עבר</h2>
+    <p>אם החיוב החודשי לא עבר (כרטיס שהתחלף, פג תוקף או מסגרת מלאה), אורית תפנה אליכם בווטסאפ כדי לעדכן פרטים בשיחה קצרה. לא שולחים פרטי אשראי בווטסאפ.</p>
+    <p>לא רוצים להמשיך? זה הזמן להגיד לנו, ואנחנו מבטלים את הוראת הקבע.</p>
+  </section>
+
+  <section id="fair">
+    <h2>שימוש הוגן</h2>
+    <ul>
+      <li>הקישור האישי מיועד למשפחה שלכם בלבד. לא מעבירים אותו למשפחות אחרות.</li>
+      <li>כל התכנים (סרטונים, דפים, תוכניות והרצאות) שייכים לאבירם היכל - העוצמה בחינוך. אסור להעתיק, להקליט, להפיץ או למכור אותם.</li>
+      <li>בקבוצות ובהרצאות שומרים על שפה מכבדת.</li>
+      <li><b>אם הקישור הועבר הלאה, המנוי עלול להיחסם.</b></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>יצירת קשר</h2>
+    <p>כל שאלה, על התכנים, על החיובים או על הביטול: כתבו לנו בקבוצה האישית שלכם, ונענה שם.</p>
+    <p>אם התנאים ישתנו, נעדכן את הדף הזה ונודיע לכם בקבוצה האישית לפני שהשינוי נכנס לתוקף.</p>
+  </section>
+
+  <footer>מחכים לראות אתכם לומדים איתנו 💙<br>אבירם היכל · העוצמה בחינוך</footer>
+</div>
+<script>
+{
+  const b=document.getElementById('back');
+  b.addEventListener('click',()=>{
+    if(history.length>1){history.back();}
+    else{location.href='https://heichal.ravpage.co.il/AFTER-JUMPING-SEMINAR';}
+  });
+}
+</script>
+</body>
+</html>
