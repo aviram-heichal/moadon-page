@@ -63,6 +63,29 @@ section li{margin:6px 0}
 .how b{display:block;color:var(--deep);font-size:18px;margin-bottom:4px}
 .how a{color:var(--deep);font-weight:500;overflow-wrap:anywhere}
 .nw{white-space:nowrap}
+.hero{display:flex;align-items:center;gap:18px;margin:14px 0 6px;flex-wrap:wrap}
+.hero .av{width:112px;height:112px;border-radius:50%;object-fit:cover;border:4px solid var(--pale);box-shadow:0 6px 18px rgba(23,58,110,.18)}
+.hero .lg{width:96px;height:96px;border-radius:50%;background:#fff}
+.hero .sig{font-size:16px;color:var(--soft);line-height:1.4}.hero .sig b{display:block;color:var(--ink);font-size:19px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:16px 0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.step h3{margin:0;font-size:19px;color:var(--deep);line-height:1.35}.step h3 i{font-style:normal;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--deep);color:var(--bg);font-size:16px;margin-inline-end:8px}
+.step p{margin:0;font-size:16px;color:var(--soft)}
+.ph{width:100%;max-width:250px;margin:0 auto;border:8px solid #1c1f26;border-radius:26px;overflow:hidden;background:#fff;color:#111;font-size:13px;line-height:1.35;direction:rtl}
+.ph .bar{background:#075e54;color:#fff;padding:10px 10px;display:flex;align-items:center;gap:8px;font-weight:500}
+.ph .bar img{width:30px;height:30px;border-radius:50%;background:#fff}
+.ph .row{display:flex;align-items:center;gap:8px;padding:9px 10px;border-bottom:1px solid #eee;color:#555}
+.ph .row img{width:34px;height:34px;border-radius:50%;flex:none}
+.ph .row.hi{background:#fff4d6;color:#111;font-weight:500;outline:3px solid #f5a524;outline-offset:-3px}
+.ph .chat{background:#ece5dd;padding:10px;min-height:120px}
+.ph .bub{background:#fff;border-radius:8px;padding:7px 9px;margin-bottom:6px;max-width:90%}
+.ph .tap{position:relative}.ph .tap:after{content:"👆";position:absolute;left:8px;bottom:-14px;font-size:22px}
+.ph .hl{outline:3px solid #f5a524;outline-offset:2px;border-radius:6px}
+.ph .info{padding:12px;text-align:center}.ph .info img{width:64px;height:64px;border-radius:50%}
+.ph .desc{text-align:start;background:#f6f6f6;border-radius:10px;padding:9px;margin-top:8px}
+.ph .lnk{color:#1a73e8;text-decoration:underline;word-break:break-all}
+.ph .site{padding:10px}.ph .site .t{background:#173a6e;color:#fff;border-radius:8px;padding:8px;margin-bottom:8px;font-weight:500;text-align:center}
+.ph .site .c{border:1px solid #ddd;border-radius:8px;padding:8px;margin-bottom:6px}
 footer{color:var(--soft);font-size:15px;padding:24px 0 48px;border-top:1px solid var(--line);margin-top:10px}
 </style>
 </head>
@@ -73,8 +96,13 @@ footer{color:var(--soft);font-size:15px;padding:24px 0 48px;border-top:1px solid
     <span class="brand">אבירם היכל · העוצמה בחינוך</span>
   </div>
 
-  <h1>מועדון הדור הבא:<br>תנאי השימוש והביטול</h1>
-  <p class="upd">עודכן ב-10.12.2026 · חשוב לקרוא פעם אחת, לוקח 3 דקות</p>
+  <div class="hero">
+    <img class="av" src="aviram.jpg" alt="אבירם היכל">
+    <img class="lg" src="logo.png" alt="לוגו מועדון הדור הבא">
+    <div class="sig"><b>אבירם היכל</b>מועדון הדור הבא</div>
+  </div>
+  <h1>איזה כיף שהצטרפתם למועדון ההורים הכי פרקטי בישראל - הנה כל התנאים!</h1>
+  <p class="upd">עודכן ב-10.12.2026 · כאן גם איך נכנסים לתכנים, ומה התנאים. לוקח 3 דקות</p>
 
   <div class="sum" id="short">
     <h2>בקצרה</h2>
@@ -88,7 +116,7 @@ footer{color:var(--soft);font-size:15px;padding:24px 0 48px;border-top:1px solid
   </div>
 
   <nav class="toc" aria-label="תוכן הדף">
-    <a href="#what">מה מקבלים</a><a href="#enter">איך נכנסים</a><a href="#price">מחיר וחיובים</a><a href="#use">שימוש בתכנים</a><a href="#cancel">איך מבטלים</a><a href="#after">אחרי הביטול</a><a href="#refund">החזרים</a><a href="#card">כרטיס שלא עבר</a><a href="#fair">שימוש הוגן</a><a href="#contact">יצירת קשר</a>
+    <a href="#enter">איך נכנסים לתכנים</a><a href="#what">מה כולל המנוי</a><a href="#price">מחיר וחיובים</a><a href="#use">שימוש בתכנים</a><a href="#cancel">איך מבטלים</a><a href="#after">אחרי הביטול</a><a href="#refund">החזרים</a><a href="#card">כרטיס שלא עבר</a><a href="#fair">שימוש הוגן</a><a href="#contact">יצירת קשר</a>
   </nav>
 
   <div class="line" aria-label="דוגמה לחודש מנוי">
@@ -103,29 +131,66 @@ footer{color:var(--soft);font-size:15px;padding:24px 0 48px;border-top:1px solid
     </div>
   </div>
 
+  <section id="enter">
+    <h2>איך נכנסים לתכנים, צעד אחרי צעד</h2>
+    <p>כל מה שצריך נמצא בקבוצת הווטסאפ האישית שלכם עם אבירם.</p>
+    <div class="steps">
+      <div class="step">
+        <h3><i>1</i>פותחים את הקבוצה האישית</h3>
+        <div class="ph" aria-hidden="true">
+          <div class="bar">ווטסאפ</div>
+          <div class="row"><img src="logo.png" alt="">קבוצה אחרת</div>
+          <div class="row hi"><img src="logo.png" alt="">השם שלכם קבוצה אישית עם אבירם</div>
+          <div class="row"><img src="logo.png" alt="">מועדון הדור הבא -אבירם היכל</div>
+        </div>
+        <p>שם הקבוצה: <b>"השם שלכם" קבוצה אישית עם אבירם</b>, עם הלוגו של המועדון.</p>
+      </div>
+      <div class="step">
+        <h3><i>2</i>לוחצים על שם הקבוצה למעלה</h3>
+        <div class="ph" aria-hidden="true">
+          <div class="bar tap"><span class="hl" style="display:flex;align-items:center;gap:8px"><img src="logo.png" alt="">השם שלכם קבוצה אישית...</span></div>
+          <div class="chat"><div class="bub">היי, כאן אורית ואבירם! איזה כיף שהצטרפתם 🎉</div><div class="bub">והנה הקישור האישי שלכם לכל התכנים ⬇️</div></div>
+        </div>
+        <p>נפתח מסך "פרטי הקבוצה".</p>
+      </div>
+      <div class="step">
+        <h3><i>3</i>לוחצים על הקישור הכחול בתיאור</h3>
+        <div class="ph" aria-hidden="true">
+          <div class="info"><img src="logo.png" alt=""><div style="font-weight:500;margin-top:6px">השם שלכם קבוצה אישית עם אבירם</div>
+            <div class="desc">מועדון הדור הבא<br>🔑 הכניסה לכל התכנים (קישור אישי, בלי סיסמה):<br><span class="lnk hl">https://my.schooler.biz/s/47512...</span></div></div>
+        </div>
+        <p>הקישור נמצא בתיאור הקבוצה, וגם בהודעה בקבוצה עצמה.</p>
+      </div>
+      <div class="step">
+        <h3><i>4</i>נפתח אתר ההדרכות של המועדון</h3>
+        <div class="ph" aria-hidden="true">
+          <div class="site"><div class="t">מועדון הדור הבא</div><div class="c">▶ לרצות ללמוד</div><div class="c">▶ בוקר מוצלח</div><div class="c">▶ תוכניות בחשבון</div><div class="c">▶ ועוד הדרכות...</div></div>
+        </div>
+        <p>בלי שם משתמש ובלי סיסמה. מהטלפון או מהמחשב.</p>
+      </div>
+    </div>
+    <div class="note"><b>מאיפה מתחילים?</b> ההדרכה "לרצות ללמוד" (40 דקות), ולמחרת בבוקר "בוקר מוצלח".</div>
+    <ul>
+      <li><b>מחולל האימונים לילד/ה:</b> נכנסים עם המייל שאיתו נרשמתם. גם הקישור אליו נמצא בתיאור הקבוצה.</li>
+      <li><b>הרצאות הלייב:</b> ההודעות, התזכורות והקישור לזום מגיעים בקבוצה השקטה "מועדון הדור הבא -אבירם היכל".</li>
+      <li><b>שאלה או תקלה?</b> כותבים בקבוצה האישית, ונעזור עוד באותו יום (לא בשבת ובחג).</li>
+    </ul>
+  </section>
+
   <section id="what">
-    <h2>מה מקבלים במועדון</h2>
+    <h2>מה כולל המנוי</h2>
+    <p><b>המנוי כולל גישה להרצאות ולקורסים המוקלטים, וכן גישה להרצאות הלייב לחברי המועדון, שעליהן אנחנו מפרסמים מעת לעת.</b></p>
+    <p>בין התכנים המוקלטים:</p>
     <ul>
       <li>הדרכות הורים: מסכים, שיתוף פעולה, בית רגוע, בוקר מוצלח ועוד.</li>
       <li>תוכניות מדויקות ללימוד הבסיס בחשבון ובנושאים חשובים נוספים.</li>
       <li>הדרכות לשיפור קשב וריכוז באופן טבעי.</li>
-      <li>הרצאה חודשית בלייב בזום.</li>
-      <li>מחולל האימונים האישי לילד/ה, למנויים פעילים.</li>
-      <li>קבוצת ווטסאפ אישית עם אבירם ואורית: שאלות, התייעצות ועזרה טכנית.</li>
     </ul>
+    <p>ובנוסף: קבוצת ווטסאפ אישית עם אבירם ואורית, לשאלות, התייעצות ועזרה טכנית.</p>
     <p>התכנים מתעדכנים ומתווספים מדי פעם. המנוי הוא משפחתי: שני ההורים נכנסים עם אותו מנוי.</p>
   </section>
 
-  <section id="enter">
-    <h2>איך נכנסים</h2>
-    <ul>
-      <li>מיד אחרי ההצטרפות פותחים לכם קבוצת ווטסאפ אישית עם אבירם ואורית.</li>
-      <li>בקבוצה, ובתיאור שלה, מחכה <b>הקישור האישי שלכם לכל התכנים</b>. בלי שם משתמש ובלי סיסמה.</li>
-      <li>למחולל האימונים נכנסים עם המייל שאיתו נרשמתם.</li>
-      <li>לומדים מהטלפון או מהמחשב, מתי שנוח לכם.</li>
-    </ul>
-    <p>לא מצליחים להיכנס? כתבו לנו בקבוצה האישית ונעזור עוד באותו יום (לא בשבת ובחג).</p>
-  </section>
+
 
   <section id="price">
     <h2>כמה זה עולה ומתי מחייבים</h2>
@@ -141,7 +206,7 @@ footer{color:var(--soft);font-size:15px;padding:24px 0 48px;border-top:1px solid
   <section id="use">
     <h2>המנוי הוא על הגישה, לא על הצפייה</h2>
     <p>מהרגע שהצטרפתם, כל התכנים פתוחים לכם, 24 שעות ביום, בכל חודש שבו המנוי פעיל.</p>
-    <p>החיוב החודשי הוא על <b>הזמינות של הכל</b>: ההדרכות, התוכניות, ההרצאה החודשית, המחולל והקבוצה האישית. לא על מספר הכניסות.</p>
+    <p>החיוב החודשי הוא על <b>הזמינות של הכל</b>: ההרצאות והקורסים המוקלטים, הרצאות הלייב והקבוצה האישית. לא על מספר הכניסות.</p>
     <div class="note">לכן חודש שבו לא נכנסתם עדיין נחשב חודש מנוי. אנחנו לא בודקים כמה צפיתם ולא מחזירים לפי זה. רוצים להפסיק? מבטלים, וזה עוצר את החיובים הבאים.</div>
     <p>לא יודעים מאיפה להתחיל, או שאין לכם זמן? כתבו לנו בקבוצה האישית. נבנה לכם יחד צעד ראשון של 10 דקות.</p>
   </section>
