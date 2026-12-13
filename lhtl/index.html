@@ -297,6 +297,15 @@ p{max-width:720px;margin-left:auto;margin-right:auto}
 .sticky .pr b{color:#ffca28;font-size:22px}
 .sticky a{flex:0 0 auto;background:linear-gradient(180deg,#34d06a,#178a42);color:#fff;text-decoration:none;font-family:Rubik,sans-serif;font-weight:900;font-size:18px;padding:12px 18px;border-radius:14px;border:2px solid #fff}
 @media(max-width:760px){.sticky{display:flex}body{padding-bottom:76px}.band{padding:60px 0}.tl{padding-right:50px}.tl .st .ic{right:-50px;width:40px;height:40px;font-size:20px}.tl::before{right:18px}}
+.lform{max-width:460px;margin:18px auto 0;text-align:right}
+.lform label{display:block;font:700 18px var(--head);color:var(--navy);margin:0 0 12px}
+.lform input{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:14px 16px;font:400 19px Assistant,Arial,sans-serif;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.lform input:focus{outline:none;border-color:var(--gold2);box-shadow:0 0 0 3px rgba(255,202,40,.35)}
+.lform .cta{display:block;width:100%;border:0;cursor:pointer;margin-top:6px}
+.lform .cta:disabled{opacity:.75;cursor:wait}
+.lstep{text-align:center;font:800 18px var(--head);color:var(--gold);margin:0 0 14px}
+.lerr{color:var(--red);font-weight:700;min-height:1.2em;margin:0 0 6px;text-align:center}
+.lnote{text-align:center;color:var(--muted);font-size:16px;margin:10px 0 0}
 </style>
 </head>
 <body>
@@ -845,7 +854,15 @@ p{max-width:720px;margin-left:auto;margin-right:auto}
         <li>לבצע את התשלום ולקבל לתיבת המייל את פרטי הגישה לתכנית + עם כל חבילת הבונוסים</li>
       </ol>
       <p class="lead" style="margin-top:20px"><b>אבירם, זה נשמע מעולה! אני רוצה להירשם לתכנית ולדעת איך ללמד את הילד שלי ללמוד באופן עצמאי כדי שיצליח:</b></p>
-      <div class="ctabox"><a class="cta" id="paybtn" href="https://secure.cardcom.solutions/EA/EA5/N8kCud0Mk636dLxLc7nA">רשמו אותי לקורס ללמוד כיצד ללמוד! 🚀</a></div>
+      <form class="lform" id="lForm" novalidate>
+        <p class="lstep">שלב 1 מתוך 2: ממלאים פרטים, ואז תשלום</p>
+        <label>שם מלא<input name="name" autocomplete="name" required placeholder="השם שלכם"></label>
+        <label>מייל<input name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" required placeholder="name@gmail.com"></label>
+        <label>טלפון נייד<input name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required placeholder="050-1234567"></label>
+        <p class="lerr" id="lErr" role="alert"></p>
+        <button class="cta" id="paybtn" type="submit">רשמו אותי לקורס ללמוד כיצד ללמוד! 🚀</button>
+        <p class="lnote">🔒 בלחיצה עוברים לדף התשלום המאובטח (ביט או אשראי, עד 10 תשלומים)</p>
+      </form>
     </div>
   </div>
 </section>
@@ -867,5 +884,24 @@ p{max-width:720px;margin-left:auto;margin-right:auto}
 </footer>
 <div class="sticky" id="sticky"><div class="pr"><s>1450 ש"ח</s><b>785 ש"ח</b></div><a href="#join">תנו לי גישה 🚀</a></div>
 <script>(function(){var b=document.getElementById('sticky'),j=document.getElementById('join');function f(){var y=scrollY,jt=j.getBoundingClientRect().top;b.classList.toggle('on',y>700&&jt>innerHeight*0.6)}addEventListener('scroll',f,{passive:true});f()})();</script>
+<script>
+(function(){
+var API="https://script.google.com/macros/s/AKfycbx9VEANkpfuMCsm3b2cQ2Y2oO7zpYqWBzh0WGQCb6dGzxj4eoNbY8PcjLfmzz9ZX1y_eg/exec",PAY="https://secure.cardcom.solutions/EA/EA5/N8kCud0Mk636dLxLc7nA";
+var f=document.getElementById("lForm");if(!f)return;var ok=false;
+f.addEventListener("submit",function(e){e.preventDefault();if(ok)return;
+ var n=f.name.value.trim(),m=f.email.value.trim(),p=f.phone.value.replace(/[^\d+]/g,""),er=document.getElementById("lErr"),b=document.getElementById("paybtn");
+ if(n.length<2){er.textContent="כתבו את השם, בבקשה";f.name.focus();return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m)){er.textContent="המייל לא נראה תקין. בדקו ונסו שוב";f.email.focus();return}
+ if(p.replace(/\D/g,"").length<9){er.textContent="כתבו מספר טלפון מלא";f.phone.focus();return}
+ er.textContent="";ok=true;b.disabled=true;b.textContent="רגע, עוברים לתשלום...";
+ try{(window.dataLayer=window.dataLayer||[]).push({event:"lhtl_lead"})}catch(x){}
+ try{window.fbq&&fbq("track","Lead",{content_name:"lhtl"})}catch(x){}
+ var done=false,fin=function(u){if(done)return;done=true;u=u||PAY;location.href=u+(u.indexOf("?")<0?"?":"&")+"ExtCInvoiceTo="+encodeURIComponent(n)+"&ExtCUserEmail="+encodeURIComponent(m)+"&ExtMobilPhone="+encodeURIComponent(p)};
+ setTimeout(function(){fin(PAY)},8000);
+ fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({a:"lhtlLead",name:n,email:m,phone:p,src:location.search.slice(1)})})
+  .then(function(r){return r.json()}).then(function(r){fin(r&&r.ok&&r.pay?r.pay:PAY)}).catch(function(){fin(PAY)});
+});
+})();
+</script>
 </body>
 </html>
