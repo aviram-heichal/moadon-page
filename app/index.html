@@ -82,13 +82,13 @@ button:disabled{background:#ddd;color:#888}
 const st=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
 const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua), and=/Android/.test(ua);
 const $=i=>document.getElementById(i);
-if(st){$('install').hidden=true;$('app').hidden=false}
+if(st){$('install').hidden=true}
 else{$(ios?'ios':and?'and':'pc').hidden=false}
 let ev;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;$('inst').hidden=false});
 $('inst').onclick=async()=>{if(!ev)return;ev.prompt();await ev.userChoice;ev=null;$('inst').hidden=true};
 const KEY='demoTermsOk';
 const ok=()=>{try{return localStorage.getItem(KEY)==='1'}catch(e){return false}};
-const show=()=>{const g=ok();$('gate').hidden=g;$('club').hidden=!g};
+const show=()=>{const g=ok();if(!st){$('gate').hidden=true;$('club').hidden=false;return}$('install').hidden=true;$('gate').hidden=g;$('club').hidden=!g;$('app').hidden=!g};
 const upd=()=>{$('go').disabled=!($('c1').checked&&$('c2').checked)};
 $('c1').onchange=upd;$('c2').onchange=upd;
 $('go').onclick=()=>{try{localStorage.setItem(KEY,'1')}catch(e){};$('gate').hidden=true;$('done').hidden=false;scrollTo(0,0);setTimeout(()=>{$('done').hidden=true;show()},1800)};
