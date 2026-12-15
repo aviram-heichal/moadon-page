@@ -30,11 +30,37 @@ h1{font-size:30px;line-height:1.15;margin:12px 0}
 .ok{background:#e9f8ef;border:2px solid #127a4a;border-radius:16px;padding:12px 16px;margin:12px 0}
 button{font:600 20px Rubik,sans-serif;background:#127a4a;color:#fff;border:0;border-radius:14px;padding:14px 20px;width:100%;min-height:56px;margin-top:10px;cursor:pointer}
 .demo{color:#8a6a55;font-size:14px;text-align:center;margin-top:20px}
+.gate h1{font-size:28px}
+.rules{background:#fff;border-radius:18px;padding:6px 16px;margin:12px 0;list-style:none}
+.rules li{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid #f0e2d4}
+.rules li:last-child{border:0}
+.rules li.big{background:#fff1e8;border:2px solid #e2581b;border-radius:12px;padding:11px;margin:4px -8px}
+.chk{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2px solid #eadccd;border-radius:14px;padding:14px;margin:10px 0;font-size:17px}
+.chk input{width:26px;height:26px;flex:none;accent-color:#127a4a}
+button:disabled{background:#ddd;color:#888}
+.small{background:none;color:#8a6a55;font-size:15px;font-weight:400;min-height:44px;text-decoration:underline}
 </style>
 </head>
 <body>
 <div class="bar"><img src="icon-192.png" alt=""><b>מועדון הדור הבא</b></div>
 <main>
+ <div id="gate" class="gate" hidden>
+  <h1>שלום אבירם, איזה כיף שהצטרפתם! 🎉</h1>
+  <p>רגע לפני שנכנסים לכל התכנים, הנה 5 הדברים החשובים. לוקח דקה.</p>
+  <ul class="rules">
+   <li>💳 <span>המנוי עולה <b>97 ₪ לחודש</b>, בהוראת קבע. החודש הראשון במחיר ההצטרפות שקיבלתם.</span></li>
+   <li>📅 <span>החיוב יורד <b>כל חודש באותו תאריך שבו הצטרפתם</b>.</span></li>
+   <li class="big">⚠️ <span><b>משלמים על הגישה, לא על השימוש.</b> כל התכנים פתוחים לכם כל החודש, ולכן חודש שחויב לא מוחזר, גם אם לא נכנסתם.</span></li>
+   <li>✋ <span><b>ביטול המנוי:</b> ממלאים את טופס הביטול (הקישור נמצא בתיאור הקבוצה, מתחת לתנאי השירות). החיובים נעצרים תוך 72 שעות.</span></li>
+   <li>🔒 <span><b>הקישור שלכם אישי.</b> אם מעבירים אותו הלאה, המנוי ייחסם.</span></li>
+  </ul>
+  <a href="https://aviram-heichal.github.io/moadon-page/tnaim/">📜 לכל התנאים המלאים</a>
+  <label class="chk"><input type="checkbox" id="c1"><span>קראתי את התנאים ואני מאשר/ת</span></label>
+  <label class="chk"><input type="checkbox" id="c2"><span>ידוע לי שמשלמים על הגישה ולא על השימוש: חודש שחויב לא מוחזר, גם אם לא נכנסתי</span></label>
+  <button id="go" disabled>✅ מאשר/ת, לתכנים ←</button>
+ </div>
+ <div id="done" hidden style="text-align:center;padding:40px 0"><div style="font-size:60px">🎉</div><h1 style="color:#127a4a">מעולה, אפשר להתחיל!</h1><p>מעבירים אתכם לתכנים...</p></div>
+ <div id="club" hidden>
  <div id="install">
   <h1>שלום אבירם 👋<br>בוא נשים את המועדון על מסך הבית</h1>
   <div class="how" id="ios" hidden><h2>📱 באייפון</h2><ol><li>פותחים את הקישור הזה בספארי (לא מתוך ווטסאפ: לוחצים על שלוש הנקודות או על הסמל של ספארי, "פתח בספארי")</li><li>לוחצים על כפתור השיתוף ⬆️ שבתחתית המסך</li><li>גוללים ובוחרים <b>"הוסף למסך הבית"</b>, ואז "הוסף"</li></ol></div>
@@ -48,7 +74,9 @@ button{font:600 20px Rubik,sans-serif;background:#127a4a;color:#fff;border:0;bor
  <a class="tile" href="https://aviram-heichal.github.io/moadon-page/tnaim/">📜 תנאי השירות<small>הדף האמיתי שכבר באוויר</small></a>
  <a class="tile" href="https://aviram-heichal.github.io/moadon/">🧮 מאמן החשבון הדיגיטלי<small>הכניסה האמיתית</small></a>
  <div class="tile">▶️ ההדרכות של המועדון<small>כאן יופיעו ההדרכות, אחרי המעבר מסקולר</small></div>
+ </div>
  <p class="demo">דוגמה לבדיקה בלבד, רק אבירם רואה אותה</p>
+ <button class="small" id="reset">↺ לאפס את הבדיקה (שמסך התנאים יופיע שוב)</button>
 </main>
 <script>{
 const st=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
@@ -58,6 +86,14 @@ if(st){$('install').hidden=true;$('app').hidden=false}
 else{$(ios?'ios':and?'and':'pc').hidden=false}
 let ev;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;$('inst').hidden=false});
 $('inst').onclick=async()=>{if(!ev)return;ev.prompt();await ev.userChoice;ev=null;$('inst').hidden=true};
+const KEY='demoTermsOk';
+const ok=()=>{try{return localStorage.getItem(KEY)==='1'}catch(e){return false}};
+const show=()=>{const g=ok();$('gate').hidden=g;$('club').hidden=!g};
+const upd=()=>{$('go').disabled=!($('c1').checked&&$('c2').checked)};
+$('c1').onchange=upd;$('c2').onchange=upd;
+$('go').onclick=()=>{try{localStorage.setItem(KEY,'1')}catch(e){};$('gate').hidden=true;$('done').hidden=false;scrollTo(0,0);setTimeout(()=>{$('done').hidden=true;show()},1800)};
+$('reset').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){};$('c1').checked=$('c2').checked=false;upd();show();scrollTo(0,0)};
+show();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }</script>
 </body>
