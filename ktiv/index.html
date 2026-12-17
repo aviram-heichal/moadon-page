@@ -1625,7 +1625,7 @@ h1{font-size:clamp(42px,12.5vw,80px);font-weight:900;color:var(--gold);line-heig
 (function(){var m=document.querySelector('meta[name=viewport]');if(!m){m=document.createElement('meta');m.name='viewport';(document.head||document.documentElement).appendChild(m)}m.content='width=device-width,initial-scale=1,viewport-fit=cover'})();
 document.title='מחסלים את שגיאות הכתיב - אבירם היכל';
 (function(){
-var API='https://script.google.com/macros/s/AKfycbx9VEANkpfuMCsm3b2cQ2Y2oO7zpYqWBzh0WGQCb6dGzxj4eoNbY8PcjLfmzz9ZX1y_eg/exec',PAY='https://secure.cardcom.solutions/EA/EA5/9nzDp2cUwUudLZX8H5PckQ';
+var API='https://script.google.com/macros/s/AKfycbx9VEANkpfuMCsm3b2cQ2Y2oO7zpYqWBzh0WGQCb6dGzxj4eoNbY8PcjLfmzz9ZX1y_eg/exec',PAY='https://secure.cardcom.solutions/EA/EA5/7RsmlopskE2A4EySoC08kg';
 function go(f){var ok=false;f.onsubmit=function(e){e.preventDefault();if(ok)return;
  var n=f.name.value.trim(),m=f.email.value.trim(),p=f.phone.value.replace(/[^\d+]/g,''),er=document.getElementById('kErr'),b=document.getElementById('kGo');
  if(n.length<2){er.textContent='כתבו את השם, בבקשה';f.name.focus();return}
@@ -1634,10 +1634,11 @@ function go(f){var ok=false;f.onsubmit=function(e){e.preventDefault();if(ok)retu
  er.textContent='';ok=true;b.disabled=true;b.textContent='רגע, עוברים לתשלום...';
  try{(window.dataLayer=window.dataLayer||[]).push({event:'ktiv_lead'})}catch(x){}
  try{window.fbq&&fbq('track','Lead',{content_name:'ktiv'})}catch(x){}
- var done=false,fin=function(u){if(done)return;done=true;u=u||PAY;location.href=u+(u.indexOf('?')<0?'?':'&')+'ExtCInvoiceTo='+encodeURIComponent(n)+'&ExtCUserEmail='+encodeURIComponent(m)+'&ExtMobilPhone='+encodeURIComponent(p)};
- setTimeout(function(){fin(PAY)},8000);
- fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({a:'ktivLead',name:n,email:m,phone:p,src:location.search.slice(1)+(f.mkt&&f.mkt.checked?'&mkt=1':'')})})
-  .then(function(r){return r.json()}).then(function(r){fin(r&&r.ok&&r.pay?r.pay:PAY)}).catch(function(){fin(PAY)});
+ var go2=function(){var u=PAY;location.href=u+(u.indexOf('?')<0?'?':'&')+'ExtCInvoiceTo='+encodeURIComponent(n)+'&ExtCUserEmail='+encodeURIComponent(m)+'&ExtMobilPhone='+encodeURIComponent(p)};
+ var body=JSON.stringify({a:'ktivLead',name:n,email:m,phone:p,src:location.search.slice(1)+(f.mkt&&f.mkt.checked?'&mkt=1':'')}),sent=false;
+ try{sent=!!(navigator.sendBeacon&&navigator.sendBeacon(API,new Blob([body],{type:'text/plain;charset=utf-8'})))}catch(x){}
+ if(!sent){try{fetch(API,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body:body})}catch(x){}}
+ setTimeout(go2,700);
 }}
 function init(){var f=document.getElementById('kForm');if(f)go(f)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
